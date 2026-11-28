@@ -18,7 +18,9 @@ Each layout stays inside the game's own dungeon box for its map zone and uses th
 
 When the countdown ends, the interior waits while a player is inside, has reserved an entry, or disconnected inside and has yet to be seen outside. If the server could not identify the disconnected character, that hold lasts one full reset interval from the disconnect. Player-built pieces, graves, tamed creatures and loose items the game cannot yet despawn also hold a reset. A player who returns to a stale spawn with no dungeon room nearby is teleported to the entrance or their spawn point.
 
-Take your loot before the dungeon resets. The reset removes the old dungeon chests and any items left inside them. It places no new carry chests. Existing carry chests stay in place, subject to the rooftop limit below.
+Items left in a dungeon's own chests are lost when the dungeon resets.
+
+Older carry chests stay in place, but a chest left on an entrance roof can break during reset and drop its contents.
 
 Reset layouts renew their loot and creatures together. The separate refill and respawn timers still apply at eligible camps, villages, and hand-built interiors: troll caves, bear caves, the Ashlands' Putrid Holes and the Tomb of Lord Reto have one fixed interior each and no room generator. The Sealed Tower stands in the overworld and already holds every room that fits. Boss lairs and Mörkhalla keep their native layouts. Turning layout resets off restores the ordinary timers in eligible generated dungeons.
 
@@ -27,12 +29,12 @@ Reset layouts renew their loot and creatures together. The separate refill and r
 With layout resets turned on, a solo player, host, or authorized server admin can choose **Reset all dungeons** and confirm the performance warning. The server marks every eligible generated dungeon in the current world due and rebuilds them one at a time. The usual safety holds still apply. Progress and the final reset and waiting counts are shown to the person who started it. Cancel lets the current reset finish and leaves the rest due for their ordinary checks. If the person who started the reset loses admin access, the progress dialog still finishes.
 
 ### Chests refill
-Wooden weapons can appear in the chest's original loot. Refills draw from its usual table with those weapons removed.
+Wooden weapons can appear in a chest's original loot. Timed refills and new chests in replacement dungeon layouts draw from the usual table with those weapons removed.
 
 Loot chests the world placed in dungeons and camps fill again with their own loot after enough in-game day boundaries have passed since they were emptied. The count starts when the chest is emptied, also when the chest stays loaded and nobody opens it. Chests that players built, chests in use and chests that still hold items are never touched. Dungeon chests also wait while any player is inside that same dungeon, even in a distant room. Leaving does not restart the refill delay.
 Hover over an emptied loot chest to see how many in-game days or hours are left, or that it is ready to refill, while chest refills are on.
 Empty world loot chests remain in place while refills are on, including treasure chests that normally disappear when emptied. Turning refills off restores the game's normal empty-chest removal.
-With Equipment installed, each refill has the usual chance to add a bonus item. Each chest cycles through its eligible bonus items before repeating.
+With Equipment installed, an eligible refill can add one variety stack (15% by default). Rarity gear and gems roll separately on first open after a refill, each at half its first-fill chance. A chest tracks the variety items it has already given.
 
 ### Camps and dungeons repopulate
 The creatures that the world placed at a location come back after the camp or room is next seen empty. The wait counts in-game day boundaries, and camps and dungeons have their own switch and their own number of days. Dungeon creatures also wait while any player is inside that same dungeon, even more than 20 m from the spawner. A creature comes back only when no player-built piece is nearby, no player is within 20 m, and the game's own spawn conditions pass. Outdoor camps keep the 20 m player guard.
@@ -51,7 +53,7 @@ Press F8 and open the Dungeons page. Every setting row has a hover tip describin
 | Name | Default | Default permission | What it does |
 | --- | --- | --- | --- |
 | Reset dungeon layouts | On | Admins | Eligible generated dungeons are built larger and get a new large layout after the wait once the interior is clear. |
-| Reset all dungeons | — | Admins | Marks eligible generated dungeons due and rebuilds them in turn after confirmation. |
+| Reset all dungeons | — | Admins only | Marks eligible generated dungeons due and rebuilds them in turn after confirmation. |
 | Dungeon reset days | 10 | Admins | How many in-game days an eligible dungeon waits after enrollment or its last layout reset (1 to 30). |
 | Refill loot chests | On | Admins only | World loot chests refill after the wait; dungeon chests also wait until nobody is inside that same dungeon. |
 | Refill after days | 10 | Admins only | How many in-game day boundaries an emptied chest waits before it fills again (1 to 30). |

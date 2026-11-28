@@ -20,7 +20,7 @@ The full map has a side panel, and the map fills the rest of the screen inside o
 - Edit on that card changes the name and icon of a pin you placed. Checked-off pins stay checked off, and a shared pin keeps its owner. Cancel leaves the pin as it was.
 - Undo brings back the last pin removed from the card or with right click. Only the latest removal is kept, and it lasts until you leave the world.
 - Track marks one pin. It is drawn in gold, slightly larger, on the map and the minimap, and its name stays visible. Track again, or Stop tracking, clears it. The last grave is unchanged. Core also keeps the tracked pin on the compass at any distance, ahead of ordinary nearby pins.
-- Map pin travel is off by default. Turn it on to give players **Go here** on visible pin cards. The trip checks the world’s portal rules, including boss fights that block portals, carried items and whether you are on a ship or cart. It uses the game’s teleport loading and floor checks.
+- Map pin travel is off by default. Turn it on to give players **Go here** on visible pin cards. The trip checks the world's portal rules, including boss fights that block portals, carried items and whether you are on a ship or cart. Inventory's Portals take all items can override the world's cargo restriction. It uses the game's teleport loading and floor checks.
 - With Map pin travel off and Cheats loaded, an eligible player can use the Cheats **Go here** action and then **Return** in the Cheats window’s Player tab. The return point lasts for the current world session.
 - The biome and the position under the pointer show over the map, with zoom buttons, a scale line and a strip that names the map's clicks and keys.
 - Pin and portal names use Valheim’s text filter in the lists and in search. The game's own clicks and keys work as before.
@@ -48,7 +48,7 @@ The Paved-road bonus (%) defaults to 10. Jog and run faster and use less running
 Step into a portal and the full map opens with a mark on each portal open to you. Click a mark, or a row in the panel, to go there. Tags no longer pair portals: any portal can send you to any other one you are allowed to use, and its tag is simply what it is called on the map and in the list.
 
 - The panel has a search box and lists your favorites, then the remaining portals from nearest to farthest with their distances. The star on a row marks a favorite; favorites are saved with your character, separately for each world, and their marks carry a gold ring.
-- The world’s usual restrictions on portal cargo still apply. The black screen and the delay before a portal can be used again are the base game's, and Quick portals sets the wait.
+- The world's portal cargo rules apply unless Inventory's Portals take all items overrides them. The black screen and the delay before a portal can be used again are the base game's, and Quick portals sets the wait.
 - Close the map and nothing happens. Being moved away from the portal also closes it.
 - A portal has one of three access settings. Public, which a freshly built portal has, is open to all players. Private is for its owner alone, plus solo players, the host and admins. Admin is for admins alone.
 - A portal's owner is the account that built it, so every character on that account owns it. The server notes the owner when the portal is built.
@@ -61,6 +61,7 @@ Step into a portal and the full map opens with a mark on each portal open to you
 - Portal travel, on the Travel page, chooses between Pick on map and the base game's Tag pairing, and in multiplayer the world uses the server value. When an admin keeps the setting at Admins and chooses Tag pairing, players use the game’s matching-tag portals and portal access modes are off.
 - The host or an admin can open Portal management with Manage on the Travel page to search the portal list, change access or assign a new owner by account ID.
 - Portal pieces from other mods are included: anything carrying the game's portal component is listed.
+- With TargetPortal loaded, it handles portal entry and destination selection. Travel's ordinary transport markers still show on the map.
 
 ### Quick portals
 Portal waits rise with distance. A fully loaded destination can skip the black screen and use a wait starting at 0.5 seconds. A trip needing loading keeps the black screen and the game's two-second delay before placement, then holds at the destination for 0.5 seconds nearby, rising to the native six-second hold at 10,000 meters (eight seconds total). Ground and objects must still pass the game's checks; loading can take longer and the native 15-second floor fallback stays unchanged. These timing gates are the same solo and on a dedicated client.
@@ -108,7 +109,7 @@ Press F8 and open the Travel page. Every setting row has a hover tip describing 
 | Show Players pins | On | Everyone | Shows other players on the map. Advanced. |
 | Map pin names | On | Everyone | Writes the names of pins on the map. |
 | Map pin size | 48 | Everyone | How large pins are drawn on the map, in pixels (32 to 64). |
-| Map pin travel | Off | Admins | Adds Go here to visible pin cards on the restyled map. The world's portal restrictions apply. |
+| Map pin travel | Off | Admins | Adds Go here to visible pin cards on the restyled map. Go here uses the same cargo check, including Inventory's Portals take all items override. |
 | Hide pins beyond zoom | 0.15 | Everyone | Hides your ordinary pins once the map is zoomed out past this point. Lower hides them sooner; 1 never hides them. Pins you have crossed off always stay. |
 | Cluster map pins | On | Everyone | Pins that overlap on screen are drawn as one badge with a count. |
 | 24-hour clock | On | Everyone | Shows the time as 14:30 rather than 2:30 PM. |
@@ -128,6 +129,8 @@ The chips in the side panel set the same switches as Show Home pins and the rest
 - Transport markers are remembered for the current world only. A boat or cart you have not built, sailed or pulled is not marked.
 
 ## Compatibility
+
+Supported map and minimap mods keep the panels they control. When another mod controls the full map, choose your portal destination in a separate window. Dismissing it keeps it closed.
 
 Needs MeadWorks Core at the same suite version. MeadWorks clients can join servers without MeadWorks and can use other mods on MeadWorks servers. Joining is refused only for a missing, wrong-version or mismatched MeadWorks install on a MeadWorks server. Release builds ship no console commands.
 

@@ -62,6 +62,8 @@ Planting shortcuts work only with the cultivator equipped, a plant selected, and
 
 F8 always opens MeadWorks settings. F7 remains the creature compendium and F9 remains the game's controller control. The planting toggles can be rebound to controller buttons on the Farming page. Turning replanting on applies to later harvests even after putting the cultivator away.
 
+With PlantEasily loaded, it handles grid placement and replanting. Farming yields its cultivator grid controls and planting shortcuts, including the shared Right Ctrl + arrows, F6 and F10. F8 still opens MeadWorks settings.
+
 ## Settings
 
 Press F8 and open the Farming page. Every setting row has a hover tip describing its effect. A setting marked Advanced is under the Advanced row of the page. A list is written as `plant=value` pairs with commas between them, using the game's internal plant names.

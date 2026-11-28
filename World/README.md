@@ -12,7 +12,7 @@ Four seasons with changing landscapes and growth, biome weather and forecasts, f
 ## What it does
 
 ### Seasons
-The world moves through Spring, Summer, Fall and Winter. The season comes from the world day, so every player sees the same one. The world loading screen also names the season. Days per season is 10 by default, and Start season sets the season of the first day. With Season changes on sleep on, a new season begins only once the night has been slept through. Season override holds the world in one season. The line under the minimap's biome ends with the season and, by your choice, the days left, the day of the season, days and hours, a countdown or nothing, such as "Day 36 Â· 15:45 Â· Winter, 4 days left". When that would make the line wider than the minimap, the season gets its own line.
+The world moves through Spring, Summer, Fall and Winter. The season comes from the world day, so every player sees the same one. The world loading screen also names the season. Days per season is 10 by default, and Start season sets the season of the first day. With Season changes on sleep on, a new season begins only once the night has been slept through. Season override holds the world in one season. The line under the minimap's biome ends with the season and, by your choice, the days left, the day of the season, days and hours, a countdown or nothing, such as "Day 36 · 15:45 · Winter, 4 days left". When that would make the line wider than the minimap, the season gets its own line.
 
 - **Winter cold.** Winter adds Cold during the day and Freezing at night outside dungeon interiors and the Ashlands. The game still accounts for shelter, fires and resistance, and Equipment can add warmth from a held lit torch.
 - **New season notice.** The first morning of a new season shows one center message, such as "Summer begins". Joining an existing season or holding a Season override does not announce it again.
@@ -66,10 +66,10 @@ A JSON file per preset, in `BepInEx/config/MeadWorks/seasons/*.json`, holds each
 
 On a server, the chosen preset's content is synced to every client and replaces the client's own choice. A client uses only content it received from the server in the current session, holds the Built-in values from the moment it connects until it arrives, and never reads a file named by the server. A synced preset that does not parse falls back to the Built-in preset on every peer alike. A client whose World build speaks a different preset format is refused when it joins, instead of silently running other values than the server. A player or server without World is not refused. Solo players and the host choose freely.
 
-The current season display is a text line; custom season-icon PNGs are not displayed on the HUD. Presets customize colors and rates, without replacing terrain or foliage textures.
+The current season display is a text line; custom season-icon PNGs are not displayed on the HUD. Presets customize colors and rates, without replacing terrain or foliage textures. When a supported HUD or minimap mod controls the season display area, it keeps that space. Seasonal effects continue.
 
 ### Weather
-Weather effects adds the MeadWorks weather on top of the game's own, with a warning before severe weather. Weather frequency defaults to 0.5, leaving about 20 minutes of normal weather between events. Configs still at the old 1.0 default move to 0.5 once; edited values stay. Events use a 10-minute base length, with each weather's existing proportion preserved (8 to 16 minutes); Fimbulwinter remains permanent background weather. Each weather has its own look using the game's particles, fog, lighting, wind or aurora, blended in and out with the game's environment transitions and restricted to its biomes. Hailstorm, Monsoon, Thunderstorm, Bog Surge and Rogue Swell make you Wet outdoors; the other weathers leave the biome's own wetness, and windy weathers raise the wind.
+Weather effects adds the MeadWorks weather on top of the game's own, with a warning before severe weather. Weather frequency defaults to 0.5, leaving about 20 minutes of normal weather between events. Configs still at the old 1.0 default move to 0.5 once; edited values stay. Events use a 10-minute base length, with each weather's existing proportion preserved (8 to 16 minutes); Fimbulwinter remains permanent background weather. Each weather has its own look using the game's particles, fog, lighting, wind or aurora, blended in and out with the game's environment transitions and restricted to its biomes. Hailstorm, Monsoon, Thunderstorm, Bog Surge, Rogue Swell and Leech Rain make you Wet outdoors; the other weathers leave the biome's own wetness, and windy weathers raise the wind.
 
 The host or dedicated server rolls a separate schedule for each biome occupied by connected players, including players whose position is private on the map. Players in the same biome share its weather; players in different biomes can have different weather. Reconnecting keeps the biome's current weather and forecast. Empty biomes do not roll new weather. The game's own per-biome environments and regional overrides still apply.
 
@@ -79,7 +79,7 @@ The panel beside the minimap shows `Next: Gentle Rain` for the next environment 
 
 Severe weather approaching or beginning in your biome gives one center-screen message and the game's warning sound for each stage, remembered per character across relogs.
 
-Current weather names come from the environment actually applied by EnvMan, including transitions and overrides. Native Rain displays Rain and native ThunderStorm displays Thunderstorm, even when no MeadWorks weather is active. MeadWorks environment clones use their catalog names. Missing environment data does not become Clear. The weather panel also shows native weather without advertising MeadWorks effect bonuses over it. A native weather has the same panel: its name with the time left until the game's next environment change, such as `Rain · 0:31`, one line for each thing the environment does (`Wet`, `Cold`, `Cold at night`, `Freezing`, `Freezing at night`, `Dark`, `Lightning`; Freezing and the nights that freeze show red, a colder kind replaces the milder one in the list), then `Next: Misty` when the next selection differs. The time left is the end of the game's environment period on the shared world clock, or the end of the first later period that reads differently when the next selection repeats the current weather. No time is shown while the end is unknown (forced or regional weather); a native weather with no time, no lines and no next weather shows no panel. The panel updates when the weather changes and once a second for the countdown.
+Current weather names come from the environment actually applied by EnvMan, including transitions and overrides. Native Rain displays Rain and native ThunderStorm displays Thunderstorm, even when no MeadWorks weather is active. MeadWorks environment clones use their catalog names. Missing environment data does not become Clear. The weather panel also shows native weather without advertising MeadWorks effect bonuses over it. A native weather has the same panel: its name with the time left until the game's next environment change, such as `Rain · 0:31`, one line for each thing the environment does (`Wet`, `Cold`, `Cold at night`, `Freezing`, `Freezing at night`, `Dark`, `Lightning`; Freezing and the nights that freeze show red, a colder kind replaces the milder one in the list), then `Next: Misty` when the next selection differs. The time left is the end of the game's environment period on the shared world clock, or the end of the first later period that reads differently when the next selection repeats the current weather. A MeadWorks weather due before then ends the time left there. No time is shown while the end is unknown (forced or regional weather); a native weather with no time, no lines and no next weather shows no panel. The panel updates when the weather changes and once a second for the countdown.
 
 While a MeadWorks weather is on where you stand, a panel left of the minimap shows its icon, its name and the time left, red for severe weather and green for good weather, with one line for each thing it changes, such as "Move speed -10%" or "3 blunt every 5 s". Weather only shows in the biomes it belongs to. Before severe weather the same panel counts down, such as "Blizzard in 0:45", with what it will change. The current weather name appears once, in the side block; the caption leaves out that name while the block is visible. A warning is not repeated as a forecast, and unchanged weather is not forecast as a new arrival. Rows wrap to their measured height. Sleeping advances the day and season while preserving the current weather and its remaining time.
 
@@ -89,11 +89,13 @@ While a MeadWorks weather is on where you stand, a panel left of the minimap sho
 - **Dead Calm** halves the sail force of ships under sail; rowing is unchanged.
 - **Gale** slows you by 10% and gives ships under sail 25% more sail force.
 
-Weather effects are limited to the listed biomes. Damage ticks apply outdoors without shelter; armor and resistances still apply. Severe weather gives three minutes of warning and does not start during a nearby boss fight. Fimbulwinter is the Deep North's background weather when no other local MeadWorks weather is active. Where a weather eases cold one step, the host decides that ease from the weather it scheduled, and joined clients use the host's decision. On a server without MeadWorks, cold stays the game's own.
+Weather effects are limited to the listed biomes. Damage ticks apply outdoors without shelter; armor and resistances still apply. Severe weather gives three minutes of warning. A nearby boss fight blocks severe weather only in that biome, including an ocean squall along that coast. Fimbulwinter is the Deep North's background weather when no other local MeadWorks weather is active. Where a weather eases cold one step, the host decides that ease from the weather it scheduled, and joined clients use the host's decision. On a server without MeadWorks, cold stays the game's own. On a server that does not run MeadWorks: World, the forecast shows the game's own weather and Fimbulwinter does not affect players.
+
+The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, Dry Spell, Sea Fog, Harvest Moon, Alpenglow, Starfall and Pollen Haze.
 
 | Weather | Biomes | Effects |
 | --- | --- | --- |
-| Heatwave | Meadows, Plains | Hot in the open: stamina regeneration -20%, no Cold or Freezing. Shade, shelter or Wet clears Hot; Wet dries twice as fast outdoors. Bleached sunlight, warm haze and heat shimmer. |
+| Heatwave | Meadows, Plains | Hot in the open: stamina regeneration -20%, no Cold or Freezing. Shade, shelter or Wet clears Hot; Wet dries twice as fast outdoors. Bleached sunlight and warm haze, with heat shimmer near you outdoors. |
 | Dust Storm | Plains, Mountain | Move speed -10%, running stamina cost +10%, dense fog: enemies cannot see you beyond 15 m. |
 | Hailstorm | Meadows, Black Forest, Mountain | 3 blunt damage every 5 s. |
 | Fog Bank | Swamp, Black Forest | Dense gray fog: enemies cannot see you beyond 25 m; movement noise -40%. |
@@ -109,12 +111,12 @@ Weather effects are limited to the listed biomes. Damage ticks apply outdoors wi
 | Hoarfrost Fog | Deep North, Mountain | Cold outdoors, dense fog: enemies cannot see you beyond 20 m. |
 | Glimmerfrost | Deep North, Mountain | Stamina regeneration +10%, movement noise +15%. |
 | Morning Dew | Meadows | Crops grow and picked wild plants regrow 10% faster, movement noise -10%. |
-| Thunderstorm | Meadows, Black Forest, Swamp | 13 lightning damage every 20 s; Wet raises lightning damage by 50%. |
+| Thunderstorm | Meadows, Black Forest, Swamp | 13 lightning damage every 20 s. Wet adds only the game's own lightning weakness. |
 | Gloomfall | Black Forest | Dark forest fog: enemies cannot see you beyond 35 m. |
 | Bog Surge | Swamp | Move speed -15%. |
 | Rimesleet | Mountain | Cold outdoors and Freezing at night. |
 | Prairie Fire | Plains | 3 fire damage every 3 s. |
-| Arcmist | Mistlands | 25 lightning damage every 20 s; Wet raises lightning damage by 50%. |
+| Arcmist | Mistlands | 25 lightning damage every 20 s. Wet adds only the game's own lightning weakness. |
 | Ashfall | Ashlands | Stamina regeneration -10%, dense fog: enemies cannot see you beyond 30 m; movement noise -20%. |
 | Brimstone Rain | Ashlands | 5 fire damage every 3 s. |
 | Dead Calm | Ocean | Sail force halved; rowing is unchanged. |
@@ -127,6 +129,17 @@ Weather effects are limited to the listed biomes. Damage ticks apply outdoors wi
 | Northerly Calm | Deep North | Eases cold one step (Freezing becomes Cold, Cold goes away), stamina regeneration +20%. |
 | Fair Sailing | Ocean | Sail force +25%. |
 | Eitr Mist | Mistlands | Eitr regeneration +40%. |
+| Miasma | Swamp | 2 poison every 2 s, enemy sight limited to 20 m. Severe. |
+| Ice Storm | Mountain, Deep North | 3 frost every 3 s, move speed -10%. Severe. |
+| Cinder Gale | Ashlands | 2 fire every 2 s, move speed -10%. Severe. |
+| Squall | Ocean and coast | 13 lightning every 15 s. Wet adds only the game's own lightning weakness. Running stamina cost +50%. Severe. Coastal land next to an Ocean map cell shares the Ocean squall. |
+| Leech Rain | Swamp | 1 poison every 3 s. Rain gives the native Wet effect when exposed. |
+| Dry Spell | Plains, day or night | 14 minutes of warm, dusty haze and muted daylight. Healthy planted crops grow 25% slower. |
+| Sea Fog | Ocean | Enemy sight is limited to 30 m, movement noise -40%. |
+| Harvest Moon | Meadows, Plains, at night | Rested lasts 25% longer. Crops grow and picked wild plants regrow 25% faster. |
+| Alpenglow | Mountain, at dawn and dusk | Eases cold one step (Freezing becomes Cold, Cold goes away). Rested lasts 25% longer. |
+| Starfall | Mistlands, at night | Eitr regeneration +30%, with occasional falling stars. |
+| Pollen Haze | Meadows, by day | Crops grow and picked wild plants regrow 25% faster. Stamina regeneration -5%. |
 
 ### Beds, altars and trophies
 

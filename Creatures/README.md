@@ -12,7 +12,7 @@ Elite creatures with mutations, boss aspects, new creatures for dungeons and bio
 ### Elite creatures
 A creature that spawns can be an elite. An elite has a level from 1 up to its difficulty preset's cap (Mild 3, Normal 3, Hard 7, Brutal 8; Custom uses Max elite level) on top of the game's stars, and carries mutations. Each level adds health, damage and drops and reduces damage taken. By default, an elite has twice the base health at level 1, three times at level 2 and four times at level 3. Each level adds 25% of base damage and one set of drops and cuts damage taken by another 15 percentage points, up to a total reduction of 90% before mutation effects. After those effects, a hit that was not fully blocked still deals at least 10% of the damage it started with. Nameplates have three centered rows: space-separated mutation names in their group colors; the level star before the localized creature name, followed by tame status and the game's alert indicator; then the thin health bar. Creatures without mutations have no mutation row, and plain creatures show their name over health. Boss repeat-defeat stars also appear before the boss name, with boss health and aspects keeping their own HUD rows. Elites also have a body tint and a slightly larger body by level, and effect tells for auras, trails and death bursts. Elites keep their health percentage across saves. A base-game creature loaded without Creatures keeps that percentage of its ordinary maximum health.
 
-- **How often.** Elite difficulty is Off, Mild, Normal, Hard, Brutal or Custom. Mild is a 5% chance with half the mutations and levels up to 3. Normal is 15% with levels up to 3. Hard is 25% with 125% of the mutations and levels up to 7. Brutal is 40% with 150% of the mutations and levels up to 8. Custom uses Elite chance %, Max elite level, the level weights and the mutation count under Advanced. Only Custom shows those controls. With Elite levels follow boss kills on, the highest elite level starts at 1 and rises as the world defeats its bosses: the first boss opens level 2, and Normal reaches level 3 after the fifth.
+- **How often.** Elite difficulty is Off, Mild, Normal, Hard, Brutal or Custom. Mild is a 5% chance with half the mutations and levels up to 3. Normal is 15% with levels up to 3. Hard is 25% with 125% of the mutations and levels up to 7. Brutal is 40% with 150% of the mutations and levels up to 8. Custom uses Elite chance %, Max elite level, the level weights and the mutation count under Advanced. Only Custom shows those controls. With Elite levels follow boss kills on, the highest elite level starts at 1 and rises as the world defeats its bosses: the first boss opens level 2, and Normal reaches level 3 after the fifth. When a first boss kill raises the cap for new elites, everyone in the world sees a message in the upper left with the new maximum level. Repeat kills, rejoining and changing difficulty are silent.
 - **Levels and mutations.** An elite of level 1 to 8 carries 1, 2, 3, 4, 4, 5, 5 or 6 mutations. A mutation has a lowest level, and some only roll in certain biomes. Mutations never touch player items, containers or dropped items.
 - **Tint.** The body tint comes from the group of the first mutation: red for Combat, teal for Movement, steel for Defensive, violet for Aura, orange for On death, blue for Elemental, pink for Tricks and green for Beneficial.
 - **Raids.** No elites or mutations before the spawn biome's boss is defeated in the world. After that, at most one elite per raid, across waves and peers; saving and reloading does not replenish the allowance. Biomes without a native boss key stay plain.
@@ -24,7 +24,7 @@ A creature that spawns can be an elite. An elite has a level from 1 up to its di
 ### Mutations
 The Compendium has a searchable Mutations page with every name, group color, effect, lowest elite level and allowed biomes. Effects use the Compendium's duration format, such as 1 min 30 s for Trainer. Hover or focus a Compendium mutation row for its full name and effect. Tough, Fast and Regen use neutral steel text; the other names use the group tints above. The nameplate toggle hides the mutation row without hiding stars or tame status.
 
-There are 128 mutations in eight groups, and Tough (50% more health), Fast (30% faster) and Regen (heals 1% of its health a second) besides. All 131 can roll according to their level and biome rules.
+Elites can roll 130 mutations. Their level and biome determine which mutations are available. Tough (50% more health), Fast (30% faster) and Regen (heals 1% of its health a second) are separate from the eight mutation groups. Existing elites with Treadless keep it.
 
 **Combat**
 
@@ -198,14 +198,14 @@ Leeching and Sanguine heal from a direct hit. Poison and burning ticks carry no 
 
 ### Bosses
 - **Boss order.** On by default. A boss's first summon requires the previous boss to have been defeated on that world: Eikthyr, The Elder, Bonemass, Moder, Yagluth, The Queen, Fader, then Kall Fimbulbringer. A boss already defeated on the world can always be summoned again. Kall Fimbulbringer counts once his final phase is defeated.
-- **Aspects.** A boss can fight with any of 31 aspects: extra abilities that change the fight. Aspects per boss, under Advanced, sets how many (1 by default, 0 to 2), and each aspect has a switch in the Advanced Boss aspects picker. With Rotating altar aspects on, hover over an altar to see the aspects its boss will have and the time until they shift. Every 15 seconds, the altar rolls from all enabled aspects. Everyone sees the same roll at the same altar. Summoning locks in the aspects shown when you press, including the element for Elementalist and any extra slot from repeat stars. Repeat stars do not rotate. Draining and Sundering, Unshakable and Brutal, Warcaller and Summoner, and Steadfast and Shielded never roll together. With rotation off, aspects roll at random when the boss appears.
-- **Repeat boss stars.** A boss shows one star for every time it has been defeated before, up to five. Each star adds 20% health and 10% damage, and one more aspect slot, up to two aspects in all.
+- **Aspects.** A boss can fight with any of 31 aspects: extra abilities that change the fight. Aspects per boss, under Advanced, sets the base count (1 by default, 0 to 2), and each aspect has a switch in the Advanced Boss aspects picker. With Rotating altar aspects on, hover over an altar to see the aspects its boss will have and the time until they shift. Every 15 seconds, the altar rolls from all enabled aspects. Everyone sees the same roll at the same altar. Summoning locks in the aspects shown when you press, including the element for Elementalist and the extra aspects from repeat stars. Repeat stars do not rotate. Draining and Sundering, Unshakable and Brutal, Warcaller and Summoner, and Steadfast and Shielded never roll together. With rotation off, aspects roll at random when the boss appears.
+- **Repeat boss stars.** A boss shows one star for every time it has been defeated before, up to ten. Each star adds 20% health and 10% damage. Each also adds one aspect to the base count, up to six total, subject to the enabled aspects and their exclusions. With the default base, bosses have two aspects at one star, three at two stars and six from five stars on.
 - **Boss damage board.** Tracks each player's boss damage and shows the results after the boss dies, with Player, Damage dealt and Damage taken columns. It stays for 30 seconds and closes with Escape or its Close button.
 - **Boss hints.** Traders and the forge give a hint about the next boss the world has not defeated.
 - **Boss loot for every player.** When a boss dies, every player within 50 m gets a full set of its drops.
 - **Boss health line.** A wide health bar with the numbers, the stars and a chip for each aspect.
 
-The altar hover describes each aspect and its loot multiplier, with their product applied once to each player's set of the boss's own drops, including coins but excluding trophies and gems. Two aspects multiply together (×1.3 and ×1.4 give ×1.82), a fraction of an item drops by chance, and a multiplied stack stops at 200.
+The altar hover describes each aspect and shows the combined loot multiplier, capped at ×5. The multiplier applies once to each player’s set of the boss’s own drops, including coins and excluding trophies and gems. A fraction of an item drops by chance, and multiplication stops at 200 per stack.
 
 | Aspect | Loot | What it does |
 | --- | --- | --- |
@@ -257,15 +257,15 @@ Thirteen creatures join the world. Each has a spawn switch under Advanced, and a
 | Crypt Headsman | Crypts only, at most one in each, Burial Chambers and Sunken Crypts | Copper Ore (Iron in Sunken Crypts after Eikthyr and The Elder), Bone Fragments, Crypt Headsman Trophy 10%, and a 5% chance of an Equipment weapon within the dungeon biome and world boss progression |
 | Greydwarf Stonecaster | Black Forest forest groups of one or two, more at night | Greydwarf Eye, Resin, Fine Wood, Stonecaster Trophy 10% |
 | Rimehide Jotun | Mountain in cold weather, rare and alone | Freeze Gland, Silver, Crystal, Rimehide Jotun Trophy (Equipment) 10% |
-| Abyssal Tendriler | Deep open ocean, very rare | Raw Tendril (Equipment), Serpent Scale, Abyssal Tendriler Trophy (Equipment) 10%, Abyssal Aegis (Equipment) 12%, always from three stars up |
-| Coffer Lurker | Burial Chambers and Sunken Crypts. About one slot per 15 rooms (minimum one), each with a 35% chance. Rolls on generation, reset, or the first load of a pre-existing layout. | Coins, Amber, Coffer Lurker Trophy 10% |
+| Abyssal Tendriler | Deep open ocean, very rare | Serpent Meat, Serpent Scale, Abyssal Tendriler Trophy (Equipment) 10%, Abyssal Aegis (Equipment) 12%, always from three stars up |
+| Coffer Lurker | Burial Chambers and Sunken Crypts. It takes the place of a real loot chest: each chest has a 15% chance when the crypt generates or resets, at most one per room. On average that is just under one Lurker per Burial Chamber (4 to 6 chests) and one to two per Sunken Crypt (7 to 11 chests). Crypts generated earlier get theirs at their next reset. | The chest's own loot, plus Coins, Amber, Coffer Lurker Trophy 10% |
 
 - **The Ossuary fighters.** Knifer: a fast knife that circles its target. Blademan: a plain sword fighter. Hewer: slower axe swings with more health and damage. Crusher: a slow mace with strong stagger. Lancer: a spear with long reach. Reaper: an atgeir with a wide sweep. Archer: a skeleton bow. Bolter: iron bolts from an arbalest, slowly.
 - **Crypt Headsman.** With Headsman moves on, he throws his axe at a target 4 to 10 m away after a one second amber warning ring, and swings behind him at flankers. With Headsman rise pair on (off by default), a landed axe raises up to two Ossuary Blademen beside it that last 35 seconds and drop nothing.
 - **Greydwarf Stonecaster.** Throws stones while circling at 8 m, and fights in melee up close.
 - **Rimehide Jotun.** With Frost shell on, a wild Jotun starts with three shell stages that cut physical damage by 60%, 40% and 20%. Fire or lightning of at least 5 damage after blocking strips a stage. The shell refills after 60 quiet seconds and taming removes it. With Jotun slam on, it winds up for 1.35 seconds and then slams the ground, followed by a frost wave.
 - **Abyssal Tendriler.** A sea creature with a bite and a sweeping tendril attack. It moves only along water. Wild ocean spawns can reach three stars, which guarantees an Abyssal Aegis with Equipment installed.
-- **Coffer Lurker.** A chest that waits motionless until a visible player comes within 6 m or it is hurt. With Lurker moves on, it bites with its lid and rattles while it waits.
+- **Coffer Lurker.** It is the crypt chest until someone presses Use on it or hits it; coming near does not wake it, and no chest window opens. Woken, it keeps that chest's own stone body and lid. With Lurker moves on, it bites the player who pressed with its lid, lunges, and chases with short hops and more bites. Killing it drops what the chest held. Without Creatures installed the chest is an ordinary chest with its loot.
 - **Attack warnings.** The Headsman, Jotun and Tendriler show a warning before their special attacks. Off hides only the warnings; the special attacks still happen.
 - **Examples.** Eleven disabled example definitions (Boar, Greydwarf, Skeleton, Draugr, Wolf, Fenring, Goblin, Lox, Seeker, Troll and Ghost) are included as file examples. Their spawn switches are available only in Debug builds.
 
@@ -308,10 +308,10 @@ Press F8 and open the Creatures page. Every setting row has a hover tip describi
 | Offspring inherit elite | On | Admins | The young of a tamed elite are elite too. Advanced. |
 | Boss order | On | Admins | Bosses must be beaten in order the first time on a world. Previously defeated bosses can always be summoned again. |
 | Boss aspects | On | Admins | Bosses fight with aspects: extra abilities that change the fight. |
-| Aspects per boss | 1 | Admins | How many aspects each boss has (0 to 2). Advanced. |
-| Rotating altar aspects | On | Admins | Shows the next boss aspects and a countdown on the altar. The roll shifts every 15 seconds; summoning locks in the current roll. Aspects per boss must be at least 1. |
+| Aspects per boss | 1 | Admins | Base aspect count (0 to 2). Each repeat star adds one, up to six total. Advanced. |
+| Rotating altar aspects | On | Admins | Shows the next boss aspects and a countdown on the altar. The roll shifts every 15 seconds; summoning locks in the current roll. |
 | Boss aspects (Choose) | All On | Admins | Opens the aspect picker below. Advanced. |
-| Repeat boss stars | On | Admins | A boss shows one star for every time it has been defeated before. |
+| Repeat boss stars | On | Admins | A boss gains one star per prior defeat, up to ten. Each adds 20% health, 10% damage and one aspect, up to six aspects total. |
 | Boss damage board | Off | Admins | Tracks each player's boss damage and shows the results after the boss dies. |
 | Boss hints | On | Everyone | Traders and the forge give a hint about the next boss the world has not defeated. |
 | Boss loot for every player | On | Admins | When a boss dies, every player near enough gets a full set of its drops. |
@@ -335,7 +335,7 @@ Press F8 and open the Creatures page. Every setting row has a hover tip describi
 | Headsman rise pair | Off | Admins | When the Crypt Headsman's axe lands, it can raise short-lived fighters near the spot. Headsman moves must be on. Advanced. |
 | Frost shell | On | Admins | The Rimehide Jotun grows frost plates that cut physical damage. Fire and lightning break them. Advanced. |
 | Jotun slam | On | Admins | The Rimehide Jotun uses its ground slam. Advanced. |
-| Lurker moves | On | Admins | The Coffer Lurker bites with its lid and rattles while it waits. Advanced. |
+| Lurker moves | On | Admins | The Coffer Lurker bites with its lid and hops after its prey. Advanced. |
 | Creature compendium key | F7 | Local binding | Opens and closes the creature compendium. |
 | Damage numbers | On | Everyone | Shows floating numbers for the damage you deal and the healing you get. |
 | Show mutations on nameplates | On | Everyone | Shows group-colored mutation names above an elite's name. Mutation effects are listed in the Compendium. |
@@ -391,6 +391,8 @@ Each switch below is in the Advanced Boss aspects picker. Effects and loot multi
 ## Compatibility
 
 When using MeadWorks inventory changes, loading chests or graves without MeadWorks cuts oversized stacks to native sizes and discards the excess. Keep those containers in a matching installation.
+
+Auga and SeneaL UI control enemy health bars and nameplates when installed.
 
 MeadWorks clients can join servers without MeadWorks and can use other mods. On a MeadWorks server, only a missing, wrong-version or mismatched MeadWorks installation is refused. Keep Core and the installed MeadWorks modules at the same suite version on the server and its players.
 

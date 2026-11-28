@@ -1,6 +1,6 @@
 # MeadWorks Skills
 
-The Forsaken powers work all the time and grow with every defeat of their boss. The inventory gains tabs for achievements, trophies and texts. Settings are on the Skills page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
+The Forsaken powers work all the time and grow with every defeat of their boss. The inventory gains tabs for perks, catch records, achievements, trophies and texts. Settings are on the Skills page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
 ![Passive powers hud](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Skills/01-passive-powers-hud.png)
 ![Achievements](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Skills/02-achievements.png)
@@ -45,19 +45,42 @@ Grant all, for a solo player, the host or an admin, gives your own character eve
 ### Skill gains
 With Show skill gains on, a skill that reaches a new level adds one row to the pickup feed: the skill, the progress that filled the level, and the percent left to the next level. The row keeps adding while that skill levels again before it fades. Experience that stays inside the same level is quiet. The game's own level-up message still appears. The row reads the skill after the game has applied the gain, so a skill raised on the way to something else is included. The rows show while Pickups and skill gains is on.
 
+### Skill perks
+
+Open **Perks** in the inventory to see skill levels and hover for their effects. The 24 base-game skills gain 2.5 effective skill points at each milestone (25, 50, 75 and 100), up to the game's cap of 100. The four added skills save their levels and progress with your character. Each uses the same milestones.
+
+- **Sailing.** Train for every 10 seconds you steer a ship moving at least 1 m/s. Each milestone adds 2.5% sail force while you steer, up to 10%.
+- **Foraging.** Train by picking wild resources such as berries and mushrooms. Crops that already grant Farming experience still train Farming. Each milestone cuts sneaking stamina cost by 2.5%, up to 10%.
+- **Husbandry.** Train by petting a tamed animal that takes no commands, at most once per minute per character. Each milestone adds 2.5 effective Riding points, up to 10 bonus points and a total effective level of 100.
+- **Defense.** Train by successfully blocking attacks. Each milestone cuts blocking stamina cost by 2.5%, up to 10%.
+
+### Skill catch-up
+
+Catch up starts on. When a skill falls below its highest recorded whole level, it earns twice the usual training progress until it reaches that level again. This includes the four added skills. Death applies the game's usual skill loss, and an existing character's current levels are recorded when it loads.
+
+### Chopping and mining
+
+- **Timed strikes.** Hit the same standing tree or mineable rock or vein with the right tool 0.9–1.3 seconds after your previous hit to deal 15% more damage. The final chop sends the log along the horizontal direction of the blow.
+- **Rich finds.** About 5% of mineable rock and vein sections are rich. When you break a rich section with a pickaxe and it yields drops, it gives one extra copy of a normal drop. Each section can yield its find once.
+
+### Fishing
+
+- **Bite and tension.** A valid bite with the right bait shows **Bite**. Once a fish is hooked, the pickup feed shows tension in 20-point steps. Reeling raises tension faster while the fish fights or the line snags on terrain. Higher-quality fish build tension faster under strain, and Fishing skill slows it. Release reel to lower tension, or reposition if you see **Snag**. At 100% tension the fish escapes. Bite, Snag and tension prompts use Core's **Pickups and skill gains** setting.
+- **Catch log.** The inventory tab shows how many fish of each kind you have landed and the highest quality caught, saved per character. A fish counts when it enters your bag. If your bag was full when you reeled it in, you have 30 seconds to free space and pick that fish up.
+
 ### Progressive powers
 Forsaken powers grow with your progress. For each boss defeated beyond the one that grants the power (any boss that grants a guardian power counts, Hildir's minibosses do not), the power lasts longer, its effects get stronger and its cooldown gets shorter. The percentages per boss are Advanced settings, and the Forsaken powers list on the Trophies tab shows the Effect, Duration and Cooldown bonus you have now. The powers that grant a resistance (Bonemass, Yagluth) or sailing control (Moder) grow only in duration and cooldown, because their effect has fixed steps.
 
 Casting an attuned power gives the timed effect with its progression bonuses. Mastery applies while the power is attuned. Switching off attunement during a cast leaves the timed effect running for its remaining duration.
 
 ### Inventory tabs
-Three tabs sit in the inventory's tab row. The Skills tabs in the inventory switch shows or hides all three.
+Perks and Catch log sit in the inventory's tab row. The **Skills tabs in the inventory** switch shows or hides the three tabs below.
 
 - **Achievements.** Six categories (Bosses, Exploration, Creatures, Gathering, Crafting & food and Building), each with its progress. Filter by All, In progress, Done or Tracked, and switch Track on for up to three unfinished achievements. The ones you track stay on the character and show under Tracked on the HUD. Finishing one leaves a short completion line, then drops it. Tracking a fourth releases the one you tracked first.
 - **Trophies.** Every trophy you can collect, with filters for All, Bosses, Collected and Missing, and a search box. A trophy you have not collected stays unnamed in search, unless it is a boss you have already seen. Choose a collected trophy to see its name, where its creature lives and its base drop chance. With Creatures installed, a button opens the creature's page. The Forsaken powers with their Attune switches are below the trophies.
 - **Texts.** The runestones, the raven's messages and the dreams you have found, in groups with a search box. Reading a runestone records where it stands, and Show on map marks it in that world. Texts found earlier without a place stay listed until you read them again.
 
-The Inventory skills key opens the inventory on the Achievements tab. It has no key by default; set one on the Keys page. It does nothing while you are dead, teleporting or in a menu, and if the inventory is already open it only switches the tab.
+The Inventory skills key opens Achievements in the inventory or, when a supported interface controls crafting, in a separate window. It has no key by default; set one on the Keys page. It does nothing while you are dead, teleporting or in a menu, and if the inventory is already open it only switches the tab.
 
 ## Vitals
 
@@ -81,7 +104,7 @@ Press F8 and open the Skills page. Every setting row has a hover tip describing 
 | Effect per boss, % | 10 | Admins | How much stronger a power's effect gets for each further boss, in percent (0 to 50). Advanced. |
 | Duration per boss, % | 10 | Admins | How much longer a power lasts for each further boss, in percent (0 to 50). Advanced. |
 | Cooldown cut per boss, % | 5 | Admins | How much shorter a power's cooldown gets for each further boss, in percent (0 to 20). Advanced. |
-| Inventory skills key | None | Everyone | Opens the inventory on its Achievements tab. |
+| Inventory skills key | None | Everyone | Opens Achievements in the inventory or, when a supported interface controls crafting, in a separate window. |
 | Skills tabs in the inventory | On | Everyone | Adds the Achievements, Trophies and Texts tabs to the inventory. |
 | Stamina regen | 1 | Admins | How fast stamina comes back, times the game's rate (0 to 3). Advanced. |
 | Regen delay | 1 | Admins | How long stamina and eitr wait before they start coming back, times the game's wait (0 to 3). Advanced. |
@@ -115,6 +138,8 @@ Settings at Admins use the server's values while connected. Solo players, hosts 
 - A power the game does not have in this world shows as Unavailable and takes no attunement slot.
 - A food already eaten picks up a new food multiplier on its next tick, about a second later.
 - Food slots above 3 draw a MeadWorks row of food icons. At 1 to 3 the game's own row is left as it is. Lowering the count, or removing the mod, leaves every saved food on the character.
+- When MeadWorks controls the food display, extra food icons use the MeadWorks row above 3 slots. Supported HUD replacements control food and power displays.
+- When a supported crafting interface controls the inventory tabs, the Skills shortcut opens a separate window for perks, the catch log, achievements, trophies and texts. Supported HUD replacements control food and power displays.
 
 ## Compatibility
 
