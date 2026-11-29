@@ -145,6 +145,7 @@ The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, 
 
 - **Torches, braziers and Snow Lanterns are fires.** A lit, player-built standing torch, wall torch, brazier or Snow Lantern counts as a fire within the campfire's heat radius: it keeps you warm, gives Rested under shelter, serves a sheltered bed and dries Wet, like a campfire. Multiple fires do not stack.
 - **Sleep without setting spawn.** Use an unclaimed bed, another player's bed, or your own old bed to sleep without changing ownership or your spawn point. Hold the game's alternate-use binding while using an unclaimed or your own bed to claim it or set spawn normally, including on gamepad. Hover text distinguishes Sleep (spawn unchanged), Claim, and Set spawn. Daytime use never silently claims a bed. Native time, enemies, shelter, fire, and Wet checks still apply.
+- **Sleep while wet, Sleep near enemies.** Admins can let a bed accept a Wet player, or a player with enemies nearby. Both are off by default, keeping the game's refusal.
 - **Players in bed to skip night (%).** The server chooses 1 to 100%, default 100% (native behavior). The count rounds up: 50% of three connected players needs two in bed. A center line shows `2 of 3 in bed`. Below 100%, players outside beds stay awake; if players leave bed or join and the threshold is no longer met during a skip, the skip stops at its current time. A canceled skip does not settle Season changes on sleep.
 - **Claim beds without a roof.** Alternate use can claim a bed or set your spawn point without a roof. Sleeping still requires shelter.
 - **Nearby bed respawn.** If you die within 128 m of your saved bed spawn, the initial wait to respawn there is capped at two seconds. The game still checks and loads the spawn point.
@@ -265,6 +266,8 @@ Press F8 and open the World page. Every setting row has a hover tip describing i
 | Raid banner | On | Everyone | Shows a raid's name and the time left under the compass. |
 | Sleep without setting spawn | On | Admins only | Sleep in any bed without changing spawn; alternate use claims or sets spawn. |
 | Players in bed to skip night (%) | 100 | Admins only | Percent of connected players needed, rounded up (1 to 100). |
+| Sleep while wet | Off | Admins | A bed accepts a Wet player. Off keeps the game's refusal. |
+| Sleep near enemies | Off | Admins | A bed accepts a player with enemies nearby. Off keeps the game's refusal. |
 | Claim beds without a roof | On | Admins | Claiming a bed sets your spawn point without shelter, while sleeping still needs shelter. Advanced. |
 | Trophy auras | On | Admins | A trophy on an item stand gives a small bonus to players near it. |
 | Trophy aura radius | 10 | Admins | How near a trophy you must be for its bonus, in meters (1 to 30). Advanced. |

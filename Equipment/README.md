@@ -319,7 +319,7 @@ Eight crafted trinkets, worn in a slot of their own, one quality each. With Inve
 | Wardstone pendant | Block power of the item you hold +10%. | Iron 3, Draugr Trophy 1, Bronze 1 |
 
 ### Gems
-Sockets sit in weapons, bows, shields, armor, capes, packs, trinkets and tools, including MeadWorks gear. Common starts with no sockets, Uncommon with one, Rare with two, Legendary with three, Mythic with four, and Ascendant with five. Gear gains any missing tier sockets on load and keeps its gems. Gems are socketed and returned intact on the Enchant tab. Taking a gem out needs a free bag cell. Eligible normal creatures have a 1% gem chance, doubled or tripled by stars. Elites use their own 8% chance and bosses use 20%. World chests roll independently for one of the twelve gem kinds on first open after each fill. Normal creatures, elites and chests roll 50% Uncommon, 35% Rare and 15% Legendary. Bosses roll 35% Rare and 65% Legendary. Gem rarity has its own table at every world boss step. Splintering copies, raised Headsman fighters and the earlier Frozen King phases grant no gems. The values below are for a Rare gem; an Uncommon gem gives 60% of them and a Legendary gem 160%. What a gem does depends on what it sits in.
+Sockets sit in weapons, bows, shields, armor, capes, packs, trinkets and tools (scythes and shovels included), including MeadWorks gear. Common starts with no sockets, Uncommon with one, Rare with two, Legendary with three, Mythic with four, and Ascendant with five. Gear gains any missing tier sockets on load and keeps its gems. Gems are socketed and returned intact on the Enchant tab. Taking a gem out needs a free bag cell. Eligible normal creatures have a 1% gem chance, doubled or tripled by stars. Elites use their own 8% chance and bosses use 20%. World chests roll independently for one of the twelve gem kinds on first open after each fill. Normal creatures, elites and chests roll 50% Uncommon, 35% Rare and 15% Legendary. Bosses roll 35% Rare and 65% Legendary. Gem rarity has its own table at every world boss step. Splintering copies, raised Headsman fighters and the earlier Frozen King phases grant no gems. The values below are for a Rare gem; an Uncommon gem gives 60% of them and a Legendary gem 160%. What a gem does depends on what it sits in.
 
 | Gem | In a weapon | In armor | In a shield |
 | --- | --- | --- | --- |
@@ -335,6 +335,23 @@ Sockets sit in weapons, bows, shields, armor, capes, packs, trinkets and tools, 
 | Moonstone | +6 lightning damage | +15% lightning resistance | A parry sparks 8 damage to enemies within 4 m |
 | Rose Quartz | 2% of damage dealt returned as health | Food healing +10% | Heals allies within 4 m, 1 a second |
 | Opal | +2 damage of each element | +5% all resistances | +5% block power and +5% armor |
+
+Tools (Hammer, Hoe, Cultivator, Fishing rod, Scythe, Shovel and pickaxes), trinkets and capes have their own effects. Axes count as weapons; packs and other armor use the armor column.
+
+| Gem | In a tool | In a trinket | In a cape |
+| --- | --- | --- | --- |
+| Garnet | +10% damage to trees, rocks and ore | +10% adrenaline gained | +10 max health |
+| Sunstone | 5% chance of one extra drop | Trinket effect lasts 15% longer | Cold and Freezing are 50% weaker |
+| Citrine | -15% stamina per use | +15% adrenaline from dodges | -10% run stamina |
+| Peridot | -25% durability wear | Adrenaline fades 25% slower | Wet wears off 50% sooner |
+| Jade | +0.5 health regeneration a second while held | Heals 10 when the trinket triggers | +1 health regeneration a second out of combat |
+| Aquamarine | +5% move speed while held | +10% move speed for 5 s when it triggers | -15% swim stamina |
+| Sapphire | +1 stamina regeneration a second while held | Restores 20 stamina when it triggers | -15% jump stamina |
+| Amethyst | +15% skill gain for the tool's skill | Restores 15 eitr when it triggers | -25% noise while sneaking |
+| Onyx | +20% max durability | +10 armor for 5 s when it triggers | -20% fall damage |
+| Moonstone | Hits on rock and ore splash 15% to rock within 2 m | The trigger sparks 10 lightning damage within 4 m | +5% move speed in rain and storms |
+| Rose Quartz | +20 carry weight while held | The trigger heals allies within 4 m for 10 | Rested lasts 10% longer |
+| Opal | +4% resource damage, -5% stamina per use, -8% wear | +5% adrenaline gained, effect lasts 5% longer | -5% run, swim and jump stamina |
 
 ### Enchant
 The Enchant tab has five actions: Socket, Cut socket, Fuse gems, Reroll and Ascend. Every action works at any crafting station you can use, within that station's own reach, so a wider Station reach in Crafting counts. A ward does not stop it, as with the game's own stations. Paid changes show the outcome, cost and odds. With Crafting installed and its Use nearby chests setting on, Cut socket, Fuse gems, Reroll and Ascend count and pay their materials, gems and steering trophies from your bag first and then from nearby crafting chests. The gems offered for a socket include those in the same chests, and the gem you choose is taken from your bag or its chest as the socket is filled. By default they ask for a second press. In Crafting settings, turn off Confirm enchanting for one-press enchanting or Confirm upgrades for one-press Ascend. The item and compare tooltips and the Enchant action detail show the name and actual scaled effect of each inscription. Socket lines show each gem’s effect at its own rarity. Reroll and Ascend use only vanilla materials. Number the rarity tiers Common 0 through Ascendant 5 for the costs below. Torches and other expendable items cannot gain rarity or be enchanted. Recycle an already-enchanted item to recover its socketed gems.
