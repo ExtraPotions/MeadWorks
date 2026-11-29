@@ -173,8 +173,6 @@ The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, 
 | Seeker | Stamina regeneration +7% |
 
 ### Smoother play on servers
-On a server you have joined, objects that leave your active area disappear from play immediately and finish unloading in batches of up to 25 per frame. The queue clears at once behind a loading screen. Solo games and the host use the game’s usual unload schedule.
-
 Reduce distant player cloth is on by default. It reduces cloth simulation and offscreen animation for distant, idle players. Player limit starts at 10 and can be raised to 64 on Steam after restarting the world. Crossplay keeps its native limit of 10.
 
 These Advanced settings are off unless noted.
