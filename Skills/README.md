@@ -121,7 +121,7 @@ Press F8 and open the Skills page. Every setting row has a hover tip describing 
 | Tool stamina | 1 | Admins | Multiplies stamina spent on building and attacks marked as home items by the game, such as hammer or hoe work (0 to 3). Advanced. |
 | Food health | 1 | Admins | Food health multiplier (0.05 to 3). Advanced. |
 | Food stamina | 1 | Admins | Food stamina multiplier (0 to 3). Advanced. |
-| Food eitr | 1 | Admins | Food eitr multiplier (0 to 3). Advanced. |
+| Food eitr | 1 | Admins | How much eitr a food gives, times the game's amount. 1 is the game's own amount (0 to 3). Advanced. |
 | Food duration | 1 | Admins | How long a food lasts, times the game's time (0.05 to 3). Advanced. |
 | Eat again | 0.5 | Admins | The share of a food's time still left at which it can be eaten again (0 to 1). 0.5 is halfway. Higher means sooner. Advanced. |
 | Food slots | 3 | Admins (fixed) | How many foods can be eaten at once (1 to 5). 3 keeps the game's own food row. Advanced. |

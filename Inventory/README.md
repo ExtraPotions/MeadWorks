@@ -13,8 +13,8 @@ A larger inventory, a new inventory screen, chests that several players can use,
 ## What it does
 
 ### Carry more
-- **Inventory size.** Choose the height of your inventory: 4 to 8 rows of the game's 8 columns, the action bar included. The default is the game's 8 by 4. A smaller size is refused while an item is in a slot it would remove.
-- **Stack multiplier.** Multiplies how many of an item fit in one stack. It is 2 by default. MeadWorks trophies and foods stack like the game item they copy. Existing oversized stacks keep their item counts. Coins are fixed at 999 outside COINS and ignore this setting.
+- **Bag height.** Choose the height of your inventory: 4 to 8 rows of the game's 8 columns, the action bar included. The default is the game's 8 by 4. A smaller size is refused while an item is in a slot it would remove. Bag height and Chest height size their own windows. Bag height keeps its saved value.
+- **Stack multiplier.** Multiplies how many of an item fit in one stack. It is 2 by default. With Crafting, it also multiplies the input and fuel capacity of smelter-type stations. MeadWorks trophies and foods stack like the game item they copy. Existing oversized stacks keep their item counts. Coins are fixed at 999 outside COINS and ignore this setting.
 - **Per-item stacks.** A file you write, `config/MeadWorks/inventory/stacks.json`, gives single items a stack size of their own, 1 to 9999, for example `[ { "item": "Wood", "stack": 200 } ]`. A listed item ignores the multiplier; weight still follows it. Coins, keys and items the game does not stack keep their own limits. The file is read at the next world start, and a server's table applies to everyone connected. To stop using the table, leave `[]` in the file.
 - **Base carry weight.** How much you can carry before worn gear and effects add to it, 100 to 1000. 300, the default, is the game's own value.
 - **Portals take all items.** Off uses the world's normal cargo rules. On overrides the world's cargo setting, allowing normally restricted items such as ore and metal through portals and clearing their no-portal mark and tooltip.
@@ -40,7 +40,7 @@ The inventory screen is three windows side by side: equipment at the left, the b
 - **Utility slots.** With the server's Utility slots setting at 2, a second utility item is worn beside the first.
 - **Trinkets.** The Character tab has two trinket slots. A trinket goes into the first empty one, and a third replaces the first. Dropping one worn trinket on the other slot swaps them, and the same trinket cannot fill both. The second trinket stays in the bag, marked, so a game without MeadWorks still loads it.
 - **Quality stars.** A cell with an upgradable item shows a gold star and its quality level, ★1 to ★4, in the bag, the equipment window, the chest and on the action bar. Items that cannot be upgraded show none.
-- **Equipment panel.** The Character tab shows what you wear.
+- **Equipment panel.** The Character tab shows what you wear. The inventory opens on that tab, and empty trinket slots line up with the other equipment slots. Equipping a replacement from the bag takes the previous hand item's action bar slot. Equipping from the action bar keeps that slot.
 - With Equipment's Dual wield on, dropping a supported one-handed weapon from the bag onto either hand slot follows equip order: first main, then off, with later weapons replacing the off hand. Shields keep their native left-hand placement. Unequipping the main does not move an off-hand weapon to it.
 
 ### Chests
@@ -60,7 +60,7 @@ Two numeric settings, fixed to Admins, change player-built stationary storage. T
 
 Chest width (3 to 8) and Chest height (2 to 8) are slot counts for every player-built chest. Each dimension keeps at least its native size, up to 8, so the defaults 3 and 2 keep every chest native. A change applies at once to every loaded chest, the one you have open included, and to every other chest when it loads. A chest nobody has opened never loses a slot that holds an item. When a player opens a chest that is larger than the setting, or the setting is lowered while the chest is open, it shrinks at once: items outside the new grid move into its free cells, and what still does not fit drops at that player's feet. Old width settings above the default migrate to wood-chest widths 6 and 7; old row settings stay 2 to 6. Owners publish dimensions for viewers and ownership changes.
 
-The inventory keeps the game's 8 columns; a character saved with wider rows by an earlier version keeps every item. Inventory height is 4 to 8 total rows, including the action bar. Saved bag-row settings migrate by adding the action bar once. Solo players, hosts and admins retain control of all three settings.
+The inventory keeps the game's 8 columns; a character saved with wider rows by an earlier version keeps every item. Bag height is 4 to 8 total rows, including the action bar. Saved bag-row settings migrate by adding the action bar once. Solo players, hosts and admins retain control of all three settings.
 
 World loot chests, pots, gifts, carts, Karve, longship and Drakkar storage keep their native sizes. Chest settings are not applied on servers without MeadWorks.
 
@@ -93,11 +93,11 @@ Press F8 and open the Inventory page. Every setting row has a hover tip describi
 
 | Name | Default | Who can change | What it does |
 | --- | --- | --- | --- |
-| Inventory height | 4 | Admins (fixed) | Total rows including the action bar, 4 to 8. Occupied rows are kept when shrinking. |
+| Bag height | 4 | Admins (fixed) | Bag height, 4 to 8 total rows, including one for the action bar. A row that holds an item is kept when shrinking. |
 | Food slots | 3 | Everyone | 1 to 5 cells. Removed items return to the bag or remain reachable until space is free. Advanced. |
 | Mead slots | 3 | Everyone | 1 to 5 cells. Removed items return to the bag or remain reachable until space is free. Advanced. |
 | Ammo slots | 3 | Everyone | 1 to 5 cells. Removed items return to the bag or remain reachable until space is free. Advanced. |
-| Stack multiplier | 2 | Admins (fixed) | Multiplies how many of an item fit in one stack (1 to 10). |
+| Stack multiplier | 2 | Admins (fixed) | Multiplies item stack sizes (1 to 10) and the input and fuel capacity of smelter-type stations with MeadWorks Crafting. Listed items use the size in config/MeadWorks/inventory/stacks.json. |
 | Base carry weight | 300 | Admins | How much you can carry before worn gear and effects add to it, from 100 to 1000 (300 is the game's own value). |
 | Portals take all items | Off | Admins | Overrides the world's normal cargo restrictions while enabled. Advanced. |
 | Keep on death | Nothing | Admins (fixed) | Nothing, Worn and action bar, or Everything. Hover for what each choice keeps. |
@@ -111,19 +111,19 @@ Press F8 and open the Inventory page. Every setting row has a hover tip describi
 | Chest width | 3 | Admins (fixed) | Columns of every player-built chest, 3 to 8; a chest never gets fewer than its native columns. Applies to every chest at once; a larger chest shrinks when it is next opened, and what no longer fits drops at the opener's feet. |
 | Chest height | 2 | Admins (fixed) | Rows of every player-built chest, 2 to 8; a chest never gets fewer than its native rows. Applies to every chest at once; a larger chest shrinks when it is next opened, and what no longer fits drops at the opener's feet. |
 | Shared chests | On | Admins (fixed) | More than one player can use the same chest at the same time. |
-| Sort chests on close | Off | Everyone | Merges and sorts chests you close. |
+| Sort chests on close | Off | Everyone | Sorts and merges a chest when you close it. Your own preference, off by default; other players choose for themselves. |
 | Safe item move | Off | Everyone | An item is dropped on the ground only while the drop key is held, so a slip of the mouse drops nothing. |
 | Drop key | Ctrl+Mouse0 | Everyone | Hold it while you move an item out of the inventory to drop it. Used while Safe item move is on. Advanced. |
 | Confirm trash | On | Everyone | Asks before the trash destroys an item. Off destroys a dropped item at once. |
-| Trash key | Delete | Everyone | Destroys the item picked up on the pointer, or the whole stack under it in your bag or action bar, as the trash does. Worn and quest items are kept. Advanced. |
+| Trash key | Delete | Everyone | Trashes the dragged item or the stack under the pointer in the bag or chest. Unlock a bag cell before trashing its item. Advanced. |
 | Store nearby | Ctrl+Q | Everyone | Puts what you carry into nearby chests that already hold the same item. Worn and hotbar items stay with you. |
 | Auto pickup | On | Everyone | Loose items near you glide to you and are picked up when they fit in your inventory. |
 | Pickup radius | 4 | Admins | How near a loose item must be to be picked up, in meters (1 to 10). |
 | Pickups per frame | 8 | Admins | The most items taken in one frame (1 to 20). Advanced. |
 | Pickup key | Shift+V | Everyone | Turns auto pickup on and off. Advanced. |
-| Food 1 to Food 5 | None, None, None, None, None | Everyone | The keys that eat the food in each Food cell. Advanced. |
-| Mead 1 to Mead 5 | Alt+Z, Alt+X, Alt+C, None, None | Everyone | The keys that drink the mead in each Mead cell. Advanced. |
-| Ammo 1 to Ammo 5 | Alt+1, Alt+2, Alt+3, None, None | Everyone | The keys that ready the ammo in each Ammo cell. Advanced. |
+| Food 1 to Food 5 | None, None, None, None, None | Everyone | Eats the food in that cell, with the same checks, animation and cooldown as using it from the bag. Advanced. |
+| Mead 1 to Mead 5 | Alt+Z, Alt+X, Alt+C, None, None | Everyone | Drinks the mead in that cell, with the same checks, animation and cooldown as using it from the bag. Advanced. |
+| Ammo 1 to Ammo 5 | Alt+1, Alt+2, Alt+3, None, None | Everyone | Selects that cell's ammo for the bow or crossbow you have out, the same as right-clicking the cell. Advanced. |
 
 ## Slot mod compatibility
 

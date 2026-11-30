@@ -199,7 +199,7 @@ Leeching and Sanguine heal from a direct hit. Poison and burning ticks carry no 
 
 ### Bosses
 - **Boss order.** On by default. A boss's first summon requires the previous boss to have been defeated on that world: Eikthyr, The Elder, Bonemass, Moder, Yagluth, The Queen, Fader, then Kall Fimbulbringer. A boss already defeated on the world can always be summoned again. Kall Fimbulbringer counts once his final phase is defeated.
-- **Aspects.** A boss can fight with any of 31 aspects: extra abilities that change the fight. Aspects per boss, under Advanced, sets the base count (1 by default, 0 to 2), and each aspect has a switch in the Advanced Boss aspects picker. With Rotating altar aspects on, hover over an altar to see the aspects its boss will have and the time until they shift. Every 15 seconds, the altar rolls from all enabled aspects. Everyone sees the same roll at the same altar. Summoning locks in the aspects shown when you press, including the element for Elementalist and the extra aspects from repeat stars. Repeat stars do not rotate. Draining and Sundering, Unshakable and Brutal, Warcaller and Summoner, and Steadfast and Shielded never roll together. With rotation off, aspects roll at random when the boss appears.
+- **Aspects.** Hovering an aspect shows its title and description in the settings tooltip style. A boss can fight with any of 31 aspects: extra abilities that change the fight. Open the Boss aspects row to set the base count (1 by default, 0 to 2) and choose which aspects can roll. With Rotating altar aspects on, hover over an altar to see the aspects its boss will have and the time until they shift. Every 15 seconds, the altar rolls from all enabled aspects. Everyone sees the same roll at the same altar. Summoning locks in the aspects shown when you press, including the element for Elementalist and the extra aspects from repeat stars. Repeat stars do not rotate. Draining and Sundering, Unshakable and Brutal, Warcaller and Summoner, and Steadfast and Shielded never roll together. With rotation off, aspects roll at random when the boss appears.
 - **Repeat boss stars.** A boss shows one star for every time it has been defeated before, up to ten. Each star adds 20% health and 10% damage. Each also adds one aspect to the base count, up to six total, subject to the enabled aspects and their exclusions. With the default base, bosses have two aspects at one star, three at two stars and six from five stars on.
 - **Boss damage board.** Tracks each player's boss damage and shows the results after the boss dies, with Player, Damage dealt and Damage taken columns. It stays for 30 seconds and closes with Escape or its Close button.
 - **Boss hints.** Traders and the forge give a hint about the next boss the world has not defeated.
@@ -243,7 +243,7 @@ The altar hover describes each aspect and shows the combined loot multiplier, ca
 | Ember Trail | ×1.3 | Where it walks, the ground burns for 4 s, in its biome's element: fire, frost or poison. |
 
 ### New creatures
-Thirteen creatures join the world. Each has a spawn switch under Advanced, and all thirteen are on by default. In crypts they join the skeleton and draugr spawners at low weight. Most carry a look of their own: props from the game's meshes, a larger or different held weapon, and eyes in a color of their own. Drops marked Equipment, and the trophies, need Equipment installed.
+Thirteen creatures join the world. Each has a spawn switch under Advanced → Custom creatures, and all thirteen are on by default. In crypts they join the skeleton and draugr spawners at low weight. Most carry a look of their own: props from the game's meshes, a larger or different held weapon, and eyes in a color of their own. Drops marked Equipment, and the trophies, need Equipment installed.
 
 | Creature | Where | Drops |
 | --- | --- | --- |
@@ -308,29 +308,28 @@ Press F8 and open the Creatures page. Every setting row has a hover tip describi
 | Drops per level | 1 | Admins | How much each elite level adds to what the creature drops. Advanced. |
 | Offspring inherit elite | On | Admins | The young of a tamed elite are elite too. Advanced. |
 | Boss order | On | Admins | Bosses must be beaten in order the first time on a world. Previously defeated bosses can always be summoned again. |
-| Boss aspects | On | Admins | Bosses fight with aspects: extra abilities that change the fight. |
-| Aspects per boss | 1 | Admins | Base aspect count (0 to 2). Each repeat star adds one, up to six total. Advanced. |
+| Boss aspects | On | Admins | Bosses fight with aspects: extra abilities that change the fight. Open this row to choose which aspects can roll. Each aspect is on by default and has its own server permission. |
+| Aspects per boss | 1 | Admins | In the Boss aspects subpage. Base aspect count (0 to 2). Each repeat star adds one, up to six total. |
 | Rotating altar aspects | On | Admins | Shows the next boss aspects and a countdown on the altar. The roll shifts every 15 seconds; summoning locks in the current roll. |
-| Boss aspects (Choose) | All On | Admins | Opens the aspect picker below. Advanced. |
 | Repeat boss stars | On | Admins | A boss gains one star per prior defeat, up to ten. Each adds 20% health, 10% damage and one aspect, up to six aspects total. |
 | Boss damage board | Off | Admins | Tracks each player's boss damage and shows the results after the boss dies. |
 | Boss hints | On | Everyone | Traders and the forge give a hint about the next boss the world has not defeated. |
 | Boss loot for every player | On | Admins | When a boss dies, every player near enough gets a full set of its drops. |
 | Horde spawns | Off | Admins | Hostile creatures spawn in larger groups, and each one is weaker to match. |
 | Horde size | 2 | Admins | How many times larger a horde is than a normal spawn (1 to 4). Advanced. |
-| Ossuary Knifer | On | Admins | Allows this creature to spawn. Advanced. |
-| Ossuary Blademan | On | Admins | Allows this creature to spawn. Advanced. |
-| Ossuary Hewer | On | Admins | Allows this creature to spawn. Advanced. |
-| Ossuary Crusher | On | Admins | Allows this creature to spawn. Advanced. |
-| Ossuary Lancer | On | Admins | Allows this creature to spawn. Advanced. |
-| Ossuary Reaper | On | Admins | Allows this creature to spawn. Advanced. |
-| Ossuary Archer | On | Admins | Allows this creature to spawn. Advanced. |
-| Ossuary Bolter | On | Admins | Allows this creature to spawn. Advanced. |
-| Crypt Headsman | On | Admins | Allows this creature to spawn. Advanced. |
-| Greydwarf Stonecaster | On | Admins | Allows this creature to spawn. Advanced. |
-| Rimehide Jotun | On | Admins | Allows this creature to spawn. Advanced. |
-| Coffer Lurker | On | Admins | Allows this creature to spawn. Advanced. |
-| Abyssal Tendriler | On | Admins | Allows this creature to spawn. Advanced. |
+| Ossuary Knifer | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Ossuary Blademan | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Ossuary Hewer | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Ossuary Crusher | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Ossuary Lancer | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Ossuary Reaper | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Ossuary Archer | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Ossuary Bolter | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Crypt Headsman | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Greydwarf Stonecaster | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Rimehide Jotun | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Coffer Lurker | On | Admins | Allows this creature to spawn. In Custom creatures. |
+| Abyssal Tendriler | On | Admins | Allows this creature to spawn. In Custom creatures. |
 | Attack warnings | On | Admins | The Headsman, Jotun and Tendriler show a warning before their special attacks. Off hides only the warnings; the special attacks still happen. Advanced. |
 | Headsman moves | On | Admins | The Crypt Headsman uses his own moves, such as the axe throw. Advanced. |
 | Headsman rise pair | Off | Admins | When the Crypt Headsman's axe lands, it can raise short-lived fighters near the spot. Headsman moves must be on. Advanced. |
@@ -341,11 +340,11 @@ Press F8 and open the Creatures page. Every setting row has a hover tip describi
 | Damage numbers | On | Everyone | Shows floating numbers for the damage you deal and the healing you get. |
 | Show mutations on nameplates | On | Everyone | Shows group-colored mutation names above an elite's name. Mutation effects are listed in the Compendium. |
 | Effect density | Normal | Everyone | How many of the mutations' particle effects are drawn on your screen. Advanced. |
-| Loot rules data (synced) | empty | Admins | The loot rules the server sends to its players. The server fills it in; leave it as it is. Advanced. |
+| Loot rules data (synced) | empty | Admins | The loot rules the server sends to its players. The server fills in this internal value. |
 
-### Boss aspect picker settings
+### Boss aspect settings
 
-Each switch below is in the Advanced Boss aspects picker. Effects and loot multipliers are listed under Bosses.
+Open the Boss aspects row to find these switches and the Aspects per boss slider. Effects and loot multipliers are listed under Bosses.
 
 | Name | Default | Default permission |
 | --- | --- | --- |
@@ -384,6 +383,7 @@ Each switch below is in the Advanced Boss aspects picker. Effects and loot multi
 ## Known limits
 
 - Glider increases airborne movement speed; it does not slow falling or grant flight.
+- Elite creatures follow Valheim's ownership handoffs. A dedicated server can hold creature data while a nearby player simulates the creature.
 - Creature definitions, custom spawns, elites, mutations, boss aspects and creature loot changes stay off while you are on a server without MeadWorks. They return when you leave it.
 - Creatures that MeadWorks adds disappear from a server's saved world when Creatures is not installed on that server.
 - Creature drops that are MeadWorks items need Equipment on the server and the players.

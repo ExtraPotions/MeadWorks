@@ -93,7 +93,7 @@ Press F8 and open the Cheats page. Every setting row has a hover tip describing 
 | Ghost mode | Off | Admins | Turns the game's ghost mode on or off: creatures do not notice you. |
 | Fly | Off | Admins | Turns the game's free flight on or off. |
 | Noclip | Off | Admins | Move freely through terrain, rocks, trees, pieces, doors and creatures with the fly controls. |
-| One-hit kill | Off | Admins | Raises your damage against creatures and finishes a capped hit when your game simulates the target. |
+| One-hit kill | Off | Admins | Every damaging hit you land on a creature kills it, bosses included. In multiplayer, a boss or elite another player's game is running can survive if it caps damage. |
 | No build cost | Off | Admins | Building takes no materials. |
 | Wind behind the boat | Off | Admins | Gives your boat a tailwind while you steer it and your game simulates it. Other boats keep their wind. |
 | Cheat flags tab | Off | Admins | Shows active cheat chips under the compass, below its pin-distance line. |
