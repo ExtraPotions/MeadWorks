@@ -1,6 +1,6 @@
 # MeadWorks Skills
 
-The Forsaken powers work all the time and grow with every defeat of their boss. The inventory gains tabs for perks, catch records, achievements, trophies and texts. Settings are on the Skills page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
+Forsaken powers can run passively and grow with every defeat of their boss. The inventory gains tabs for perks, catch records, achievements, trophies and texts. Settings are on the Skills page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
 ![Passive powers hud](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Skills/01-passive-powers-hud.png)
 ![Achievements](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Skills/02-achievements.png)
@@ -10,9 +10,9 @@ The Forsaken powers work all the time and grow with every defeat of their boss. 
 ## What it does
 
 ### Passive Forsaken powers
-Every Forsaken power you have earned works all the time, not only while it is the power you picked at the altar. A boss counts for you when you are within the kill credit range as it dies. On a server, the server checks that the boss died where the report says before it counts.
+An earned Forsaken power can run as a passive even when another power is selected. A boss counts for you when you are within the kill credit range as it dies. On a server, the server checks that the boss died where the report says before it counts.
 
-- **Attuning.** Open the Trophies tab of the inventory and switch Attune on or off for each power. You can attune up to the Attuned power limit at once (3 by default). Attuning one more releases the one you attuned first. A limit of 0 removes the limit. A power row says Attuned or Not attuned on its own. The power you picked at the altar also says Ready, or counts down its cooldown.
+- **Attuning.** Open the Trophies tab of the inventory and switch Attune on or off for each earned power. Your most recently attuned powers run, up to the Attuned power limit (3 by default, 0 for unlimited). Switching another power on at the limit switches off the oldest attunement. Picking a power at its stone attunes it as the newest and keeps your other choices. A saved choice outside the running limit reads Over limit. The selected power also says Ready or counts down its cooldown.
 - **Mastery.** Each power has seven levels. Level 1 is the power itself. Each further defeat of its boss, counted for your character, raises the level by one, up to level 7. Hover a power in the Trophies tab or an attached boss trophy at its stone to see whether you have earned it, your kills, its level, the bonuses you have now and what the next level adds, an active buff's tooltip shows that same level and those bonuses, and its HUD row shows the level after the power's name with those bonuses under it. While a power's buff is active, its Trophies power row also shows the buff's own details. This works while the crafting window covers the HUD effects column. Mastery bonuses come on top of the power:
 
 | Power | Level 2 | Level 3 | Level 4 | Level 5 | Level 6 | Level 7 |
@@ -29,15 +29,15 @@ Every Forsaken power you have earned works all the time, not only while it is th
 A tool that both chops and mines gets the larger of its two bonuses, never both.
 
 - **Effects list.** With Passive powers HUD on, your passive powers are rows in your active effects, each with the power's icon and name, in the game's own order. An attuned power reads Active. The power you picked at the altar reads Ready or counts down its cooldown. Each row shows the power's mastery level after its name and, on a smaller line under it, the bonuses it gives you now, such as "Health regen +15%, Poison resist 100%".
-- **Strength.** Mastery bonuses are always at full strength. Which earned powers act is the Attune switch on the Trophies tab.
+- **Strength.** Mastery bonuses are always at full strength.
 
 ### Saved with the character
-- **Attunements.** Your attunements are saved in the character file, so they follow it to any world or server. An earned power is attuned by default. When you go over the limit, the one attuned first is released, and switching a power off and on again makes it the newest.
+- **Attunements.** Your choices and their order are saved with your character and follow it to any world or server. A newly earned power is attuned by default. Earning another power or lowering the limit leaves your choices saved. Raising the limit brings the older attunements back.
 - **Mastery.** Each power's kill count is saved on the character too, with a receipt for each counted boss death, so one death never counts twice.
-- **On a server.** The server checks boss kill credit and controls the attune limit. A stricter server limit releases the oldest excess attunements; earned mastery remains, and you can attune those powers again when the limit allows it. Passive Forsaken powers starts at Everyone.
+- **On a server.** A MeadWorks server checks boss kill credit and controls the attune limit. Your local limit applies in solo play, when you host, and on servers without MeadWorks. A stricter server limit pauses the oldest excess attunements until the limit allows them to run again. Passive Forsaken powers starts at Everyone.
 
 ### Existing characters
-The first time Skills loads a character, a Forsaken power it already holds from the game counts as earned at level 1. Each defeat after that adds one level. Earlier kills are not counted back from the game's statistics. A power you had switched off under the old passive settings starts unattuned on each character.
+The first time Skills loads a character, a Forsaken power it already holds from the game counts as earned at level 1. Each defeat after that adds one level. Earlier kills are not counted back from the game's statistics. A power you had switched off under the old passive settings starts unattuned on characters without a saved choice for it.
 
 ### Admin
 Grant all, for a solo player, the host or an admin, gives your own character every boss power and leaves mastery you already earned in place. Reset progression clears that character's mastery counts, attunement choices and kill receipts, and it asks first. Both are disabled for non-admin clients and leave the game's own powers and the world's boss progress alone. There is no per-boss give or reset.
