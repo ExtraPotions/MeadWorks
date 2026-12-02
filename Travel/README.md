@@ -42,6 +42,14 @@ Claimed beds you have seen get their own Owned bed pins. Travel remembers them w
 ### Ships and paved roads
 On board, the HUD can show ship speed and hull health. Ship propulsion and Ship steering both start at 1, the game's usual sail, paddle and rudder response. Logging out aboard a ship remembers your spot on its deck. When the ship can be found and loaded on your next login in that world, you return to that spot, even if it moved. If the ship is unavailable or you saved a newer logout point with Travel disabled, the game uses its normal login point.
 
+### Ship gates
+
+Ship gates are off by default. Build two pillars on either side of each berth with native wood or stone pieces. For a route named Sound, place signs reading `Ship gate: Sound 1L` and `Ship gate: Sound 1R` at one berth, then `Ship gate: Sound 2L` and `Ship gate: Sound 2R` at the other. Label left and right as you face the direction a ship should travel through the gate. Use letters, numbers, hyphens or underscores for the route name and keep the berth clear of other boats and structures.
+
+Turn on **Ship gates** on the Travel settings page. Stop a native ship anywhere between the pillars and choose **Open** on **Ship gate crossing**. In solo play or as the host, open it while aboard to cross with the ship. If you joined a MeadWorks server, open it from dry shore near the ship. Remote crossings leave players ashore and require both berths to be clear of active wards. Other players near the ship need to be on dry ground. Put loose cargo in the hold before crossing. The hold and any riders must pass the world’s portal item rules, including Inventory’s Portals take all items setting. The server loads distant berths as needed. In the plain game the pillars and signs are ordinary building pieces.
+
+The hold and any rider crossing with the ship follow the world's portal item rules, including **Portals take all items**. If the item rule blocks a crossing, the message identifies the inventory to check. A refusal stays on screen and says why. After a crossing, or if the move is rolled back, the hold returns to the owner it had before the crossing.
+
 The Paved-road bonus (%) defaults to 10. Jog and run faster and use less running stamina while on paved ground. The bonus does not apply on floors, aboard ships, while swimming or in the air.
 
 ### Picking a portal
@@ -95,6 +103,8 @@ Press F8 and open the Travel page. Every setting row has a hover tip describing 
 | Shortest portal wait | 0.5 | Everyone | Minimum wait, or minimum hold after placement on loading trips (0.1 to 8 seconds, capped at the native hold). Loading can take longer. |
 | Far portal range | 10,000 | Everyone | The distance in meters at which the game's full wait applies (100 to 20,000). |
 | Portal effects | 50% | Everyone | Scales portal fire, light, hum and swirl from 0% (off) to 100% (the game's normal effects), in steps of 5%. |
+| Ship gates | Off | Admins | Allows a stopped ship and its hold to cross between paired gates. |
+| Ship gate crossing | | Host and joined MeadWorks players | Opens the crossing confirmation at a paired gate. On a remote server, stand ashore near the stopped ship. |
 | Ship propulsion | 1 | Admins | Multiplies each ship's sail and paddle force, from 0.5 to 2 (1 keeps its original force). |
 | Ship steering | 1 | Admins | Multiplies each ship's rudder response and steering force, from 0.5 to 2 (1 keeps its original steering). |
 | Paved-road bonus (%) | 10 | Admins | Increases jog and run speed and reduces running stamina use on paved terrain by this percent (0 to 20; 0 disables it). |
@@ -115,7 +125,7 @@ Press F8 and open the Travel page. Every setting row has a hover tip describing 
 | 24-hour clock | On | Everyone | Shows the time as 14:30 rather than 2:30 PM. |
 | Transport markers | On | Everyone | Shows a discovered portal's tag, and the last place you left a boat or cart you built or used. |
 
-The chips in the side panel set the same switches as Show Home pins and the rest. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Portal travel, Map pin travel, Ship propulsion, Ship steering and Paved-road bonus (%) use a world-wide value under either permission. Other rows use each player’s own value under Everyone and the server value under Admins. Solo players can edit every row.
+The chips in the side panel set the same switches as Show Home pins and the rest. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Portal travel, Map pin travel, Ship propulsion, Ship steering, Ship gates and Paved-road bonus (%) use a world-wide value under either permission. Other rows use each player’s own value under Everyone and the server value under Admins. Solo players can edit every row.
 
 ## Known limits
 

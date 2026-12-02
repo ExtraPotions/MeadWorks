@@ -187,7 +187,7 @@ Steam send rate, negotiated compression and per-player ZDO priority are Core set
 
 ### Raids
 
-Raids last a server-chosen 3-10 minutes. Built-in seasonal pacing reduces raid frequency and chance. Troll raid creatures require Bonemass defeated in the world and, for player-based raids, by the spawning player. With Creatures installed, raid elites require the spawn biome boss defeated and are limited to one per raid across waves, peers and save/reload.
+Raids last a server-chosen 3-10 minutes. Built-in seasonal pacing reduces raid frequency and chance. Troll raid creatures require Bonemass defeated in the world and, for player-based raids, by the spawning player. With Creatures installed, raid elites require the spawn biome boss defeated and are limited per raid (one, plus one per two bosses defeated) across waves, peers and save/reload.
 
 ## Preset format
 

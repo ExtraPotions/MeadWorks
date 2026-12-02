@@ -10,22 +10,30 @@ Elite creatures with mutations, boss aspects, new creatures for dungeons and bio
 ## What it does
 
 ### Elite creatures
-A creature that spawns can be an elite. An elite has a level from 1 up to its difficulty preset's cap (Mild 3, Normal 3, Hard 7, Brutal 8; Custom uses Max elite level) on top of the game's stars, and carries mutations. Each level adds health, damage and drops and reduces damage taken. By default, an elite has twice the base health at level 1, three times at level 2 and four times at level 3. Each level adds 25% of base damage and one set of drops and cuts damage taken by another 15 percentage points, up to a total reduction of 90% before mutation effects. After those effects, a hit that was not fully blocked still deals at least 10% of the damage it started with. Nameplates have three centered rows: space-separated mutation names in their group colors; the level star before the localized creature name, followed by tame status and the game's alert indicator; then the thin health bar. Creatures without mutations have no mutation row, and plain creatures show their name over health. Boss repeat-defeat stars also appear before the boss name, with boss health and aspects keeping their own HUD rows. Elites also have a body tint and a slightly larger body by level, and effect tells for auras, trails and death bursts. Elites keep their health percentage across saves. A base-game creature loaded without Creatures keeps that percentage of its ordinary maximum health.
+A creature that spawns can be an elite. An elite has a level from 1 up to its difficulty preset's cap (Mild 3, Normal 3, Hard 7, Brutal 8; Custom uses Max elite level) on top of the game's stars, and carries mutations. Each level adds health, damage and drops and reduces damage taken. Elite loot multipliers share a ×5 cap per roll. By default, an elite has twice the base health at level 1, three times at level 2 and four times at level 3. Each level adds 25% of base damage and one set of drops and cuts damage taken by another 15 percentage points, up to a total reduction of 90% before mutation effects. After those effects, a hit that was not fully blocked still deals at least 10% of the damage it started with. Nameplates have three centered rows: space-separated mutation names in their group colors; the level star before the localized creature name, followed by tame status and the game's alert indicator; then the thin health bar. Creatures without mutations have no mutation row, and plain creatures show their name over health. Boss repeat-defeat stars also appear before the boss name, with boss health and aspects keeping their own HUD rows. Elites also have a body tint and a slightly larger body by level, and effect tells for auras, trails and death bursts. Elites keep their health percentage across saves. A base-game creature loaded without Creatures keeps that percentage of its ordinary maximum health.
 
 - **How often.** Elite difficulty is Off, Mild, Normal, Hard, Brutal or Custom. Mild is a 5% chance with half the mutations and levels up to 3. Normal is 15% with levels up to 3. Hard is 25% with 125% of the mutations and levels up to 7. Brutal is 40% with 150% of the mutations and levels up to 8. Custom uses Elite chance %, Max elite level, the level weights and the mutation count under Advanced. Only Custom shows those controls. With Elite levels follow boss kills on, the highest elite level starts at 1 and rises as the world defeats its bosses: the first boss opens level 2, and Normal reaches level 3 after the fifth. When a first boss kill raises the cap for new elites, everyone in the world sees a message in the upper left with the new maximum level. Repeat kills, rejoining and changing difficulty are silent.
 - **Levels and mutations.** An elite of level 1 to 8 carries 1, 2, 3, 4, 4, 5, 5 or 6 mutations. A mutation has a lowest level, and some only roll in certain biomes. Mutations never touch player items, containers or dropped items.
 - **Tint.** The body tint comes from the group of the first mutation: red for Combat, teal for Movement, steel for Defensive, violet for Aura, orange for On death, blue for Elemental, pink for Tricks and green for Beneficial.
 - **Skeleton surprise.** Enabled Ossuary fighters and the Crypt Headsman join the game's skeleton raid: each regular skeleton spawn has an even chance to be one of them, with at most one Headsman alive at a time, the raid keeps its native limit of 20, and the raid elite limit covers them. Their spawn switches control which fighters can appear.
-- **Raids.** No elites or mutations before the spawn biome's boss is defeated in the world. After that, at most one elite per raid, across waves and peers; saving and reloading does not replenish the allowance. Biomes without a native boss key stay plain.
+- **Raid rosters.** After the spawn biome's boss is defeated, a share of a raid's regular spawns arrives as stronger kin: Ossuary fighters and the Crypt Headsman with the Bonemass army's skeletons, Draugr archers and a Draugr Elite with its draugr, Greydwarf Stonecasters with greydwarfs, Ulvs and Fenrings with drakes, Fenrings and a Cultist with wolves at night, Fuling archers with fulings, a Seeker Soldier with seekers, Charred Warlocks and a Fallen Valkyrie with the charred, Charred Warlocks with the charred twitchers, and dual-wielding Krigen and a Hexen with the Jotun. Raids keep their native limits. Custom creatures follow their spawn switches.
+- **Raid elites.** No elites or mutations before the spawn biome's boss is defeated in the world. After that a raid can field one elite, plus one for every two bosses defeated (up to five), across waves and peers; saving and reloading does not refill the allowance. Deep North bases count once the Frozen King is defeated. The Ocean has no boss and stays plain.
+- **Last wave.** In a raid's last third, groups grow by one and spawns come faster, within the same limits.
 - **Never elite.** Bosses, training dummies, the freed prisoners of the Deep North, the Shadows and the Fallen Warrior.
-- **Tamed elites.** A tamed elite keeps its level and mutations but drops no elite loot. Only the mutations that suit a tame act, and they hit only its enemies. The young of a tamed elite are elite too, each mutation with half the chance (Offspring inherit elite).
+- **Tamed elites.** A tamed elite keeps its level and mutations but drops no elite loot. Only the mutations that suit a tame act, and they hit only its enemies. Tamer's Friend still grants its health aura when the carrier is tamed. The young of a tamed elite are elite too, each mutation with half the chance (Offspring inherit elite).
 - **Rewards.** Mutations that pay out when you kill (Eitr Font, Stamina Well, Swift Slayer, Reprieve) pay only the player who lands the kill, within 100 m.
 - **Gem drops.** With Equipment’s gem sockets enabled, a boss has a 20% chance to drop a gem and a wild elite has an 8% chance by default. Set Gem boss drop chance % and Gem elite drop chance % on the Equipment page.
+
+### Difficulty by world day
+
+Enable **Difficulty grows with days** to make creatures stronger as the world ages. The default curve adds 5% every 10 full world days, up to +100%. Day 50 gives +25% and day 100 gives +50%. The Creature Compendium shows the current bonus when you open a creature entry.
+
+The bonus multiplies health and damage after the usual scaling, including repeat boss stars. It multiplies the chance for an eligible new creature to roll elite, up to 100%, and increases eligible drops. Elite and boss loot multipliers share a ×5 cap per roll, even with day difficulty off. The day bonus leaves trophies and gems alone. Bosses still have at most six aspects. Changing the setting or loading the world without MeadWorks removes the day bonus without changing a creature's remaining health fraction.
 
 ### Mutations
 The Compendium has a searchable Mutations page with every name, group color, effect, lowest elite level and allowed biomes. Effects use the Compendium's duration format, such as 1 min 30 s for Trainer. Hover or focus a Compendium mutation row for its full name and effect. Tough, Fast and Regen use neutral steel text; the other names use the group tints above. The nameplate toggle hides the mutation row without hiding stars or tame status.
 
-Elites can roll 130 mutations. Their level and biome determine which mutations are available. Tough (50% more health), Fast (30% faster) and Regen (heals 1% of its health a second) are separate from the eight mutation groups. Existing elites with Treadless keep it.
+Elites can roll 133 mutations. Their level and biome determine which mutations are available, and each group has a fixed share of eligible rolls. Tough (50% more health), Fast (30% faster) and Regen (heals 1% of its health a second) are separate from the eight mutation groups. Existing elites with Treadless keep it.
 
 **Combat**
 
@@ -55,6 +63,8 @@ Elites can roll 130 mutations. Their level and biome determine which mutations a
 | Silencing | 25% chance per hit to block magic and guardian power for 4 s. |
 | Blinding | 25% chance per hit to darken the target's vision for 4 s. |
 | Mad | 25% faster but 20% less health. |
+| Devouring | Swallows smaller wild creatures, one per elite level. Each meal makes it larger, stronger and slower. After two meals it hunts players. |
+| Corrodent | Hits that get through double armor wear and remove another 2% of the affected piece's maximum durability. |
 
 **Movement**
 
@@ -171,6 +181,7 @@ Leeching and Sanguine heal from a direct hit. Poison and burning ticks carry no 
 | Echoing Swing | 15% of hits repeat 0.8 s later for half damage. |
 | Gilded | Runs from its target below 50% health, and drops coins. |
 | Mudbound | Leaves mud patches that slow players standing in them by 25%. |
+| Cloning | Leaves a harmless decoy and hides for up to 8 s. A landed hit or breaking the decoy reveals it. Decoys drop nothing. |
 
 **Beneficial**
 
@@ -299,14 +310,18 @@ Press F8 and open the Creatures page. Every setting row has a hover tip describi
 | Elite difficulty | Normal | Admins | How often elites appear and how high their levels go. Custom uses the weights and mutation count under Advanced. |
 | Max elite level | 3 | Admins | The highest level an elite can spawn at on Custom difficulty (1 to 8). Only shown for Custom. Advanced. |
 | Elite levels follow boss kills | On | Admins | The highest elite level starts low and rises as the world defeats its bosses. |
+| Harder raids | On | Admins | Raids field stronger kin, allow more elites as bosses fall, and press harder in their last third. Only after the biome's boss is defeated. Off: Skeleton surprise keeps its roster and a raid fields one elite. |
 | Defer to another level mod | On | Admins | Stops elite levels from adding health, damage, drops and stars when another level mod is loaded, while mutations still roll. Advanced. |
 | Custom level weights | `70,25,5,3,2,1,1,1` | Admins | For the Custom difficulty: how likely each elite level from 1 to 8 is, as up to eight whole numbers with commas between them. Advanced. |
 | Custom mutation count % | 100 | Admins | For the Custom difficulty: how many mutations elites carry, in percent of the usual number. Advanced. |
 | Health per level | 1 | Admins | How much health each elite level adds, as a part of the creature's own health. Level 1 has twice the health, level 2 three times, level 3 four times. Advanced. |
 | Defense per level | 15 | Admins | How much less damage an elite takes per elite level, in percent, up to a total reduction of 90%. At 15%, an elite takes 85%, 70% and 55% at levels 1, 2 and 3, and 10% at levels 6–8, before mutations. Advanced. |
 | Damage per level | 0.25 | Admins | How much damage each elite level adds, as a part of the creature's own damage. Advanced. |
-| Drops per level | 1 | Admins | How much each elite level adds to what the creature drops. Advanced. |
+| Drops per level | 1 | Admins | How much each elite level adds to what the creature drops, within the combined ×5 loot cap. Advanced. |
 | Offspring inherit elite | On | Admins | The young of a tamed elite are elite too. Advanced. |
+| Difficulty grows with days | Off | Admins | Raises creature and boss health and damage, elite chance and eligible loot as the world ages. |
+| Growth per 10 days % | 5 | Admins | How many percentage points the world day bonus gains every 10 days (0 to 100). |
+| Maximum day bonus % | 100 | Admins | The highest percentage the world day bonus can reach (0 to 1000). |
 | Boss order | On | Admins | Bosses must be beaten in order the first time on a world. Previously defeated bosses can always be summoned again. |
 | Boss aspects | On | Admins | Bosses fight with aspects: extra abilities that change the fight. Open this row to choose which aspects can roll. Each aspect is on by default and has its own server permission. |
 | Aspects per boss | 1 | Admins | In the Boss aspects subpage. Base aspect count (0 to 2). Each repeat star adds one, up to six total. |

@@ -19,6 +19,8 @@ Random rotation starts on. Random spread starts off; enabling it adds a small of
 ### Hoe terrain brush
 Use a square or round brush to repeat the hoe's leveling, raising and path operations over several spots. Stamina, tool wear and any material cost apply per spot. A size of 1 keeps the hoe's usual footprint. With Hoe clears obstacles on, leveling, raising or smoothing clears eligible trees, stumps and logs. Rocks, ore and built pieces stay in place. Change brush size, shape, and Clear obstacles on the Farming settings page. With Restyle game windows on, these controls also appear in the hoe's build window. The piece shows the brush's spot count and total material cost. The build window's shape choices are active above size 1. Settings locked by the server show its value and cannot be changed.
 
+With Level ground selected, choose Lower to cut half a meter, Reset to clear height and paint edits, or Ramp to set two endpoints. Use Last terrain edit to undo up to five eligible edits. With Restyle game windows on, the hoe's build window has a second row: Level offers Native, Lower, Reset and Ramp while Level ground is selected, and Undo shows how many edits it can still undo, out of five. Both use the same values as Terrain tool and Last terrain edit on the Farming page, and a Level choice locked by the server shows its value and cannot be changed. Reset follows the hoe's current ground target, so if lowering moves that target, aim back at the original patch before resetting. Wards, reach and tool costs apply. A remote edit or Undo uses the server's brush and tool when those settings are locked, and it stops at an active ward. Players on a dedicated server can make these edits away from wards and no-build areas. The Hoe card shows the cost of the targeted Lower or Reset edit, and the price per use for Ramp.
+
 ### Replant after harvest
 Replant on harvest starts off. When enabled, harvesting a planted crop can plant the same crop in its place. With Replant style set to Selected crop it plants the crop last chosen in the cultivator menu instead, and the harvested crop when none was chosen this session. The hover text identifies the replacement. Its full seed cost must be removed before it is planted, even with No cost enabled. Crafting's nearby chest setting also supplies these seeds. Wards, build restrictions and the crop's growth requirements still apply. Regrowing bushes and mushrooms are left to their own regrowth.
 
@@ -62,7 +64,7 @@ Planting shortcuts work only with the cultivator equipped, a plant selected, and
 
 F8 always opens MeadWorks settings. F7 remains the creature compendium and F9 remains the game's controller control. The planting toggles can be rebound to controller buttons on the Farming page. Turning replanting on applies to later harvests even after putting the cultivator away.
 
-With PlantEasily loaded, it handles grid placement and replanting. Farming yields its cultivator grid controls and planting shortcuts, including the shared Right Ctrl + arrows, F6 and F10. F8 still opens MeadWorks settings.
+With PlantEasily loaded, it handles grid placement and replanting. Farming yields its cultivator grid controls and planting shortcuts, including the shared Right Ctrl + arrows, F6 and F10. Lower, Reset, Ramp and terrain Undo stand down too. F8 still opens MeadWorks settings.
 
 ## Settings
 
@@ -72,6 +74,8 @@ Press F8 and open the Farming page. Every setting row has a hover tip describing
 | --- | --- | --- | --- |
 | Terrain brush size | 1 | Admins | Sets the brush size (1 to 5, with 1 for a single spot). Advanced. |
 | Terrain brush shape | Square | Admins | Uses a square or round brush. Advanced. |
+| Terrain tool | Native | Admins | Select Level ground on the hoe. Lower cuts half a meter, Reset clears height and paint edits, and Ramp uses two placements with width set by Brush size. Advanced. |
+| Last terrain edit | Undo | Solo, host or joined MeadWorks players | Undo the last nearby terrain edit from this world session and recover its materials. Later terrain changes can prevent undo. Advanced. |
 | Hoe clears obstacles | On | Admins | Leveling, raising or smoothing ground with the hoe breaks trees, stumps and logs that the weakest tool breaks, leaving rocks, ore and built pieces alone. |
 | Giant crop chance | 5% | Admins | Chance that a planted crop grows giant (0% to 25%). |
 | Grid planting | On | Everyone | Change Rows and Columns on the Farming page or in the restyled cultivator build window. The default is 5 by 5. Set them to 1 by 1 to plant one. The grid follows the ghost's rotation. |
@@ -137,6 +141,8 @@ MeadWorks handles settings sync. The host or an authorized admin can set gamepla
 
 ## Known limits
 
+- A paid terrain edit still waiting for the server when you leave settles in the world where you made it. Its hoe wear stays charged in other worlds and in a game without MeadWorks until you return.
+- When Level ground has a material cost (from another mod or server), an edit you have not paid for yet becomes free if the server stops before you pay. The edit itself is kept.
 - Rows and Columns start at 5. Set them to 1 for a single plant on the Farming page or in the restyled cultivator build window.
 - Planted wild plants do not return their planting cost when removed unless Wild plant return is on; a ripe one drops its harvest.
 - Debris removal only sweeps what your own game owns. Another player's leftovers wait for their cultivator.

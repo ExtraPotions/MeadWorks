@@ -40,7 +40,7 @@ The inventory screen is three windows side by side: equipment at the left, the b
 - **Utility slots.** With the server's Utility slots setting at 2, a second utility item is worn beside the first.
 - **Trinkets.** The Character tab has two trinket slots. A trinket goes into the first empty one, and a third replaces the first. Dropping one worn trinket on the other slot swaps them, and the same trinket cannot fill both. The second trinket stays in the bag, marked, so a game without MeadWorks still loads it.
 - **Quality stars.** A cell with an upgradable item shows a gold star and its quality level, ★1 to ★4, in the bag, the equipment window, the chest and on the action bar. Items that cannot be upgraded show none.
-- **Equipment panel.** The Character tab shows what you wear. The inventory opens on that tab, and empty trinket slots line up with the other equipment slots. Equipping a replacement from the bag takes the previous hand item's action bar slot. Equipping from the action bar keeps that slot.
+- **Equipment panel.** The Character tab shows what you wear. The inventory opens on that tab, and empty trinket slots line up with the other equipment slots. Equipping a replacement from the bag takes the previous hand item's action bar slot, unless that slot is locked. Equipping from the action bar keeps that slot.
 - With Equipment's Dual wield on, dropping a supported one-handed weapon from the bag onto either hand slot follows equip order: first main, then off, with later weapons replacing the off hand. Shields keep their native left-hand placement. Unequipping the main does not move an off-hand weapon to it.
 
 ### Chests
