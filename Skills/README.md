@@ -12,6 +12,10 @@ Forsaken powers can run passively and grow with every defeat of their boss. The 
 ### Passive Forsaken powers
 An earned Forsaken power can run as a passive even when another power is selected. A boss counts for you when you are within the kill credit range as it dies. On a server, the server checks that the boss died where the report says before it counts.
 
+Attuned powers and skill perks count toward the shared stat caps with gear. A passive can reduce each of fire, frost, lightning and poison damage by up to 75%, and gear can take the combined reduction to 90%. Attuned Eikthyr uses 60 points of the 75% run, jump and swim stamina caps at level 1. The native effect of a timed cast applies separately.
+
+At level 1, Moder gives 50% frost resistance, the Queen gives 50% poison resistance, Yagluth gives 50% lightning resistance and Fader gives 50% fire resistance. The elemental resistance percentages below include that native resistance where it applies.
+
 - **Attuning.** Open the Trophies tab of the inventory and switch Attune on or off for each earned power. Your most recently attuned powers run, up to the Attuned power limit (3 by default, 0 for unlimited). Switching another power on at the limit switches off the oldest attunement. Picking a power at its stone attunes it as the newest and keeps your other choices. A saved choice outside the running limit reads Over limit. The selected power also says Ready or counts down its cooldown.
 - **Mastery.** Each power has seven levels. Level 1 is the power itself. Each further defeat of its boss, counted for your character, raises the level by one, up to level 7. Hover a power in the Trophies tab or an attached boss trophy at its stone to see whether you have earned it, your kills, its level, the bonuses you have now and what the next level adds, an active buff's tooltip shows that same level and those bonuses, and its HUD row shows the level after the power's name with those bonuses under it. While a power's buff is active, its Trophies power row also shows the buff's own details. This works while the crafting window covers the HUD effects column. Mastery bonuses come on top of the power:
 
@@ -19,16 +23,16 @@ An earned Forsaken power can run as a passive even when another power is selecte
 | --- | --- | --- | --- | --- | --- | --- |
 | Eikthyr | Run stamina -5% | Jump stamina -5% | Speed +3% | Run stamina -5% | Stamina regen +10% | Speed +3% |
 | The Elder | Woodcutting speed +10% | Mining speed +10% | Tool stamina -5% | Woodcutting speed +10% | Mining speed +10% | Tool stamina -5% |
-| Bonemass | Health regen +5% | Poison resist 50% | Health regen +10% | Stagger -5% | Poison resist 100% | Health regen +15% |
-| Moder | Frost resist 50% | Swim speed +5% | Frost resist 100% | Swim stamina -10% | Cold stamina regen +10% | Swim speed +10% |
-| Yagluth | Eitr regen +5% | Magic resist +10% | Eitr regen +10% | Eitr +1/s | Magic resist +15% | Eitr regen +15% |
-| The Queen | Health regen +5% | Carry weight +25 | Poison resist 50% | Eitr regen +5% | Carry weight +50 | Health regen +10% |
-| Fader | Damage +3% | Health, stamina and eitr regen +5% | Damage +3% | Carry weight +25 | Health, stamina and eitr regen +5% | Damage +3% and all resist +10% |
-| Frozen King | Frost resist 50% | Cold stamina regen +5% | Frost resist 100% | Health regen +5% | Speed +3% | Frost resist 100% and health regen +10% |
+| Bonemass | Health regen +5% | Poison resist 50% | Health regen +10% | Stagger buildup -5% | Poison resist 75% | Health regen +15% |
+| Moder | Frost resist 75% | Swim speed +5% | Frost resist stays at 75% | Swim stamina -10% | Cold stamina regen +10% | Swim speed +10% |
+| Yagluth | Eitr regen +5% | Lightning resist 60%. Fire, frost, poison and spirit resist 10% | Eitr regen +10% | Eitr +1/s | Lightning resist 75%. Fire, frost, poison and spirit resist 25% | Eitr regen +15% |
+| The Queen | Health regen +5% | Carry weight +25 | Poison resist 75% | Eitr regen +5% | Carry weight +50 | Health regen +10% |
+| Fader | Damage +3% | Health, stamina and eitr regen +5% | Damage +3% | Carry weight +25 | Health, stamina and eitr regen +5% | Damage +3%. Fire resist 60%, other damage resist 10% |
+| Frozen King | Frost resist 50% | Cold stamina regen +5% | Frost resist 75% | Health regen +5% | Speed +3% | Health regen +10% |
 
 A tool that both chops and mines gets the larger of its two bonuses, never both.
 
-- **Effects list.** With Passive powers HUD on, your passive powers are rows in your active effects, each with the power's icon and name, in the game's own order. An attuned power reads Active. The power you picked at the altar reads Ready or counts down its cooldown. Each row shows the power's mastery level after its name and, on a smaller line under it, the bonuses it gives you now, such as "Health regen +15%, Poison resist 100%".
+- **Effects list.** With Passive powers HUD on, your passive powers are rows in your active effects, each with the power's icon and name, in the game's own order. An attuned power reads Active. The power you picked at the altar reads Ready or counts down its cooldown. Each row shows the power's mastery level after its name and, on a smaller line under it, the mastery bonuses, such as "Health regen +15%, Poison resist 75%".
 - **Strength.** Mastery bonuses are always at full strength.
 
 ### Saved with the character

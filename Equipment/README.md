@@ -319,18 +319,18 @@ Eight crafted trinkets, worn in a slot of their own, one quality each. With Inve
 | Wardstone pendant | Block power of the item you hold +10%. | Iron 3, Draugr Trophy 1, Bronze 1 |
 
 ### Gems
-Sockets sit in weapons, bows, shields, armor, capes, packs, trinkets and tools (scythes and shovels included), including MeadWorks gear. Common starts with no sockets, Uncommon with one, Rare with two, Legendary with three, Mythic with four, and Ascendant with five. Gear gains any missing tier sockets on load and keeps its gems. Gems are socketed and returned intact on the Enchant tab. Taking a gem out needs a free bag cell.
+Sockets sit in weapons, bows, shields, armor, capes, packs, trinkets, utility gear and tools (scythes and shovels included), including MeadWorks gear. Common starts with no sockets, Uncommon with one, Rare with two, Legendary with three, Mythic with four, and Ascendant with five. Gear gains any missing tier sockets on load and keeps its gems. Gems are socketed and returned intact on the Enchant tab. Taking a gem out needs a free bag cell.
 
 Eligible normal creatures have a 1% gem chance, doubled or tripled by stars. Elites use their own 8% chance and bosses use 20%. World chests roll independently for one of the twelve gem kinds on first open after each fill. Normal creatures, elites and chests roll 50% Uncommon, 35% Rare and 15% Legendary. Bosses roll 35% Rare and 65% Legendary before Fader has been defeated in the world. Once Fader is defeated, boss gems roll 30% Rare, 50% Legendary and 20% Mythic. Each end-game boss that drops Ascendant gear also drops one random Ascendant gem, including only the final phase of the Frozen King. Ascendant gems are drop-only and can be traded and socketed by anyone. Splintering copies, raised Headsman fighters and the earlier Frozen King phases grant no gems.
 
-Uncommon, Rare, Legendary, Mythic, and Ascendant gems give 60%, 100%, 160%, 220%, and 300% of the effect amounts below. Percentage reductions from socketed gems add together and stop at 90% for each effect. Mythic and Ascendant use the base proc times shown below. Uncommon, Rare and Legendary keep their existing timers, and ranges are the same at every tier. A gem's tooltip shows its effects by item type, the Compendium lists all five tiers, and Enchant shows the chosen gem's effect on the selected gear.
+Uncommon, Rare, Legendary, Mythic, and Ascendant gems give 60%, 100%, 160%, 220%, and 300% of the effect amounts below. Each effect adds into one total with every other MeadWorks source and stops at the cap listed under Caps. Timed effects last 60%, 100% and 160% of the times shown at Uncommon, Rare and Legendary; Mythic and Ascendant keep the Legendary length. Ranges are the same at every tier. A gem's tooltip shows its effects by item type, the Compendium lists all five tiers, and Enchant shows the chosen gem's effect on the selected gear.
 
 | Gem | In a weapon | In armor | In a shield |
 | --- | --- | --- | --- |
 | Garnet | +8% damage | +30 max health | +25% block power |
 | Sunstone | +6 fire damage | +15% fire resistance | Attackers burn 2 a second for 3 s |
 | Citrine | +5% attack speed | +20 max stamina | Block stamina cost -10% |
-| Peridot | +4 poison a second for 5 s when the target's owner can verify the socket | +10% poison resistance | A parry skips one poison tick. The rest still apply. |
+| Peridot | +4 poison a second for 5 s when the target's owner can verify the socket | +10% poison resistance | A parry skips one poison tick for each Rare Peridot, and at least one. The rest still apply. |
 | Malachite | Heals 1% of max health on hit | +0.5 health regeneration a second | A parry heals 5 |
 | Aquamarine | +6 frost damage | +15% frost resistance | Blocked attackers are slowed 15% for 2 s, including attackers controlled by another player |
 | Sapphire | +2 stamina on hit | +1 stamina regeneration a second | +10% parry window |
@@ -340,22 +340,60 @@ Uncommon, Rare, Legendary, Mythic, and Ascendant gems give 60%, 100%, 160%, 220%
 | Rose Quartz | 2% of damage dealt returned as health | Food healing +10% | Heals allies within 4 m, 1 a second |
 | Opal | +2 damage of each element | +5% all resistances | +5% block power and +5% armor |
 
-Tools (Hammer, Hoe, Cultivator, Fishing rod, Scythe, Shovel and pickaxes), trinkets and capes have their own effects. Axes count as weapons; packs and other armor use the armor column.
+Tools (Hammer, Hoe, Cultivator, Fishing rod, Scythe, Shovel and pickaxes), trinkets and capes have their own effects. Axes count as weapons; packs and other armor use the armor column. The trinket column is for the game's own trinkets, whose gems fire with the trinket's adrenaline effect. The eight MeadWorks trinkets have no such effect, so gems in them use the utility effects below.
 
 | Gem | In a tool | In a trinket | In a cape |
 | --- | --- | --- | --- |
 | Garnet | +10% damage to trees, rocks and ore | +10% adrenaline gained | +10 max health |
-| Sunstone | 5% chance of one extra drop | Trinket effect lasts 15% longer | Cold and Freezing are 50% weaker |
+| Sunstone | 5% chance of one extra drop | Trinket effect lasts 15% longer | Cold and Freezing are 15% weaker |
 | Citrine | -15% stamina per use | +15% adrenaline from dodges | -10% run stamina |
-| Peridot | -25% durability wear | Adrenaline fades 25% slower | Wet wears off 50% sooner |
+| Peridot | -12% durability wear | Adrenaline fades 25% slower | Wet wears off 15% sooner |
 | Malachite | +0.5 health regeneration a second while held | Heals 10 when the trinket triggers | +1 health regeneration a second out of combat |
 | Aquamarine | +5% move speed while held | +10% move speed for 5 s when it triggers | -15% swim stamina |
 | Sapphire | +1 stamina regeneration a second while held | Restores 20 stamina when it triggers | -15% jump stamina |
-| Amethyst | +15% skill gain for the tool's skill | Restores 15 eitr when it triggers | -25% noise while sneaking |
-| Onyx | +20% max durability | +10 armor for 5 s when it triggers | -20% fall damage |
+| Amethyst | +15% skill gain for the tool's skill | Restores 15 eitr when it triggers | -15% noise while sneaking |
+| Onyx | +20% max durability | +10 armor for 5 s when it triggers | -12% fall damage |
 | Moonstone | Hits on rock and ore splash 15% to rock within 2 m | The trigger sparks 10 lightning damage within 4 m | +5% move speed in rain and storms |
 | Rose Quartz | +20 carry weight while held | The trigger heals allies within 4 m for 10 | Rested lasts 10% longer |
 | Opal | +4% resource damage, -5% stamina per use, -8% wear | +5% adrenaline gained, effect lasts 5% longer | -5% run, swim and jump stamina |
+
+Gems in Megingjord, Wishbone, Wisplight, other worn utility items and the MeadWorks trinkets use the effects below. Both utility slots count. Packs use the armor effects. Gems already in a utility item keep their rarity and switch to its utility effect.
+
+| Gem | In a utility item at Rare | Total cap |
+| --- | --- | --- |
+| Garnet | 20% less movement penalty from gear | 90% |
+| Sunstone | 5% chance to keep a mead or food you use | 50% |
+| Citrine | Recovery meads ready 10% sooner | 50% |
+| Peridot | Food lasts 5% longer | 50% from gems, 80% in all |
+| Malachite | +5% healing received | 50% |
+| Aquamarine | +15% map reveal radius | 100% from gems, 250% in all |
+| Sapphire | 10% less dodge stamina | 50% |
+| Amethyst | 15% less skill loss on death | 75% |
+| Onyx | 15% less knockback | 75% |
+| Moonstone | 15% less sneak stamina | 75% |
+| Rose Quartz | +20% pickup range | 100% |
+| Opal | 2% longer food, 4% sooner meads, +6% pickup range | Same caps as Peridot, Citrine and Rose Quartz |
+
+Where two numbers are given, inscriptions add to the same total above what gems can reach.
+
+Citrine and Opal shorten the wait after a health, stamina or eitr mead only when its recovery finishes before the timer. The timer cannot cut its recovery short. Resistance meads keep their full duration.
+
+### Caps
+Every MeadWorks source of one effect adds into one total: gems in every item type, inscriptions and trinkets, and passive powers from Skills. The total stops at one cap. The game's own gear, food, meads and surroundings are outside it. A worn item's card says At cap for each capped total it adds to, and each gem's Compendium page lists its caps. Stats → Gear effects keeps the worn gear's own values and marks rows where the combined total is at cap. Totals are worked out from what is worn, so gear made before 1.2.2 follows the caps without any change to it.
+
+| Effect | Cap |
+| --- | --- |
+| Block, attack, run, swim, jump, sneak, dodge, build and fishing stamina | 75% less, and never below 10% of the game's cost |
+| Tool wear, fall damage, knockback, skill loss on death | 75% less |
+| Fire, frost, lightning and poison damage taken | 90% less |
+| Cold, Wet, sneak noise, gear movement penalty | 90% less |
+| Stagger duration, slow on attackers | 60% |
+| Attack speed | +30% |
+| Movement speed from passive powers, gems and inscriptions | +55%, or +60% while a movement gem trigger runs |
+
+Gem bonuses for one player stop at what six Rare gems of that kind give, whatever the rarity and number of sockets: +180 max health, +120 max stamina, +120 max eitr, +24 armor, +3 health and +6 stamina regeneration a second, and +30% move speed (+60% while a trinket trigger runs). Stamina regeneration from gems waits while the game's own regeneration delay runs. Inscriptions keep their own caps, and the two add.
+
+Fimbulplate, Wispheart, Wyrmtooth Band and Bloodoath Ring count once: several worn items with the same one give what a single slot gives. Timed effects sit inside the same caps: Longmarch, a rally, Skirmish Cadence and Cleavestride return gear movement penalty up to the 90% total, and Sprayweave and Ashward Grip cut knockback by 75%.
 
 ### Enchant
 The Enchant tab has five actions: Socket, Cut socket, Fuse gems, Reroll and Ascend. Every action works at any crafting station you can use, within that station's own reach, so a wider Station reach in Crafting counts. A ward does not stop it, as with the game's own stations. Paid changes show the outcome, cost and odds. With Crafting installed and its Use nearby chests setting on, Cut socket, Fuse gems, Reroll and Ascend count and pay their materials, gems and steering trophies from your bag first and then from nearby crafting chests. The gems offered for a socket include those in the same chests, and the gem you choose is taken from your bag or its chest as the socket is filled. By default they ask for a second press. In Crafting settings, turn off Confirm enchanting for one-press enchanting or Confirm upgrades for one-press Ascend. The item and compare tooltips and the Enchant action detail show the name and actual scaled effect of each inscription. Socket lines show each gem’s effect at its own rarity. Reroll and Ascend use only vanilla materials. Number the rarity tiers Common 0 through Ascendant 5 for the costs below. Torches and other expendable items cannot gain rarity or be enchanted. Recycle an already-enchanted item to recover its socketed gems.
@@ -411,13 +449,13 @@ Each bonus has its own cap on what everything worn and held adds up to. One bonu
 
 **Ring** (the eight trinkets and anything classed as a ring or band): Bloodbond (heal 2% on a kill), Quickhand (attack stamina -8%), Fortune (raises the elite gear drop chance to at least 10% for the highest-damage contributor), Stoneheart (+20 max health), Windlung (+25 max stamina), Sharpshooter's Knot (ranged damage +8%), Ironknuckle (unarmed damage +30%), Mender's Band (health regeneration +0.4 a second), Steady Breath (stamina regeneration +12%), Staggerer (stagger power +15%), Counterflow (+20% damage for 3 s after a parry), Panic Band (+10% move speed for 4 s after a hit of 20 or more), Nightsight (night vision +25%), Wardstone (absorbs up to 25 damage from the first damaging hit every 30 s, after blocking and resistances), Studious Band (skill gain +10%), Vanguard's Band (party members within 15 m deal +4% damage), Magpie's Eye (10% chance to raise the rarity tier of gear from your kills or the world chest you open first. Normal creature and chest gear use the world cap through Rare. Elite drops can reach Mythic. A poison or burn kill counts when credited to one player).
 
-**Hammer**: Steady Hand (nonrefundable build costs -10%, at least one saved on eligible costs above one unit), Long Reach (build range +4 m), Quick Raise (placement animation 30% shorter), Keystone (support +15%), Fine Rotation (rotation step 5 degrees), Strain Sight (stress colors out to 20 m), Weathered Oak (weather damage -25%), Patch Work (repair also heals pieces within 2 m), Swift Dismantle (removal time -40%), Slow Burn (fireplace fuel burn -15%), Cozy Hand (furniture comfort +25%), Line Layer (a piece every 0.3 s, up to 10 per hold), Mirror Plan (also places the mirrored twin, costs both), Ghost Grid (1 m grid overlay), Lantern Ghost (lights 6 m around the ghost at night), Height Dial (nudge the ghost up or down), Quiet Hammer (build noise -70%).
+**Hammer**: Steady Hand (nonrefundable build costs -10%, at least one saved on eligible costs above one unit), Long Reach (build range +4 m), Quick Raise (placement animation 30% shorter), Keystone (support +15%), Fine Rotation (rotation step 5 degrees), Strain Sight (stress colors out to 20 m), Weathered Oak (weather damage -25%), Patch Work (repair also heals pieces within 2 m), Swift Dismantle (removal time -40%), Slow Burn (fireplace fuel burn -15%), Cozy Hand (furniture comfort +25%), Line Layer (a piece every 0.3 s, up to 10 per hold), Mirror Plan (also places the mirrored twin, costs both), Ghost Grid (1 m grid overlay), Lantern Ghost (lights 6 m around the ghost at night), Height Dial (nudge the ghost up or down), Quiet Hammer (build noise -40%).
 
 Keystone and Slow Burn save the hammer's bonus when you place the appropriate piece or successfully repair it while it lacks the bonus. Existing pieces use ordinary support or fuel consumption until stamped. Each piece keeps its first saved value through later repairs.
 
 **Cultivator**: Green Thumb (crops grow 10% faster), Seedmaster (15% chance to keep one seed after successful planting), Bountiful Rows (15% chance a harvest gives +1 while the cultivator is in your inventory), Rain Drinker (+25% growth in rain), Hardy Seedbed (hail and frost never wilt crops), Tight Rows (spacing 0.5 m), Quick Sow (planting time -40%), Even Stand (a sweep ripens together), Wild Tender (wild pickables within 20 m respawn 30% faster), Gnawproof (creature damage to crops -50%), Ripe Marker (ripe crops glow gold out to 20 m), Seed Sense (hint on whether a seed grows here), Reaper's Sweep (harvests all ripe crops in 3 by 3 while the cultivator is in your inventory), Moongrower (+25% growth between dusk and dawn), Pollinator's Plot (beehives within 12 m produce 20% faster), Light Hoe (cultivating stamina -30%). Existing Lasting Tilth rolls stay on the tool as inactive bonuses and can be rerolled. Steady Hand and Seedmaster require Equipment on the world host.
 
-**Fishing rod**: Patient Line (bite wait -25%), Lucky Lure (+15% rare catch, escape chance -10%), Strong Line (line break chance -40%), Quick Reel (reel speed +25%), Deep Cast (cast distance +50%), Bait Saver (20% chance bait is not used up), Heavy Catch (fish weigh 15% more), Easy Arms (fishing stamina -35%), Night Angler (bite rate +20% at night), Stormcaster Line (rare catch +30% in storms), Silent Cast (splash noise -80%), Quick Hook (hookset window +0.4 s), Bright Float (float visible at twice the distance), Steady Deck (no penalty while sailing), Glow Lure (bite radius +50%), Serpent-Wary (sea creatures notice you 25% less), Hearth Angler (no cold build-up within 6 m of a fire).
+**Fishing rod**: Patient Line (bite wait -25%), Lucky Lure (+15% rare catch, escape chance -10%), Strong Line (line break chance -40%), Quick Reel (reel speed +25%), Deep Cast (cast distance +50%), Bait Saver (20% chance bait is not used up), Heavy Catch (fish weigh 15% more), Easy Arms (fishing stamina -35%), Night Angler (bite rate +20% at night), Stormcaster Line (rare catch +30% in storms), Silent Cast (splash noise -40%), Quick Hook (hookset window +0.4 s), Bright Float (float visible at twice the distance), Steady Deck (no penalty while sailing), Glow Lure (bite radius +50%), Serpent-Wary (sea creatures notice you 25% less), Hearth Angler (no cold build-up within 6 m of a fire).
 
 **Armor** (helmets, chest and leg pieces): Thick Padding (+15 max health), plus Emberhem, Frostmantle, Poisonweave, Lightningthread, Stoneweave, Featherfall, Steadfast Spine, Hush, Hearthbound, Windlung, Steady Breath, Nightsight, Magpie's Eye, Quickhand, Ironknuckle and Staggerer.
 

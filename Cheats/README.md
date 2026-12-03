@@ -32,7 +32,7 @@ God mode, Ghost mode, Fly and No build cost are switches at the top of the page.
 
 These six start at Admins: only a solo player, the host or a server admin can turn them on, and each one affects only the player who turned it on. An admin can switch a row to Everyone in game. Other players cannot change them through the menu while the row is at Admins. On servers without MeadWorks, personal cheats are unavailable and any active modes switch off for that session.
 
-**No carry limit** removes overweight movement penalties while keeping the weight display. **No durability loss** prevents wear on equipped gear, armor, shields, weapons and tools used for building and repairs. It preserves current durability rather than repairing gear. Both default to Off, start at Admins and affect only your own character. Unloading Cheats removes their effects without changing normal carry capacity or shared item definitions.
+**No carry limit** removes overweight movement penalties and lets you pick up items at any weight; carried weight still displays. Automatic pickup still requires room in your inventory. **No durability loss** prevents wear on equipped gear, armor, shields, weapons and tools used for building and repairs. It preserves current durability rather than repairing gear. Both default to Off, start at Admins and affect only your own character. Unloading Cheats removes their effects without changing normal carry capacity or shared item definitions.
 
 With Travel installed, an authorized player can choose **Go here** on a map pin card. The trip uses the game's teleport loading and floor checks, starting above the pin, terrain and water. Once the destination loads, its actual solid surface and water level set the landing height. Return restores the stored position and facing. Trips are unavailable during loading, the intro or an existing teleport; the game's cooldown can also refuse a trip. Leaving the world or unloading Cheats forgets the Return point.
 
@@ -73,7 +73,7 @@ Press F8 and open the Cheats page. Every setting row has a hover tip describing 
 
 | Name | Default | Who can change | What it does |
 | --- | --- | --- | --- |
-| No carry limit | Off | Admins | Removes overweight movement penalties; carried weight still displays. |
+| No carry limit | Off | Admins | Removes overweight movement penalties and lets you pick up items at any weight; carried weight still displays. |
 | No durability loss | Off | Admins | Equipped and used gear keeps its current durability. |
 | Cheats window | Open | Per-tab permissions | Opens the allowed Cheats tabs. |
 | World controls | Off | Admins | Allows you to apply world time and weather overrides and start or stop events. Changes affect everyone in this world. Advanced. |

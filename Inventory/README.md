@@ -37,7 +37,7 @@ The inventory screen is three windows side by side: equipment at the left, the b
 - **Food and mead countdowns.** The HUD and equipment window show the countdown at the top left and the stack count at the bottom right. Food timers follow the HUD setting. In the last minute, food switches to minutes:seconds with a red exclamation mark. The countdown stays visible after the last item in a food stack is eaten and briefly shows 0:00 when the buff ends. Active mead cooldowns and durations appear on their mead cells.
 - **HUD mead and ammo follow the slots.** With Dedicated slots on, these boxes show what sits in those slots. The one Ammo box shows the ammo your bow takes, or the first filled Ammo slot.
 - **Packs.** Enable Backpacks on the Inventory page (Off by default) to craft and wear packs. A worn pack from Equipment adds one to three rows to the bag. It always uses PACK, at the bottom of the left column. It stays on while the items in its rows have no room in the rest of the bag.
-- **Utility slots.** With the server's Utility slots setting at 2, a second utility item is worn beside the first.
+- **Utility slots.** Wear two utility items at once by default. Set Utility slots to 1 to wear one. On update, a saved value of 1 moves to 2 once.
 - **Trinkets.** The Character tab has two trinket slots. A trinket goes into the first empty one, and a third replaces the first. Dropping one worn trinket on the other slot swaps them, and the same trinket cannot fill both. The second trinket stays in the bag, marked, so a game without MeadWorks still loads it.
 - **Quality stars.** A cell with an upgradable item shows a gold star and its quality level, ★1 to ★4, in the bag, the equipment window, the chest and on the action bar. Items that cannot be upgraded show none.
 - **Equipment panel.** The Character tab shows what you wear. The inventory opens on that tab, and empty trinket slots line up with the other equipment slots. Equipping a replacement from the bag takes the previous hand item's action bar slot, unless that slot is locked. Equipping from the action bar keeps that slot.
@@ -102,7 +102,7 @@ Press F8 and open the Inventory page. Every setting row has a hover tip describi
 | Portals take all items | Off | Admins | Overrides the world's normal cargo restrictions while enabled. Advanced. |
 | Keep on death | Nothing | Admins (fixed) | Nothing, Worn and action bar, or Everything. Hover for what each choice keeps. |
 | Dedicated slots | On | Everyone | On the inventory screen, food, mead and ammo use the cells of the equipment window. Equipment, PACK, COINS and KEY RING work regardless. |
-| Utility slots | 1 | Admins (fixed) | How many utility items you can wear at once, 1 or 2. Each one counts as worn. |
+| Utility slots | 2 | Admins (fixed) | How many utility items you can wear at once, 1 or 2. Each one counts as worn. |
 | Equipment panel | On | Everyone | Shows what you wear in a panel of its own, one slot per kind of gear. |
 | Backpacks | Off | Admins (fixed) | Enables pack recipes and wear; turning Off is refused if the worn pack and its row contents cannot fit in the ordinary bag. |
 | Auto equip | On | Everyone | Armor, a utility item or a pack you pick up is put on when its own slot is empty. Equipping a one-handed weapon also brings up a carried shield when your other hand is empty. |
