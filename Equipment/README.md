@@ -331,7 +331,7 @@ Uncommon, Rare, Legendary, Mythic, and Ascendant gems give 60%, 100%, 160%, 220%
 | Sunstone | +6 fire damage | +15% fire resistance | Attackers burn 2 a second for 3 s |
 | Citrine | +5% attack speed | +20 max stamina | Block stamina cost -10% |
 | Peridot | +4 poison a second for 5 s when the target's owner can verify the socket | +10% poison resistance | A parry skips one poison tick. The rest still apply. |
-| Jade | Heals 1% of max health on hit | +0.5 health regeneration a second | A parry heals 5 |
+| Malachite | Heals 1% of max health on hit | +0.5 health regeneration a second | A parry heals 5 |
 | Aquamarine | +6 frost damage | +15% frost resistance | Blocked attackers are slowed 15% for 2 s, including attackers controlled by another player |
 | Sapphire | +2 stamina on hit | +1 stamina regeneration a second | +10% parry window |
 | Amethyst | +15% sneak attack damage | +20 max eitr | Allies within 4 m get +3% block |
@@ -348,7 +348,7 @@ Tools (Hammer, Hoe, Cultivator, Fishing rod, Scythe, Shovel and pickaxes), trink
 | Sunstone | 5% chance of one extra drop | Trinket effect lasts 15% longer | Cold and Freezing are 50% weaker |
 | Citrine | -15% stamina per use | +15% adrenaline from dodges | -10% run stamina |
 | Peridot | -25% durability wear | Adrenaline fades 25% slower | Wet wears off 50% sooner |
-| Jade | +0.5 health regeneration a second while held | Heals 10 when the trinket triggers | +1 health regeneration a second out of combat |
+| Malachite | +0.5 health regeneration a second while held | Heals 10 when the trinket triggers | +1 health regeneration a second out of combat |
 | Aquamarine | +5% move speed while held | +10% move speed for 5 s when it triggers | -15% swim stamina |
 | Sapphire | +1 stamina regeneration a second while held | Restores 20 stamina when it triggers | -15% jump stamina |
 | Amethyst | +15% skill gain for the tool's skill | Restores 15 eitr when it triggers | -25% noise while sneaking |
