@@ -278,6 +278,19 @@ The Spellbook, Ember Bolt and Frost Orb scrolls are crafted at forge level 1. Th
 
 Costs are the same on every wand. Cooldowns are kept for the session and start again after a relog.
 
+### Utility belts
+
+All four belts are worn in utility slots and can roll rarity, take Ring inscriptions and use the Utility gem column. With Inventory's Utility slots at 2, two utility items can grant their effects at once. The first utility slot supplies the visible belt.
+
+| Belt | Biome | Effect | Station | Recipe |
+| --- | --- | --- | --- | --- |
+| Chartmaker's Belt | Meadows | Marks loaded dungeon entrances, camps and tar pits with ordinary map pins. Skips places within 10 m of a saved pin. | Workbench 2 | Deer Hide 4, Leather Scraps 6, Feathers 6, Coal 4 |
+| Cragfoot Harness | Mountain | Keeps your footing on slopes up to 46°. If you also have Ridgecloak, the greater grip applies. | Workbench 2 | Wolf Pelt 4, Wolf Fang 6, Silver 4 |
+| Fieldsmith's Belt | Plains | When you gain Rested, restores up to 25% of maximum durability to gear you wear or hold. Crafting's Repair costs materials setting prices the durability restored. It draws from your bag first, then eligible nearby chests, and skips gear you cannot afford to repair. | Forge 2 | Black Metal 6, Lox Pelt 2, Linen Thread 8 |
+| Driftline Girdle | Ocean | Prevents drowning damage when you run out of stamina in the water. | Workbench 2 | Chitin 8, Serpent Scale 4, Leather Scraps 8 |
+
+Without MeadWorks Crafting, or with Repair costs materials off, the repair is free like any repair.
+
 ### Packs
 With Inventory's Backpacks toggle On (Off by default), three packs are worn in Inventory's PACK cell, independent of Dedicated slots. With Inventory's Utility slots at 2, a second utility item is worn beside the first. Each pack is made where the cape of its hide is made.
 
@@ -357,7 +370,7 @@ Tools (Hammer, Hoe, Cultivator, Fishing rod, Scythe, Shovel and pickaxes), trink
 | Rose Quartz | +20 carry weight while held | The trigger heals allies within 4 m for 10 | Rested lasts 10% longer |
 | Opal | +4% resource damage, -5% stamina per use, -8% wear | +5% adrenaline gained, effect lasts 5% longer | -5% run, swim and jump stamina |
 
-Gems in Megingjord, Wishbone, Wisplight, other worn utility items and the MeadWorks trinkets use the effects below. Both utility slots count. Packs use the armor effects. Gems already in a utility item keep their rarity and switch to its utility effect.
+Gems in the four utility belts, Megingjord, Wishbone, Wisplight, other worn utility items and the MeadWorks trinkets use the effects below. Both utility slots count. Packs use the armor effects. Gems already in a utility item keep their rarity and switch to its utility effect.
 
 | Gem | In a utility item at Rare | Total cap |
 | --- | --- | --- |

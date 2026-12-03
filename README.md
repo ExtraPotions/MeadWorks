@@ -2,7 +2,7 @@
 
 A suite of Valheim mods built on one shared Core. Every module has its own page in the MeadWorks menu (F8), and its settings are on that page.
 
-Version 1.2.2. Back up your worlds and characters before adding any mods, and report problems in Issues.
+Version 1.2.3. Back up your worlds and characters before adding any mods, and report problems in Issues.
 
 ![HUD](assets/Core/01-hud-56px.png)
 
@@ -11,7 +11,7 @@ Version 1.2.2. Back up your worlds and characters before adding any mods, and re
 | Module | What it adds | Install on |
 |---|---|---|
 | **Core** (required) | Settings menu (F8) with search and per-setting Admins/Everyone permissions, MeadWorks HUD and compass, restyled windows, campfire character select, world and server picker, loading screens, Compendium, character backups and item recovery | Everyone |
-| **Equipment** | 22 weapons, ward shields, wands, spells, robes, trinkets and packs; dual wield and secondary moves; rarity, 122 bonuses, gems and sockets, enchanting; loot glow and biome chest loot | Everyone |
+| **Equipment** | 22 weapons, ward shields, wands, spells, robes, trinkets, utility belts and packs; dual wield and secondary moves; rarity, 122 bonuses, gems and sockets, enchanting; loot glow and biome chest loot | Everyone |
 | **Creatures** | Tougher elites with 131 mutations, 13 new creatures, bosses with rotating aspects and shared loot, hordes, nameplates and damage numbers | Everyone |
 | **Inventory** | The inventory screen, bigger bags and stacks, food, mead and ammo slots, two trinkets, COINS and KEY RING, shared chests with restock and sort, auto pickup, keep-on-death choices, grave recovery | Everyone |
 | **World** | Four seasons, 34 biome weather effects with forecasts, sleep without moving spawn, status timers kept across logout, trophy auras | Everyone |
