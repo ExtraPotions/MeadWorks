@@ -144,6 +144,7 @@ MeadWorks handles settings sync. The host or an authorized admin can set gamepla
 - A paid terrain edit still waiting for the server when you leave settles in the world where you made it. Its hoe wear stays charged in other worlds and in a game without MeadWorks until you return.
 - When Level ground has a material cost (from another mod or server), an edit you have not paid for yet becomes free if the server stops before you pay. The edit itself is kept.
 - Rows and Columns start at 5. Set them to 1 for a single plant on the Farming page or in the restyled cultivator build window.
+- With another mod that lets placement ignore its restrictions (for example Infinity Hammer's Ignore other restrictions), only the plant under the crosshair can go in where the ground is not cultivated; the rest of the grid still follows the game's rules.
 - Planted wild plants do not return their planting cost when removed unless Wild plant return is on; a ripe one drops its harvest.
 - Debris removal only sweeps what your own game owns. Another player's leftovers wait for their cultivator.
 - In multiplayer, collecting the harvest requires Farming on the peer that owns the plants or hives.

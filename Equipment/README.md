@@ -56,7 +56,7 @@ Moves hit enemies you can see, never through terrain or walls, and only hit anot
 | Mythic | Also Fader | 0.0625 | x1.5 | x2.5 | 3 |
 | Ascendant | End-game boss drops only | 0 | x1.7 | x3 | 3 |
 
-- **Rarity frames, loot glow, pillars and labels.** Bag, hotbar, equipment and dedicated item slots show a border in the tier color (nothing is tinted over the icon), including after an item is equipped or moved. Dropped gear glows on the ground, at most 64 drops at once. At most four drops cast light, within 20 meters, and at most eight floating names show at once. Rare and better stand under a pillar of light, and Legendary and better show a floating name in the HUD font, in plain white.
+- **Rarity frames, loot glow, and pillars.** Bag, hotbar, equipment and dedicated item slots show a border in the tier color (nothing is tinted over the icon), including after an item is equipped or moved. Dropped gear glows on the ground, at most 64 drops at once. At most four drops cast light, within 20 meters. Rare and better stand under a pillar of light.
 - **Quality upgrades.** Native quality upgrades preserve rarity, bonuses, sockets and crafter data.
 - **Bonuses.** Gear rolls bonuses automatically when it gains rarity from crafting, creature drops, chest loot or Ascend. The catalog is listed under Inscriptions below. Each class of gear rolls from its own pool: armor, shields, bows and general tools have pools of their own. Existing bonus rolls stay unchanged.
 - **Gems and sockets.** Gear with rarity has sockets for twelve kinds of gem. Taking a gem out returns it with its rarity and needs a free bag cell. Beads above the durability bar show each socket. Mythic and Ascendant gems use their rarity colors, and empty sockets appear as dark holes with light rims. Three matching gems fuse into one of the next tier, up to Mythic.
@@ -136,7 +136,7 @@ Press F8 and open the Equipment page. Every setting row has a hover tip describi
 | End-game boss drop chance % | 100 | Admins | The chance that an end-game boss drops an Ascendant piece, in percent. Advanced. |
 | End-game bosses | Fader, FrozenKing, FrozenKing_p3 | Admins | The bosses that count as end-game, as a list of their names with commas between them. The Frozen King rolls on its final phase only. Advanced. |
 | Rarity frames | On | Everyone | Item slots show a frame in the color of the item's rarity. |
-| Loot glow | On | Everyone | Dropped gear with a rarity glows softly on the ground. Rare and better drops stand under a pillar of light, and Legendary and better drops show a floating name. |
+| Loot glow | On | Everyone | Dropped gear with a rarity glows softly on the ground. Rare and better drops stand under a pillar of light. |
 | Bonuses | On | Admins | Gear rolls bonuses with rarity, including MeadWorks equipment. Weapons, armor, shields, bows, capes, packs, trinkets and tools qualify, and each class rolls from its own pool. |
 | Gems | On | Admins | Rarity gear has sockets. Gems can be returned or fused at a station. |
 | Gem chest chance % | 5 | Admins | Independent gem chance at first open after a fill. Refills use half this chance. Advanced. |

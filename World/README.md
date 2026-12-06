@@ -151,27 +151,8 @@ The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, 
 - **Nearby bed respawn.** If you die within 128 m of your saved bed spawn, the initial wait to respawn there is capped at two seconds. The game still checks and loads the spawn point.
 - **Status effects across logout.** Rested, Wet, and poison keep their remaining duration in character data, including across worlds. Poison also keeps its remaining damage and tick timer. Offline time does not run these timers. Existing effects are not stacked or refreshed. Death clears the saved effects.
 - **Altar offerings from inventory.** A boss altar takes its offering straight from your inventory when you use it.
-- **Trophy auras.** A supported trophy on an ordinary item stand gives a bonus to players near it. Trophy aura radius sets how near. The strongest aura per kind applies, with three auras at most; each status tooltip states its effect. Attachment and stand lifecycle events track trophies; moving into or out of range updates the selected bonuses. Sacrificial guardian-power stands do not grant auras. Elder has no aura: its former entry advertised a wood bonus that was never implemented.
 - **Raid banner.** A raid shows its name and the time left under the compass.
-
-| Trophy | Aura |
-| --- | --- |
-| Eikthyr | Run speed +5% |
-| Bonemass | Poison resistance |
-| Moder | Frost resistance |
-| Yagluth | Fire damage +5% |
-| Queen | Stamina regeneration +10% |
-| Fader | Fire resistance |
-| Deer | Move speed +5% |
-| Boar | Health regeneration +5% |
-| Neck | Stamina regeneration +3% |
-| Greydwarf | Stamina regeneration +5% |
-| Troll | Carry weight +15 |
-| Draugr | Health regeneration +7% |
-| Wolf | Run speed +3% |
-| Lox | Carry weight +21 |
-| Seeker | Stamina regeneration +7% |
-
+
 ### Smoother play on servers
 Reduce distant player cloth is on by default. It reduces cloth simulation and offscreen animation for distant, idle players. Player limit starts at 10 and can be raised to 64 on Steam after restarting the world. Crossplay keeps its native limit of 10.
 
@@ -266,8 +247,6 @@ Press F8 and open the World page. Every setting row has a hover tip describing i
 | Sleep while wet | Off | Admins | A bed accepts a Wet player. Off keeps the game's refusal. |
 | Sleep near enemies | Off | Admins | A bed accepts a player with enemies nearby. Off keeps the game's refusal. |
 | Claim beds without a roof | On | Admins | Claiming a bed sets your spawn point without shelter, while sleeping still needs shelter. Advanced. |
-| Trophy auras | On | Admins | Trophies on item stands give nearby bonuses, strongest per kind and three at most. Status tooltips show the effects; Elder has no aura. |
-| Trophy aura radius | 10 | Admins | How near a trophy you must be for its bonus, in meters (1 to 30). Advanced. |
 | Player limit | 10 | Admins only | Maximum players after the next world start, from 1 to 64 (crossplay keeps its native limit of 10). |
 | Reduce distant player cloth | On | Everyone | Reduces cloth simulation and offscreen animation for idle players more than 60 meters away while keeping full animation nearby and during attacks. |
 | Release objects of disconnected players | On | Admins only | When a player leaves, the creatures, boats, carts and open chests their game was running are freed at once. Advanced. |
