@@ -30,7 +30,7 @@ With Seasonal modifiers on, each season can change production, harvests, fuel us
 - **Night length and light.** How long nights are in each season, how bright each season is, and the color of its light as `RRGGBB`. Nights last at least half their usual length.
 
 ### Season looks
-Ground, terrain and foliage take the season's colors, and the minimap follows them. Spring shows fresher, denser grass. Summer shows a warm haze on clear days that thins as the game's own fog thickens. Winter covers the ground and plants in snow, thins the grass, and frosts the gear you wear, up to the late-Fall level. Winter water looks icy, with ice floes for show; you cannot walk on it. Seasonal tint turns all of that on together, and the ground takes the season's full color.
+Ground, terrain and foliage take the season's colors, and the minimap follows them. Spring shows fresher, denser grass. Summer shows a warm haze on clear days that thins as the game's own fog thickens. Winter covers the ground and plants in snow and thins the grass. Winter water looks icy, with ice floes for show; you cannot walk on it. Seasonal tint turns all of that on together, and the ground takes the season's full color.
 
 The built-in season values:
 
@@ -62,11 +62,11 @@ Night length defaults multiply native night seconds within the same world day. D
 ### Season presets
 **Quick start.** Copy `default.json` in `BepInEx/config/MeadWorks/seasons`, give the copy a new name, change the values you want, then type that name, without `.json`, into Season preset. To read the file again after an edit, pick `Built-in` and then the preset again.
 
-A JSON file per preset, in `BepInEx/config/MeadWorks/seasons/*.json`, holds each season's ground, foliage and grass tints, production speed, harvest yield, fuel burn, weather weights and length in days. The Advanced Season preset setting picks one by its file name without `.json` (case does not matter). `Built-in` keeps the built-in values and the list settings. A `default.json` with the built-in values is written once as a template. A file that is missing, over 64 KiB, not valid, or too large to sync (about 4000 characters once packed) logs one warning and the Built-in preset applies.
+A JSON file per preset, in `BepInEx/config/MeadWorks/seasons/*.json`, holds each season's ground, foliage and grass tints, production speed, harvest yield, fuel burn, weather weights and length in days. Season preset picks one by its file name without `.json` (case does not matter). Edit on Season preset editor opens the Season preset window, one field for each season table. Escape returns to the World page. Opening the settings window closes it. `Built-in` keeps the built-in values and the list settings. A `default.json` with the built-in values is written once as a template. A file that is missing, over 64 KiB, not valid, or too large to sync (about 4000 characters once packed) logs one warning and the Built-in preset applies.
 
 On a server, the chosen preset's content is synced to every client and replaces the client's own choice. A client uses only content it received from the server in the current session, holds the Built-in values from the moment it connects until it arrives, and never reads a file named by the server. A synced preset that does not parse falls back to the Built-in preset on every peer alike. A client whose World build speaks a different preset format is refused when it joins, instead of silently running other values than the server. A player or server without World is not refused. Solo players and the host choose freely.
 
-The current season display is a text line; custom season-icon PNGs are not displayed on the HUD. Presets customize colors and rates, without replacing terrain or foliage textures. When a supported HUD or minimap mod controls the season display area, it keeps that space. Seasonal effects continue.
+The current season display is a text line. PNG files beside a preset are not loaded. Presets customize colors and rates, without replacing terrain or foliage textures. When a supported HUD or minimap mod controls the season display area, it keeps that space. Seasonal effects continue.
 
 ### Weather
 Weather effects adds the MeadWorks weather on top of the game's own, with a warning before severe weather. Weather frequency defaults to 0.5, leaving about 20 minutes of normal weather between events. Configs still at the old 1.0 default move to 0.5 once; edited values stay. Events use a 10-minute base length, with each weather's existing proportion preserved (8 to 16 minutes); Fimbulwinter remains permanent background weather. Each weather has its own look using the game's particles, fog, lighting, wind or aurora, blended in and out with the game's environment transitions and restricted to its biomes. Hailstorm, Monsoon, Thunderstorm, Bog Surge, Rogue Swell and Leech Rain make you Wet outdoors; the other weathers leave the biome's own wetness, and windy weathers raise the wind.
@@ -154,7 +154,7 @@ The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, 
 - **Raid banner.** A raid shows its name and the time left under the compass.
 
 ### Smoother play on servers
-Reduce distant player cloth is on by default. It reduces cloth simulation and offscreen animation for distant, idle players. Player limit starts at 10 and can be raised to 64 on Steam after restarting the world. Crossplay keeps its native limit of 10.
+Distant player cloth is always reduced: MeadWorks reduces cloth simulation and offscreen animation for distant, idle players. Player limit starts at 10 and can be raised to 64 on Steam after restarting the world. Crossplay keeps its native limit of 10.
 
 These Advanced settings are off unless noted.
 
@@ -209,55 +209,55 @@ Troll raid creatures, including troll variants, require Bonemass to be defeated 
 
 ## Settings
 
-Press F8 and open the World page. Every setting row has a hover tip describing its effect. A setting marked Advanced is under the Advanced row of the page. MeadWorks syncs settings. The host or an authorized admin can set most rows to Admins or Everyone in game. Rows that control the world use a shared value under either permission. Display and local performance rows use each player’s own value under Everyone and the server value under Admins. Rows marked Admins only are reserved for the host and authorized admins. Solo players can edit every row.
+Press F8 and open the World page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold. MeadWorks syncs settings. The host or an authorized admin can set most rows to Admins or Everyone in game. Rows that control the world use a shared value under either permission. Display and local performance rows use each player’s own value under Everyone and the server value under Admins. Rows marked Admins only are reserved for the host and authorized admins. Solo players can edit every row.
 
-| Name | Default | Default permission | What it does |
-| --- | --- | --- | --- |
-| Seasons | On | Admins | The world moves through spring, summer, fall and winter. |
-| Days per season | 10 | Admins | How long a season lasts, in in-game days (1 to 60). |
-| Start season | Spring | Admins | The season the world's first day falls in. Advanced. |
-| Season changes on sleep | Off | Admins | A new season begins only once the night has been slept through. |
-| Season override | Off | Admins | Holds the world in one season. Off lets the seasons run. Advanced. |
-| Season time left | Day of season | Everyone | How the time left in the season is written: days left, day of the season, days and hours, a countdown, or not at all. Advanced. |
-| Winter cold | On | Admins | In winter you are cold outdoors unless a fire, shelter or warm gear keeps you warm. |
-| Season crop growth | On | Admins | Crops grow faster or slower with the season, taking twice as long in winter by default. |
-| Spring growth time | 1 | Admins | Multiplies how long crops take to grow in spring. 1 is the game's own time (0.25 to 3). Advanced. |
-| Summer growth time | 0.8 | Admins | The same for summer. Advanced. |
-| Fall growth time | 1 | Admins | The same for fall. Advanced. |
-| Winter growth | 2 | Admins | The same for winter: crops take twice as long by default (0.25 to 3). Advanced. |
-| Seasonal modifiers | On | Admins | The season changes production, harvests, fuel use, weather, raids, trader stock and daylight. |
-| Season production speed | empty | Admins | Overrides crop, station, and honey rates by season; empty uses the built-in profile. Advanced. |
-| Season harvest yield | empty | Admins | How much pickables give, as Season=multiplier pairs. Advanced. |
-| Season fuel burn rate | empty | Admins | Overrides built-in fuel burn rates by season. Advanced. |
-| Season weather weights | empty | Admins | Makes kinds of weather more or less likely in a season, as pairs such as Winter=Snow:3. Advanced. |
-| Season raid chance | empty | Admins | Overrides built-in raid chance by season. Advanced. |
-| Season raid events | empty | Admins | Which raids can come in each season, as Season=name\|name entries. -name removes a raid. Advanced. |
-| Season trader stock | empty | Admins | What traders sell in each season, as Season=item:price entries. -item removes an item. Advanced. |
-| Season night ratio | empty | Admins | How long nights are in each season, as Season=number pairs. Above 1 is longer, below 1 shorter, 0.5 at the least. Advanced. |
-| Season light brightness | empty | Admins | How bright each season is, as Season=number pairs. 1 is normal. Advanced. |
-| Season light tint | empty | Admins | The color of the light in each season, as Season=RRGGBB pairs. Advanced. |
-| Season preset | Built-in | Admins | The name of the season preset file in use. Built-in keeps the values on this page. Advanced. |
-| Season preset data (synced) | empty | Admins | The season preset the server sends to its players. The server fills it in; leave it as it is. Advanced. |
-| Seasonal tint | On | Everyone | Tints the world in the colors of the season. Spring shows fresh grass, summer a haze, and winter snow and icy water. Advanced. |
-| Weather effects | On | Admins | Adds seasonal weather per occupied biome and a forecast in the weather panel and minimap line. |
-| Weather frequency | 0.5 | Admins | Multiplies how often that weather comes (0.25 to 3). Advanced. |
-| Raid banner | On | Everyone | Shows a raid's name and the time left under the compass. |
-| Sleep without setting spawn | On | Admins only | Sleep in any bed without changing spawn; alternate use claims or sets spawn. |
-| Players in bed to skip night (%) | 100 | Admins only | Percent of connected players needed, rounded up (1 to 100). |
-| Sleep while wet | Off | Admins | A bed accepts a Wet player. Off keeps the game's refusal. |
-| Sleep near enemies | Off | Admins | A bed accepts a player with enemies nearby. Off keeps the game's refusal. |
-| Claim beds without a roof | On | Admins | Claiming a bed sets your spawn point without shelter, while sleeping still needs shelter. Advanced. |
-| Player limit | 10 | Admins only | Maximum players after the next world start, from 1 to 64 (crossplay keeps its native limit of 10). |
-| Reduce distant player cloth | On | Everyone | Reduces cloth simulation and offscreen animation for idle players more than 60 meters away while keeping full animation nearby and during attacks. |
-| Release objects of disconnected players | On | Admins only | When a player leaves, the creatures, boats, carts and open chests their game was running are freed at once. Advanced. |
-| Keep recent terrain loaded | Off | Everyone | Keeps terrain from up to four long visits or recent deaths loaded briefly while pieces and creatures still unload at their usual range. Advanced. |
-| Arrival object budget (ms) | Native (0) | Everyone | Targets this many milliseconds of object creation per scene update during loading screens and teleports (0 to 8; 0 keeps the native schedule). Advanced. |
-| Filter dungeon layer updates | Off | Admins | The server sends players outside a dungeon less about what is inside it, and players inside less about what is outside. Advanced. |
-| Always sync prefabs | `Player,Player_tombstone,Raft,Karve,VikingShip,VikingShip_Ashlands,Cart,portal,portal_wood,portal_stone,LocationProxy,dungeon_forestcrypt_door,dungeon_sunkencrypt_irongate,dungeon_queen_door,sunken_crypt_gate` | Admins | Things that are always sent to every player, as a list of names with commas between them. Advanced. |
-| Layer height margin (meters) | 100 | Admins | How far past the line between the world and its dungeons something must be before it is held back (0 to 500). Advanced. |
-| Layer transition grace (seconds) | 10 | Admins | How long everything is still sent after a player goes in or out of a dungeon (2 to 30). Advanced. |
-| Other layer maximum deferral (seconds) | 5 | Admins | The longest an update from the other level is held back (1 to 30). Advanced. |
-| Coalesce tiny movement updates | Off | Admins | Leaves out very small movements until they add up, to save data. Advanced. |
+| Id | Name | Default | Default permission | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| world.seasons | Seasons | On | Admins | World / Seasons | The world moves through spring, summer, fall and winter. |
+| world.days_per_season | Days per season | 10 | Admins | World / Seasons | How long a season lasts, in in-game days (1 to 60). |
+| world.start_season | Start season | Spring | Admins | World / Seasons (More) | The season the world's first day falls in. Under More. |
+| world.seasons_sleep_gate | Season changes on sleep | Off | Admins | World / Seasons | A new season begins only once the night has been slept through. |
+| world.season_override | Season override | Off | Admins | World / Seasons (More) | Holds the world in one season. Off lets the seasons run. Under More. |
+| world.season_time_left | Season time left | Day of season | Everyone | HUD / HUD (More) | How the time left in the season is written: days left, day of the season, days and hours, a countdown, or not at all. On the HUD page. |
+| world.winter_cold | Winter cold | On | Admins | World / Seasons | In winter you are cold outdoors unless a fire, shelter or warm gear keeps you warm. |
+| world.season_growth | Season crop growth | On | Admins | World / Seasons | Crops grow faster or slower with the season, taking twice as long in winter by default. |
+| world.growth_spring | Spring growth time | 1 | Admins | World / Seasons (More) | Multiplies how long crops take to grow in spring. 1 is the game's own time (0.25 to 3). Under More. |
+| world.growth_summer | Summer growth time | 0.8 | Admins | World / Seasons (More) | The same for summer. Under More. |
+| world.growth_fall | Fall growth time | 1 | Admins | World / Seasons (More) | The same for fall. Under More. |
+| world.growth_winter | Winter growth | 2 | Admins | World / Seasons (More) | The same for winter: crops take twice as long by default (0.25 to 3). Under More. |
+| world.season_modifiers | Seasonal modifiers | On | Admins | World / Seasons | The season changes production, harvests, fuel use, weather, raids, trader stock and daylight. |
+| world.season_tables | Season preset editor |  | Admins | World / Seasons (More) | Opens the Season preset window, which holds the ten tables below, one field each. Under More. |
+| world.season_production_speed | Season production speed | empty | Admins | World / Seasons (More) | Overrides crop, station, and honey rates by season; empty uses the built-in profile. In the Season preset window. |
+| world.season_yield | Season harvest yield | empty | Admins | World / Seasons (More) | How much pickables give, as Season=multiplier pairs. In the Season preset window. |
+| world.season_fuel_use | Season fuel burn rate | empty | Admins | World / Seasons (More) | Overrides built-in fuel burn rates by season. In the Season preset window. |
+| world.season_weather_weights | Season weather weights | empty | Admins | World / Seasons (More) | Makes kinds of weather more or less likely in a season, as pairs such as Winter=Snow:3. In the Season preset window. |
+| world.season_raid_chance | Season raid chance | empty | Admins | World / Seasons (More) | Overrides built-in raid chance by season. In the Season preset window. |
+| world.season_raid_events | Season raid events | empty | Admins | World / Seasons (More) | Which raids can come in each season, as Season=name\|name entries. -name removes a raid. In the Season preset window. |
+| world.season_trader_stock | Season trader stock | empty | Admins | World / Seasons (More) | What traders sell in each season, as Season=item:price entries. -item removes an item. In the Season preset window. |
+| world.season_night_ratio | Season night ratio | empty | Admins | World / Seasons (More) | How long nights are in each season, as Season=number pairs. Above 1 is longer, below 1 shorter, 0.5 at the least. In the Season preset window. |
+| world.season_light_brightness | Season light brightness | empty | Admins | World / Seasons (More) | How bright each season is, as Season=number pairs. 1 is normal. In the Season preset window. |
+| world.season_light_tint | Season light tint | empty | Admins | World / Seasons (More) | The color of the light in each season, as Season=RRGGBB pairs. In the Season preset window. |
+| world.season_preset | Season preset | Built-in | Admins | World / Seasons (More) | The name of the season preset file in use. Built-in keeps the values of the Season preset window. Under More. |
+| world.season_preset_data | Season preset data (synced) | empty | Admins | World / Seasons (More), edited in its window | The season preset the server sends to its players. The server fills it in; leave it as it is. Under More. |
+| world.visual_tint | Seasonal tint | On | Everyone | HUD / World (More) | Tints the world in the colors of the season. Spring shows fresh grass, summer a haze, and winter snow and icy water. On the HUD page. |
+| world.weather | Weather effects | On | Admins | World / Weather | Adds seasonal weather per occupied biome and a forecast in the weather panel and minimap line. |
+| world.weather_frequency | Weather frequency | 0.5 | Admins | World / Weather (More) | Multiplies how often that weather comes (0.25 to 3). Under More. |
+| world.raid_banner | Raid banner | On | Everyone | HUD / HUD | Shows a raid's name and the time left under the compass. On the HUD page. |
+| world.unowned_beds | Sleep without setting spawn | On | Admins only | World / Sleep and beds | Sleep in any bed without changing spawn; alternate use claims or sets spawn. |
+| world.sleep_percent | Players in bed to skip night (%) | 100 | Admins only | World / Sleep and beds | Percent of connected players needed, rounded up (1 to 100). |
+| world.sleep_while_wet | Sleep while wet | Off | Admins | World / Sleep and beds | A bed accepts a Wet player. Off keeps the game's refusal. |
+| world.sleep_near_enemies | Sleep near enemies | Off | Admins | World / Sleep and beds | A bed accepts a player with enemies nearby. Off keeps the game's refusal. |
+| world.claim_beds_without_roof | Claim beds without a roof | On | Admins | World / Sleep and beds (More) | Claiming a bed sets your spawn point without shelter, while sleeping still needs shelter. Under More. |
+| world.player_cap | Player limit | 10 | Admins only | World / Performance | Maximum players after the next world start, from 1 to 64 (crossplay keeps its native limit of 10). |
+| world.disconnected_ownership | Release objects of disconnected players | On | Admins only | World / Performance (More) | When a player leaves, the creatures, boats, carts and open chests their game was running are freed at once. Under More. |
+| world.zone_residency | Keep recent terrain loaded | Off | Everyone | World / Performance (More) | Keeps terrain from up to four long visits or recent deaths loaded briefly while pieces and creatures still unload at their usual range. Under More. |
+| world.arrival_scene_budget | Arrival object budget (ms) | Native (0) | Everyone | World / Performance (More) | Targets this many milliseconds of object creation per scene update during loading screens and teleports (0 to 8; 0 keeps the native schedule). Under More. |
+| world.dungeon_layers | Filter dungeon layer updates | Off | Admins | World / Performance (More) | The server sends players outside a dungeon less about what is inside it, and players inside less about what is outside. Under More. |
+| world.dungeon_layer_prefabs | Always sync prefabs | `Player,Player_tombstone,Raft,Karve,VikingShip,VikingShip_Ashlands,Cart,portal,portal_wood,portal_stone,LocationProxy,dungeon_forestcrypt_door,dungeon_sunkencrypt_irongate,dungeon_queen_door,sunken_crypt_gate` | Admins | World / Performance (More) | Things that are always sent to every player, as a list of names with commas between them. Config file only (`dungeon_layer_prefabs`). |
+| world.dungeon_layer_hysteresis | Layer height margin (meters) | 100 | Admins | World / Performance (More) | How far past the line between the world and its dungeons something must be before it is held back (0 to 500). Config file only (`dungeon_layer_hysteresis`). |
+| world.dungeon_layer_grace | Layer transition grace (seconds) | 10 | Admins | World / Performance (More) | How long everything is still sent after a player goes in or out of a dungeon (2 to 30). Config file only (`dungeon_layer_grace`). |
+| world.dungeon_layer_wait | Other layer maximum deferral (seconds) | 5 | Admins | World / Performance (More) | The longest an update from the other level is held back (1 to 30). Config file only (`dungeon_layer_wait`). |
+| world.movement_payload | Coalesce tiny movement updates | Off | Admins | World / Performance (More) | Leaves out very small movements until they add up, to save data. Under More. |
 
 ## Known limits
 

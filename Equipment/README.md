@@ -62,10 +62,10 @@ Moves hit enemies you can see, never through terrain or walls, and only hit anot
 - **Gems and sockets.** Gear with rarity has sockets for twelve kinds of gem. Taking a gem out returns it with its rarity and needs a free bag cell. Beads above the durability bar show each socket. Mythic and Ascendant gems use their rarity colors, and empty sockets appear as dark holes with light rims. Three matching gems fuse into one of the next tier, up to Mythic.
 - **Enchant.** The crafting window's Enchant tab has five actions: Socket, Cut socket, Fuse gems, Reroll and Ascend. It needs Crafting and a usable crafting station.
 - **Trinkets.** Eight crafted trinkets, worn in a slot of their own: Hearth ring, Ember ring, Seafarer band, Wolfsbane ring, Miner charm, Forager charm, Traveler knot and Wardstone pendant. With Inventory the Character tab has two trinket slots, so two different trinkets can be worn at once.
-- **Packs.** Enable Backpacks on the Inventory page (Off by default). Hide, Troll-hide and Lox-hide packs add carry weight and, with Inventory, rows to the bag. They are worn on your back, flush against your body and armor, with a cape hanging clear of them, and other players see them.
+- **Packs.** Hide, Troll-hide and Lox-hide packs are ordinary items. They do not add bag rows and are not worn for space.
 - **Compare tooltip.** Tooltips of weapons, shields, armor, ammo and trinkets become a flat card. Inscriptions fit on one line, in the rarity color. Tankards and drinking horns are left out of weapon comparisons. A socketed gem is listed once. When you wear an item in the same slot, a second card beside it shows that item and the lines that differ, green where the hovered item is better and red where it is worse. With nothing worn in that slot, the card shows the best item of the same kind in your bag (axe with axe, bow with bow, arrows with arrows, a helmet with a helmet; highest tier, then highest quality). Its heading says whether the item is worn or in your bag. It works wherever an item is hovered: bag, chests, carts, ships and the hotbar, and in the crafting window's recipe detail when Crafting is installed. On by default. Interactive item cards show mouse or controller action hints; food shows Eat, and unsupported actions are omitted.
 - **Set line.** An item tooltip says how many pieces of its set you wear out of how many are needed, and whether the set effect is active.
-- **New equipment.** 23 weapons, the Rainbark Mantle cape, the Husk Gate tower shield, seven ward shields, four offhand foci, four Augur robe sets, five wands, a spellbook with eight scrolls, six eitr foods, three packs, eight trinkets, twelve gems, special arrows, the Abyssal Aegis, and seven trophies from new creatures, all listed below. MeadWorks recipes, on the Core page, controls whether they can be crafted. A saved Equipment recipe switch is kept there. Packs also require Inventory's Backpacks toggle (Off by default). Existing equipment now uses the shared item catalog.
+- **New equipment.** 23 weapons, the Rainbark Mantle cape, the Husk Gate tower shield, seven ward shields, four offhand foci, four Augur robe sets, five wands, a spellbook with eight scrolls, six eitr foods, three packs, eight trinkets, twelve gems, special arrows, the Abyssal Aegis, and seven trophies from new creatures, all listed below. MeadWorks recipes, on the Core page, controls whether they can be crafted. A saved Equipment recipe switch is kept there. Packs are ordinary items and do not add bag rows. Existing equipment now uses the shared item catalog.
 - **Armor and item stands.** Solo players and hosts can hang MeadWorks items with a vanilla fallback when stand saving is available. The fallback may be the item's model donor or another compatible item. Save the world with Equipment before removing it. A plain game can show and drop the fallback, and Equipment restores the original with its saved details if the matching fallback is still on the same stand. A completed world save after taking or replacing the fallback gives up the original. Guests, dedicated-server clients and items without a fallback are still refused for new placements.
 - **Loose items and cooking racks.** A saved drop becomes a nonstackable vanilla carrier that takes its own bag cell in a plain game. Reinstall in the same world to restore the item from the ground or from the solo player's or host's bag. Existing Tendril foods from older saves save as native meat supported by the rack, and return when that same food is still there.
 
@@ -92,64 +92,63 @@ Wooden weapons appear on the first fill. When the first opener already knows one
 
 ## Settings
 
-Press F8 and open the Equipment page. Every setting row has a hover tip describing its effect. A setting marked Advanced is under the Advanced row of the page. The last column is the permission a setting starts with; the host or an admin can change it in game (see MeadWorks Core). Admins settings take the server's value for every player. Solo players, hosts and admins can edit every setting.
+Press F8 and open the Equipment page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold. The last column is the permission a setting starts with; the host or an admin can change it in game (see MeadWorks Core). Admins settings take the server's value for every player. Solo players, hosts and admins can edit every setting.
 
-| Name | Default | Who can change | What it does |
-| --- | --- | --- | --- |
-| Chest variety % | 15 | Admins | Chance per fill or refill to add one supply, sibling loot or MeadWorks stack (0 to 100). At 0, a known wooden weapon exchanges from its original table. Includes Dungeons refills. |
-| Dual wield | On | Admins | A second one-handed weapon can be held in the off hand. |
-| Shields with fist weapons | On | Admins | A shield can be held together with a fist weapon. |
-| Secondary attacks | On | Admins | A weapon without a secondary attack gets one borrowed from a similar weapon. |
-| Secondary attack stamina | 1 | Admins | Multiplies the stamina cost of secondary attacks other than Flurry. 1 is normal (0.25 to 2). Advanced. |
-| Secondary cooldown | 1 | Admins | Multiplies the wait between secondary attacks. 1 is normal and 0 removes it (0 to 2). Advanced. |
-| Secondary moves | On | Admins | Weapons have their own special moves on the secondary attack. |
-| Quickstep | Off | Admins | Dodging becomes a quick step: 2.5 meters for 70% of the stamina, and you are safe only during the step. Advanced. |
-| Attack overrides | On | Admins | Applies the bow, crossbow and bomb presets and the changes in the server's attack file. Off leaves every weapon attack as the game made it. Advanced. |
-| Bow preset | Vanilla | Admins | Balanced makes bows cheaper and quicker to draw, with faster and straighter arrows. Hardcore does the opposite and lowers damage. Advanced. |
-| Crossbow preset | Vanilla | Admins | Balanced makes crossbows cheaper and quicker to reload, with faster and straighter bolts. Hardcore does the opposite and lowers damage. Advanced. |
-| Bomb preset | Vanilla | Admins | Balanced makes bombs cheaper to throw, with a faster, straighter throw and a wider blast. Hardcore does the opposite. Advanced. |
-| Attack overrides data (synced) | empty | Admins | The attack changes the server sends to its players. The server fills it in; leave it as it is. Advanced. |
-| Special arrows | On | Admins | Adds the ember, thunder, bramble and whistling arrows. |
-| Summon preset | Vanilla | Admins | Balanced gives summons more levels, time, numbers, damage and a shield. Hardcore gives fewer levels, less time and fewer summons. Advanced. |
-| Summon quality | 0 | Admins | Extra levels for summoned creatures, on top of the preset. Summons never go above level 6 (0 to 3). Advanced. |
-| Summon lifetime % | 100 | Admins | How long summons last and how far they may stray from you, in percent of the preset (25 to 400). Hardcore caps lifetime at five minutes. Advanced. |
-| Summon limit % | 100 | Admins | How many creatures can be summoned at once, in percent of the preset, rounded to whole creatures (50 to 300). Advanced. |
-| Summon damage bonus % at skill 100 | 0 | Admins | Extra summon damage at Blood Magic 100, added to the preset's bonus (0 to 100). Lower skill gives less. Advanced. |
-| Summon shield % of health | 0 | Admins | Extra shield for new summons, in percent of their health, added to the preset's shield (0 to 100). Advanced. |
-| Item rarity | On | Admins | World boss pairs unlock tiers in order: Eikthyr + Elder Uncommon, Bonemass + Moder Rare, Yagluth + Queen Legendary, then Fader Mythic; Common needs none and Enchant Ascend uses the same cap. |
-| Craft rarity chance | 3% | Admins | Base chance for a fresh craft or a world chest to gain rarity (0 to 100%). Refills use half the resulting chest chance. Advanced. |
-| Craft rarity per boss | 1.5% | Admins | Percentage points added to crafting and world-chest rarity per world boss. The Frozen King counts on its final phase. Advanced. |
-| Creature rarity chance | 0.5% | Admins | Base chance for an eligible creature to drop rarity gear (0 to 100%). One star doubles it and two stars triple it. Advanced. |
-| Creature rarity per boss | 0.5% | Admins | Percentage points added to creature rarity per world boss before the star multiplier. Advanced. |
-| Uncommon damage, armor and block | 1.05 | Admins | Tier multiplier (1 to 3). Advanced. |
-| Rare damage, armor and block | 1.1 | Admins | Tier multiplier (1 to 3). Advanced. |
-| Legendary damage, armor and block | 1.35 | Admins | Tier multiplier (1 to 3). Advanced. |
-| Mythic damage, armor and block | 1.5 | Admins | Tier multiplier (1 to 3). Advanced. |
-| Ascendant damage, armor and block | 1.7 | Admins | Tier multiplier (1 to 3). Advanced. |
-| Uncommon durability | 1.1 | Admins | Tier multiplier (1 to 4). Advanced. |
-| Rare durability | 1.25 | Admins | Tier multiplier (1 to 4). Advanced. |
-| Legendary durability | 2 | Admins | Tier multiplier (1 to 4). Advanced. |
-| Mythic durability | 2.5 | Admins | Tier multiplier (1 to 4). Advanced. |
-| Ascendant durability | 3 | Admins | Tier multiplier (1 to 4). Advanced. |
-| Elite drop chance % | 5 | Admins | The chance that an elite creature drops gear, including utility gear and trinkets, from its boss-capped biome pool. Higher elite levels are more likely to drop higher rarities. Advanced. |
-| Boss drop chance % | 17 | Admins | The chance that a boss drops a Mythic piece, in percent. Each repeat boss star adds 5. Advanced. |
-| End-game boss drop chance % | 100 | Admins | The chance that an end-game boss drops an Ascendant piece, in percent. Advanced. |
-| End-game bosses | Fader, FrozenKing, FrozenKing_p3 | Admins | The bosses that count as end-game, as a list of their names with commas between them. The Frozen King rolls on its final phase only. Advanced. |
-| Rarity frames | On | Everyone | Item slots show a frame in the color of the item's rarity. |
-| Loot glow | On | Everyone | Dropped gear with a rarity glows softly on the ground. Rare and better drops stand under a pillar of light. |
-| Bonuses | On | Admins | Gear rolls bonuses with rarity, including MeadWorks equipment. Weapons, armor, shields, bows, capes, packs, trinkets and tools qualify, and each class rolls from its own pool. |
-| Gems | On | Admins | Rarity gear has sockets. Gems can be returned or fused at a station. |
-| Gem chest chance % | 5 | Admins | Independent gem chance at first open after a fill. Refills use half this chance. Advanced. |
-| Gem creature drop chance % | 1 | Admins | Gem chance for eligible non-elite creatures. One star doubles it and two stars triple it. Advanced. |
-| Gem elite drop chance % | 8 | Admins | The chance that an elite creature drops a gem, in percent. Advanced. |
-| Gem boss drop chance % | 20 | Admins | The chance that a boss drops a gem, in percent. Each repeat boss star adds 5. Advanced. |
-| Trinkets | On | Admins | Adds trinkets, worn in a slot of their own. |
-| Compare tooltip | On | Everyone | An item's tooltip, and a recipe in the crafting window, compares it with what you wear in the same slot, or the best item of its kind in your bag. |
-| Next spell | None | Everyone | Switches to the next spell you have learned. Advanced. |
-| Torches keep you warm | On | Admins | A lit torch in your hand keeps you warm in cold weather. |
-| In freezing weather | Cold | Admins | What a torch does in freezing weather: Cold leaves you only cold, Off leaves you freezing. |
-| Equip while running | On | Admins | You can equip and unequip while running without slowing down. |
-| Gear in water | On | Admins | Your weapons and tools stay in your hands while you swim. |
+| Id | Name | Default | Who can change | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| equipment.chest_item_chance | Chest variety % | 15 | Admins | Equipment / Rarity and loot | Chance per fill or refill to add one supply, sibling loot or MeadWorks stack (0 to 100). At 0, a known wooden weapon exchanges from its original table. Includes Dungeons refills. |
+| equipment.dual_wield | Dual wield | On | Admins | Equipment / Combat | A second one-handed weapon can be held in the off hand. |
+| equipment.fist_shields | Shields with fist weapons | On | Admins | Equipment / Combat | A shield can be held together with a fist weapon. |
+| equipment.secondary_attacks | Secondary attacks | On | Admins | Equipment / Combat | A weapon without a secondary attack gets one borrowed from a similar weapon. |
+| equipment.secondary_stamina | Secondary attack stamina | 1 | Admins | Equipment / Combat (More) | Multiplies the stamina cost of secondary attacks other than Flurry. 1 is normal (0.25 to 2). Under More. |
+| equipment.secondary_cooldown | Secondary cooldown | 1 | Admins | Equipment / Combat (More) | Multiplies the wait between secondary attacks. 1 is normal and 0 removes it (0 to 2). Under More. |
+| equipment.secondary_moves | Secondary moves | On | Admins | Equipment / Combat | Weapons have their own special moves on the secondary attack. |
+| equipment.quickstep | Quickstep | Off | Admins | Equipment / Combat (More) | Dodging becomes a quick step: 2.5 meters for 70% of the stamina, and you are safe only during the step. Under More. |
+| equipment.attack_overrides | Attack overrides | On | Admins | Equipment / Combat (More) | Applies the bow, crossbow and bomb presets and the changes in the server's attack file. Off leaves every weapon attack as the game made it. Under More. |
+| equipment.bow_preset | Bow preset | Vanilla | Admins | Equipment / Combat (More) | Balanced makes bows cheaper and quicker to draw, with faster and straighter arrows. Hardcore does the opposite and lowers damage. Under More. |
+| equipment.crossbow_preset | Crossbow preset | Vanilla | Admins | Equipment / Combat (More) | Balanced makes crossbows cheaper and quicker to reload, with faster and straighter bolts. Hardcore does the opposite and lowers damage. Under More. |
+| equipment.bomb_preset | Bomb preset | Vanilla | Admins | Equipment / Combat (More) | Balanced makes bombs cheaper to throw, with a faster, straighter throw and a wider blast. Hardcore does the opposite. Under More. |
+| equipment.attack_overrides_data | Attack overrides data (synced) | empty | Admins | Equipment / Combat (More), edited in its window | The attack changes the server sends to its players. The server fills it in; leave it as it is. Under More. |
+| equipment.special_arrows | Special arrows | On | Admins | Equipment / Combat | Adds the ember, thunder, bramble and whistling arrows. |
+| equipment.summon_preset | Summon preset | Vanilla | Admins | Equipment / Magic (More) | Balanced gives summons more levels, time, numbers, damage and a shield. Hardcore gives fewer levels, less time and fewer summons. Under More. |
+| equipment.summon_quality | Summon quality | 0 | Admins | Equipment / Magic (More) | Extra levels for summoned creatures, on top of the preset. Summons never go above level 6 (0 to 3). Listed under More only while one of these rows is off its default. |
+| equipment.summon_lifetime | Summon lifetime % | 100 | Admins | Equipment / Magic (More) | How long summons last and how far they may stray from you, in percent of the preset (25 to 400). Hardcore caps lifetime at five minutes. Listed under More only while one of these rows is off its default. |
+| equipment.summon_limit | Summon limit % | 100 | Admins | Equipment / Magic (More) | How many creatures can be summoned at once, in percent of the preset, rounded to whole creatures (50 to 300). Listed under More only while one of these rows is off its default. |
+| equipment.summon_empower | Summon damage bonus % at skill 100 | 0 | Admins | Equipment / Magic (More) | Extra summon damage at Blood Magic 100, added to the preset's bonus (0 to 100). Lower skill gives less. Listed under More only while one of these rows is off its default. |
+| equipment.summon_shield | Summon shield % of health | 0 | Admins | Equipment / Magic (More) | Extra shield for new summons, in percent of their health, added to the preset's shield (0 to 100). Listed under More only while one of these rows is off its default. |
+| equipment.rarity | Item rarity | On | Admins | Equipment / Rarity and loot | World boss pairs unlock tiers in order: Eikthyr + Elder Uncommon, Bonemass + Moder Rare, Yagluth + Queen Legendary, then Fader Mythic; Common needs none and Enchant Ascend uses the same cap. |
+| equipment.rarity_craft_chance | Craft rarity chance | 3% | Admins | Equipment / Rarity and loot (More) | Base chance for a fresh craft or a world chest to gain rarity (0 to 100%). Refills use half the resulting chest chance. Under More. |
+| equipment.rarity_craft_per_boss | Craft rarity per boss | 1.5% | Admins | Equipment / Rarity and loot (More) | Percentage points added to crafting and world-chest rarity per world boss. The Frozen King counts on its final phase. Under More. |
+| equipment.rarity_creature_chance | Creature rarity chance | 0.5% | Admins | Equipment / Rarity and loot (More) | Base chance for an eligible creature to drop rarity gear (0 to 100%). One star doubles it and two stars triple it. Under More. |
+| equipment.rarity_creature_per_boss | Creature rarity per boss | 0.5% | Admins | Equipment / Rarity and loot (More) | Percentage points added to creature rarity per world boss before the star multiplier. Under More. |
+| equipment.rarity_tiers | Rarity tier strength | Normal | Admins | Equipment / Rarity and loot (More) | Normal uses the built-in multipliers of every tier. Custom shows the ten tier sliders below; saved values that are not the built-in ones start as Custom and are kept. Under More. |
+| equipment.rarity_stat_uncommon | Uncommon damage, armor and block | 1.05 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 3). Shown under Custom. |
+| equipment.rarity_stat_rare | Rare damage, armor and block | 1.1 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 3). Shown under Custom. |
+| equipment.rarity_stat_legendary | Legendary damage, armor and block | 1.35 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 3). Shown under Custom. |
+| equipment.rarity_stat_mythic | Mythic damage, armor and block | 1.5 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 3). Shown under Custom. |
+| equipment.rarity_stat_ascendant | Ascendant damage, armor and block | 1.7 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 3). Shown under Custom. |
+| equipment.rarity_durability_uncommon | Uncommon durability | 1.1 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 4). Shown under Custom. |
+| equipment.rarity_durability_rare | Rare durability | 1.25 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 4). Shown under Custom. |
+| equipment.rarity_durability_legendary | Legendary durability | 2 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 4). Shown under Custom. |
+| equipment.rarity_durability_mythic | Mythic durability | 2.5 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 4). Shown under Custom. |
+| equipment.rarity_durability_ascendant | Ascendant durability | 3 | Admins | Equipment / Rarity and loot (More) | Tier multiplier (1 to 4). Shown under Custom. |
+| equipment.rarity_elite_drop_chance | Elite drop chance % | 5 | Admins | Equipment / Rarity and loot (More) | The chance that an elite creature drops gear, including utility gear and trinkets, from its boss-capped biome pool. Higher elite levels are more likely to drop higher rarities. Under More. |
+| equipment.rarity_boss_drop_chance | Boss drop chance % | 17 | Admins | Equipment / Rarity and loot (More) | The chance that a boss drops a Mythic piece, in percent. Each repeat boss star adds 5. Under More. |
+| equipment.rarity_endgame_drop_chance | End-game boss drop chance % | 100 | Admins | Equipment / Rarity and loot (More) | The chance that an end-game boss drops an Ascendant piece, in percent. Under More. |
+| equipment.rarity_endgame_bosses | End-game bosses | Fader, FrozenKing, FrozenKing_p3 | Admins | Equipment / Rarity and loot (More) | The bosses that count as end-game, as a list of their names with commas between them. The Frozen King rolls on its final phase only. Under More. |
+| equipment.rarity_frames | Rarity frames | On | Everyone | General / Game windows | Item slots show a frame in the color of the item's rarity. On the General page. |
+| equipment.loot_glow | Loot glow | On | Everyone | HUD / World | Dropped gear with a rarity glows softly on the ground. Rare and better drops stand under a pillar of light. On the HUD page. |
+| equipment.bonuses | Bonuses | On | Admins | Equipment / Gems and bonuses | Gear rolls bonuses with rarity, including MeadWorks equipment. Weapons, armor, shields, bows, capes, packs, trinkets and tools qualify, and each class rolls from its own pool. |
+| equipment.sockets | Gems | On | Admins | Equipment / Gems and bonuses | Rarity gear has sockets. Gems can be returned or fused at a station. |
+| equipment.gem_chest_chance | Gem chest chance % | 5 | Admins | Equipment / Gems and bonuses (More) | Independent gem chance at first open after a fill. Refills use half this chance. Under More. |
+| equipment.gem_creature_drop_chance | Gem creature drop chance % | 1 | Admins | Equipment / Gems and bonuses (More) | Gem chance for eligible non-elite creatures. One star doubles it and two stars triple it. Under More. |
+| equipment.gem_elite_drop_chance | Gem elite drop chance % | 8 | Admins | Equipment / Gems and bonuses (More) | The chance that an elite creature drops a gem, in percent. Under More. |
+| equipment.gem_boss_drop_chance | Gem boss drop chance % | 20 | Admins | Equipment / Gems and bonuses (More) | The chance that a boss drops a gem, in percent. Each repeat boss star adds 5. Under More. |
+| equipment.trinkets | Trinkets | On | Admins | Equipment / Gems and bonuses | Adds trinkets, worn in a slot of their own. |
+| equipment.compare_tooltip | Compare tooltip | On | Everyone | General / Game windows | An item's tooltip, and a recipe in the crafting window, compares it with what you wear in the same slot, or the best item of its kind in your bag. On the General page. |
+| equipment.next_spell_key | Next spell | None | Everyone | Keys / Equipment (More) | Switches to the next spell you have learned. Under More. |
+| equipment.warm_torch | Torches keep you warm | On | Admins | Equipment / Gear | A lit torch in your hand keeps you warm in cold weather. |
+| equipment.warm_torch_freezing | In freezing weather | Cold | Admins | Equipment / Gear | What a torch does in freezing weather: Cold leaves you only cold, Off leaves you freezing. |
 
 On a server, every setting above that starts at Admins takes the server's value for all players. An admin can switch any row to Admins or Everyone.
 
@@ -159,7 +158,7 @@ On a server, every setting above that starts at Admins takes the server's value 
 - Quickstep and the Advanced presets are off or at Vanilla by default. Compare tooltip starts on.
 - A modified client can ignore attack, move and summon numbers, because the attacker's own game applies them.
 - The Enchant tab needs Crafting.
-- Items in dedicated slots, backpack rows, the coin purse and bag stacks above the game's normal sizes stay in the character file without MeadWorks and return when MeadWorks is installed again. Chests and graves are saved in the game's own format; items that format cannot hold stay with the world and return when MeadWorks is installed again. Save the world with MeadWorks before removing it.
+- Items in dedicated slots, the coin purse and bag stacks above the game's normal sizes stay in the character file without MeadWorks and return when MeadWorks is installed again. Packs are ordinary items and do not add bag rows. Chests and graves are saved in the game's own format; items that format cannot hold stay with the world and return when MeadWorks is installed again. Save the world with MeadWorks before removing it.
 - The attack file must be strict JSON of at most 256 KB and 128 items. Otherwise one warning is logged and everyone gets the normal attacks. On a server the server's file applies to everyone and a client's own file is ignored. Edits apply on the next world start.
 - Summon birth shields and damage are stored on the creature. Settings changed later affect new summons only.
 - Existing Tendril foods from older saves need Equipment on the cooking station's owner. A client without it can clear an unknown cooking slot and lose the food.
@@ -292,15 +291,15 @@ All four belts are worn in utility slots and can roll rarity, take Ring inscript
 Without MeadWorks Crafting, or with Repair costs materials off, the repair is free like any repair.
 
 ### Packs
-With Inventory's Backpacks toggle On (Off by default), three packs are worn in Inventory's PACK cell, independent of Dedicated slots. With Inventory's Utility slots at 2, a second utility item is worn beside the first. Each pack is made where the cape of its hide is made.
+Three packs are ordinary items. They do not add bag rows and are not worn for space. Each is made where the cape of its hide is made.
 
-| Pack | Rows | Carry weight | Recipe |
-| --- | --- | --- | --- |
-| Hide pack | 1 | 25 | Deer Hide 6, Leather Scraps 8, Resin 4 |
-| Troll-hide pack | 2 | 50 | Troll Hide 8, Leather Scraps 10, Bronze 2 |
-| Lox-hide pack | 3 | 75 | Lox Pelt 4, Linen Thread 10, Silver 2 |
+| Pack | Carry weight | Recipe |
+| --- | --- | --- |
+| Hide pack | 25 | Deer Hide 6, Leather Scraps 8, Resin 4 |
+| Troll-hide pack | 50 | Troll Hide 8, Leather Scraps 10, Bronze 2 |
+| Lox-hide pack | 75 | Lox Pelt 4, Linen Thread 10, Silver 2 |
 
-Wearing a pack and its rows need Inventory. Without Inventory the pack remains an unworn bag item; it cannot replace a belt. A pack has one quality, no durability and no sale value. Only one pack is worn at a time.
+A pack has one quality, no durability and no sale value. It stays in the bag or in a chest like any other item.
 
 ### Eitr foods
 Five cauldron foods give half of their total as eitr and a quarter each as health and stamina. Their totals, duration and regeneration follow Queens Jam for Honeyed Capcake, Carrot Soup for Glowcap Stew, Turnip Stew for Marsh Eitr Pudding, Eyescream for Rimeberry Wrap and Blood Pudding for Duskbread Platter. Misted Magecap Roll gives 28 health, 14 stamina and 85 eitr, with Mushroom Omelette's duration and regeneration.
@@ -447,9 +446,6 @@ Reroll and Ascend use the existing station gates: Workbench or Forge for Uncommo
 - **Weapon**. Uncommon — Bane of Rot, Hearthcutter, Torchhand. Rare — Galdr Tap, Rimebiter, Seamcleaver, Shaftguard, Skirmish Cadence, Twin Fang. Legendary — Anvil Swing, Ashward Grip, Battleflow, Carapace Breaker, Fencer's Step. Mythic — Breathspell, Cleavestride, Fellswing, Spearcall, Sunderguard, Wardweaver. Ascendant — Iron Answer, Oathstride, Seamfinder, Seidr Storm, Unbowed.
 
 - **Returner (Ascendant trinket).** After a lethal hit, respawn on safe ground near your grave, or outside a dungeon entrance after an interior death. If a safe landing cannot be found, normal respawn applies. Your items stay in the grave. Damage immunity lasts 10 seconds and ends when you attack. Cooldown is 20 minutes.
-
-### Retired runes
-Runes, their recipes, etched effects and Rune Dust are removed. Loading old inventories converts loose rune items and dust into Coal, one unit per unit, with a log line. Old etch metadata is removed with a log line. Existing inscriptions, their stored values, rarity and socketed gems remain intact; eligible empty bonus slots can fill when the item is assigned a rarity or Ascends. The retired Runes setting is removed from old config files.
 
 ### Inscriptions
 Inscription effects grow with the item's rarity, from x1 on Common to x2 on Ascendant, and new bonuses have a fixed value factor of 1. Existing per-slot values from older saves are preserved. An item has 0 slots when Common, 1 when Uncommon, 2 when Rare or Legendary and 3 when Mythic or Ascendant. Bonuses are rolled automatically, never hand-picked. Active inscriptions are spread over eleven classes of gear: each class rolls the bonuses made for it and the ones listed for it from other classes. Gear keeps a bonus it already holds even when its class no longer rolls it; a Reroll draws from the class's current pool. An inscription whose definition was removed stays in the item's saved data, with no effect or tooltip entry.

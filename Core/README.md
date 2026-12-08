@@ -16,7 +16,7 @@ The shared base of the MeadWorks suite for Valheim: the settings window, the Mea
 
 Changes you make to settings that are yours to change are saved as your own defaults. When you leave a server, your settings return to those defaults. Values supplied by the server stay in effect only while connected. On a server without MeadWorks, your local settings apply and personal cheats are unavailable. Settings sync is MeadWorks' own; no outside sync code is included. A slider follows the mouse during a drag and saves the new value on release. Left and right change a focused slider one step at a time. A whole-number stepper can be typed. Keys still reach the game while that field is idle.
 
-Press F8 to open the settings window. It has a General page, a HUD page, a Keys page and one page for every MeadWorks mod and every other installed BepInEx mod, built from its config: switches, sliders, dropdowns, text fields and key binders. Search covers labels and hover tips on every page, including other mods, and groups matches by page. The search stays until the window closes or you clear it. Hover a setting, or move to it with the keyboard or a gamepad, to see what it does and its default value. Reset page puts every row of that page back to its default, follows the same server permissions as editing, and resets preserve character-owned progress switches. Gamepad focus stays on the selected setting or fold header when a page refreshes; left and right move between controls on one row. While you type in a field, gameplay hotkeys stay out of it. Settings that are advanced sit under an Advanced row of their page, and the pages scroll three rows for every notch of the wheel.
+Press F8 to open the settings window. It has a General page, a HUD page, a Keys page and one page for every MeadWorks mod and every other installed BepInEx mod, built from its config: switches, sliders, dropdowns, text fields and key binders. Search covers labels and hover tips on every page, including other mods, and groups matches by page. The search stays until the window closes or you clear it. Hover a setting, or move to it with the keyboard or a gamepad, to see what it does and its default value. Reset page puts every row of that page back to its default, follows the same server permissions as editing, and resets preserve character-owned progress switches. Gamepad focus stays on the selected setting or fold header when a page refreshes; left and right move between controls on one row. While you type in a field, gameplay hotkeys stay out of it. Each page is feature cards in two columns, and a row marked More sits under that card's More fold. The pages scroll three rows for every notch of the wheel.
 
 - **Who can change a setting.** In multiplayer every setting has a permission, Everyone or Admins, and the hover tip says which one applies. With Everyone each player keeps their own value unless the hover tip says the server value applies to everyone; some rows still use one world-wide value under either permission. With Admins only admins change it, and the server's value applies to every player and is never written into your own config. Leave the server and your own values are back. Interface settings start at Everyone. Gameplay settings, such as chest sizes, stack sizes, sleep rules and the Dungeons refill and respawn settings, mostly start at Admins. The settings tables of each mod list every setting's starting permission.
 - **Choosing permissions in game.** On a hosted world or a server, the host or an admin gets a small lock button at the right edge of each setting row and switches it between Admins and Everyone. A few settings that change the world or other players' items are fixed to Admins and have no button; changing them needs the local host or an authenticated Steam admin. Solo players and the host are never held back by a permission. Choices are saved in `BepInEx/config/meadworks.permissions.txt` on the server. An older `meadworks.locks.txt` is read when the new file does not exist.
@@ -52,7 +52,7 @@ Press F8 to open the settings window. It has a General page, a HUD page, a Keys 
 - **Loading screen.** Artwork from the installed game, with the world's or server's name, its day, the loading step and tips from Valheim and MeadWorks. No loading pictures are included in the mod. If the artwork is unavailable, the game's own loading screen stays visible.
 
 ### HUD
-The MeadWorks HUD replaces the game's health, stamina, eitr and adrenaline panels with one framed set, and each part has its own switch on the HUD page: vitals with the weapon in hand, its quality and its secondary attack above them, food and mead beside them, ammo, carry weight and gear durability in a panel at the bottom left, the hotbar, active effects in rows of four beneath the minimap, with timers or Shelter comfort below each icon, the compass along the top, and the text lines under the minimap. Open Stats for effect names and details. The inventory buttons, slots, filters, HUD symbols and map markers use painted icons. Bed and portal pins keep the game's icons. The HUD follows the game's native GUI scale in Accessibility. At larger GUI scales the compass drops below the hotbar and the map-side block stacks below the minimap, with captions and effects following it. The minimap is hidden while the inventory is open. The large map clears the HUD panels around it, including status effects and guardian power, until it closes. HUD captions use Averia Sans Libre, the font of the game's key hints, in regular weight. The resting icon shows the comfort level. The adrenaline bar flashes gold when the game applies a new adrenaline effect. Mead cooldowns and durations appear on their slot cells beside the remaining stack counts. Stats shows the descriptions of active powers. Thin translucent panels back the compass, effects, weapon text, slot captions and native key hints. A held Forsaken power shows Ready or its cooldown under its icon. With Skills, each held power shows its own state there.
+The MeadWorks HUD replaces the game's health, stamina, eitr and adrenaline panels with one framed set, and each part has its own switch on the HUD page: vitals with the weapon in hand, its quality and its secondary attack above them, food and mead beside them, ammo, carry weight and gear durability in a panel at the bottom left, the hotbar, the compass along the top, and one column at the top right. The minimap frame holds the biome and the day, time and weather under the map. Below that frame, one panel holds active effects in rows of four, with a timer or Shelter comfort under each icon, and the Forsaken power as the last cell on its own row. Open Stats for effect names and details. The inventory buttons, slots, filters, HUD symbols and map markers use painted icons. Bed and portal pins keep the game's icons. The HUD follows the game's native GUI scale in Accessibility. At larger GUI scales the compass drops below the hotbar and the top-right column stacks below the minimap. The minimap is hidden while the inventory is open. The large map clears the HUD panels around it, including status effects and guardian power, until it closes. HUD captions use Averia Sans Libre, the font of the game's key hints, in regular weight. The resting icon shows the comfort level. The adrenaline bar flashes gold when the game applies a new adrenaline effect. Mead cooldowns and durations appear on their slot cells beside the remaining stack counts. Stats shows the descriptions of active powers. Thin translucent panels back the compass, effects, weapon text, slot captions and native key hints. A held Forsaken power shows Ready or its cooldown under its icon. With Skills, each held power shows its own state there.
 
 - **Equipped gear.** What you have equipped at the bottom left, with a wear bar for each piece, while the MeadWorks HUD is on: weapon, off hand, helmet, chest and legs while worn, and a cape or utility item when it can wear out. The bar turns red when the piece is nearly worn. The pieces fill two columns from left to right. Ammo slots run across the bottom.
 - **Carry weight.** Current/maximum weight and a fill bar at the top of the bottom-left panel. Both turn gold at 85% of the limit and red over it. The row hides while the Character window is open. Inventory changes update the weight and changes to the effective carry limit update the maximum.
@@ -87,68 +87,69 @@ The Compendium is a tab beside the inventory and crafting tabs. It lists what yo
 
 ## Settings
 
-Press F8 and open the General or HUD page. Every setting row has a hover tip describing its effect and who can change it. Every setting here starts at Everyone, so each player keeps their own value; an admin can switch a row to Admins on a server (see Who can change a setting). A setting marked Advanced is under the Advanced row of its page.
+Press F8 and open the General or HUD page. Every setting row has a hover tip describing its effect and who can change it. Every setting here starts at Everyone, so each player keeps their own value; an admin can switch a row to Admins on a server (see Who can change a setting). Each page is feature cards in two columns. A row marked More sits under that card's More fold.
 
-| Name | Default | Who can change | What it does |
-| --- | --- | --- | --- |
-| Restyle game windows | On | Everyone | Gives the game's own windows, including the build menu, the MeadWorks look. Off puts the game's look back exactly. |
-| MeadWorks cursor | On | Everyone | Uses the MeadWorks pointer in place of the game's. |
-| Cursor size | 32 | Everyone | How large the pointer is drawn, in pixels (16 to 96). Advanced. |
-| Title menu | On | Everyone | Draws the title screen's menu in the MeadWorks look. Advanced. |
-| Title campfire character | On | Everyone | Shows your recent characters around the campfire on the title screen. Advanced. |
-| Character selection | On | Everyone | Shows the MeadWorks character list with saved lifetime stats. Remove first backs up the selected character; backup failure cancels removal. Advanced. |
-| Loading screen | On | Everyone | Shows the world's name, the loading step and tips from Valheim and MeadWorks over a full picture while a world loads. Off leaves the game's own loading screen. Advanced. |
-| Loading pictures | On | Everyone | Chooses from installed artwork and images in the loading folder each time a world loads. Off shows the game's own loading picture. Advanced. |
-| Last changelog version | empty | Everyone | The last version whose release notes you opened. After an update the mark beside the Changelog button is lit until you open them. Advanced. |
-| Death card | On | Everyone | Shows a card while you wait to respawn: what the death cost, where your grave is, what you kept and where you wake. Advanced. |
-| MeadWorks HUD | On | Everyone | Replaces the game's health, stamina, eitr and adrenaline panels with one framed panel. Off puts the game's own back. |
-| Hotbar | On | Everyone | Draws the hotbar in the MeadWorks look. |
-| Compass | On | Everyone | Shows nearby map pins, temporary shouts and pings, and the last unrecovered grave with their distances. |
-| Minimap text | On | Everyone | Shows the lines of text under the minimap. |
-| Effects | On | Everyone | Draws your active effects in the MeadWorks look. |
-| Vitals | On | Everyone | Shows the framed health, stamina, eitr and adrenaline bars. |
-| Food, mead and ammo | On | Everyone | Shows food and mead beside the health bars and ammo in the bottom-left panel. |
-| Gear durability | On | Everyone | Shows equipped gear durability in two columns in the bottom-left panel. |
-| Carry weight | On | Everyone | Shows your carry weight and limit in the bottom-left panel. |
-| Vitals numbers | On | Everyone | Shows the numbers on the health, stamina, eitr and adrenaline bars. |
-| Food timers | Always | Everyone | Shows time left in the slot's upper-left badge. Choose Always, Low (last minute), or Off. |
-| Pickups and skill gains | On | Everyone | Shows pickups and skill gains as short rows at the top left in place of the game's own messages. |
-| Chat | On | Everyone | Fits the bottom-right chat panel to its messages and shows only the latest lines when idle. Off restores the game's own chat. |
-| Key hints | On | Everyone | Shows a bar of key hints at the bottom of the screen for what you can do right now. |
-| Screen edge warnings | On | Everyone | Pulses the edges of the screen while your health is low, and flashes them when you have too little eitr for what you tried. |
-| Pin names | Off | Everyone | Writes the name of each pin under the compass. |
-| Pin range | 200 | Everyone | How near an ordinary pin must be to show on the compass, in meters (25 to 2000). Tracked pins, shouts, pings and the last grave have unlimited range. |
+| Id | Name | Default | Who can change | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| core.restyle | Restyle game windows | On | Everyone | General / Game windows | Gives the game's own windows, including the build menu, the MeadWorks look. Off puts the game's look back exactly. |
+| core.cursor | MeadWorks cursor | On | Everyone | General / Game windows | Uses the MeadWorks pointer in place of the game's. |
+| core.cursor_size | Cursor size | 32 | Everyone | General / Game windows (More) | How large the pointer is drawn, in pixels (16 to 96). Under More. |
+| core.title_menu | Title menu | On | Everyone | General / Menus (More) | Draws the title screen's menu in the MeadWorks look. Under More. |
+| core.title_party | Title campfire character | On | Everyone | General / Menus (More) | Shows your recent characters around the campfire on the title screen. Under More. |
+| core.character_select | Character selection | On | Everyone | General / Menus (More) | Shows the MeadWorks character list with saved lifetime stats. Remove first backs up the selected character; backup failure cancels removal. Under More. |
+| core.loading_overlay | Loading screen | On | Everyone | General / Menus (More) | Shows the world's name, the loading step and tips from Valheim and MeadWorks over a full picture while a world loads. Off leaves the game's own loading screen. Under More. |
+| core.loading_pictures | Loading pictures | On | Everyone | General / Menus (More) | Chooses from installed artwork and images in the loading folder each time a world loads. Off shows the game's own loading picture. Under More. |
+| core.whats_new_seen | Last changelog version | empty | Everyone | General / Menus (More) | The last version whose release notes you opened. After an update the mark beside the Changelog button is lit until you open them. Under More. |
+| core.death_card | Death card | On | Everyone | General / Game windows (More) | Shows a card while you wait to respawn: what the death cost, where your grave is, what you kept and where you wake. Under More. |
+| core.hud | MeadWorks HUD | On | Everyone | HUD / HUD | Replaces the game's health, stamina, eitr and adrenaline panels with one framed panel. Off puts the game's own back. |
+| core.hud_hotbar | Hotbar | On | Everyone | HUD / HUD | Draws the hotbar in the MeadWorks look. |
+| core.compass | Compass | On | Everyone | HUD / HUD | Shows nearby map pins, temporary shouts and pings, and the last unrecovered grave with their distances. |
+| core.hud_text | Minimap text | On | Everyone | HUD / HUD | Shows the biome, day, time and weather inside the minimap frame. |
+| core.hud_effects | Effects | On | Everyone | HUD / HUD | Draws active effects in one panel under the minimap, four to a row, with the Forsaken power as the last cell. |
+| core.hud_vitals | Vitals | On | Everyone | HUD / HUD | Shows the framed health, stamina, eitr and adrenaline bars. |
+| core.hud_food | Food, mead and ammo | On | Everyone | HUD / HUD | Shows food and mead beside the health bars and ammo in the bottom-left panel. |
+| core.hud_gear | Gear durability | On | Everyone | HUD / HUD | Shows equipped gear durability in two columns in the bottom-left panel. |
+| core.hud_carry | Carry weight | On | Everyone | HUD / HUD | Shows your carry weight and limit in the bottom-left panel. |
+| core.hud_numbers | Vitals numbers | On | Everyone | HUD / HUD | Shows the numbers on the health, stamina, eitr and adrenaline bars. |
+| core.hud_food_timers | Food timers | Always | Everyone | HUD / HUD | Shows time left in the slot's upper-left badge. Choose Always, Low (last minute), or Off. |
+| core.pickup | Pickups and skill gains | On | Everyone | HUD / HUD | Shows pickups and skill gains as short rows at the top left in place of the game's own messages. |
+| core.hud_chat | Chat | On | Everyone | HUD / HUD | Fits the bottom-right chat panel to its messages and shows only the latest lines when idle. Off restores the game's own chat. |
+| core.key_hints | Key hints | On | Everyone | HUD / HUD | Shows a bar of key hints at the bottom of the screen for what you can do right now. |
+| core.low_health_pulse | Screen edge warnings | On | Everyone | HUD / HUD | Pulses the edges of the screen while your health is low, and flashes them when you have too little eitr for what you tried. |
+| core.compass_pin_names | Pin names | Off | Everyone | HUD / Compass pins | Writes the name of each pin under the compass. |
+| core.compass_pin_range | Pin range | 200 | Everyone | HUD / Compass pins | How near an ordinary pin must be to show on the compass, in meters (25 to 2000). Tracked pins, shouts, pings and the last grave have unlimited range. |
 
 Keys on the Keys page:
 
-| Name | Default | Who can change | What it does |
-| --- | --- | --- | --- |
-| MeadWorks settings | F8 | Everyone | Opens or closes the settings window. |
-| Search in the open panel | None | Everyone | Puts the cursor in the search box of the open window. |
+| Id | Name | Default | Who can change | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| keys.core.menu | MeadWorks settings | F8 | Everyone | Keys / Windows | Opens or closes the settings window. |
+| keys.core.search | Search in the open panel | None | Everyone | Keys / Windows | Puts the cursor in the search box of the open window. |
 
 ### Core page
 
-MeadWorks recipes is on the Core page, under Advanced. It starts On. On a MeadWorks server it starts at Admins. A saved Equipment recipe switch is kept, including who could change it.
+MeadWorks recipes is on the Core page, under More. It starts On. On a MeadWorks server it starts at Admins. A saved Equipment recipe switch is kept, including who could change it.
 
-| Name | Default | Who can change | What it does |
-| --- | --- | --- | --- |
-| MeadWorks recipes | On | Admins | Adds Equipment's catalog recipes and Crafting's material conversions, bulk batches and loot substitutes. Advanced. |
-| Content check wait without progress (seconds) | 90 | Admins | How long the server waits for a joining player's content report with no progress before disconnecting them to retry (60 to 600). Advanced. |
+| Id | Name | Default | Who can change | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| core.catalog_recipes | MeadWorks recipes | On | Admins | Core / Recipes and joins (More) | Adds Equipment's catalog recipes and Crafting's material conversions, bulk batches and loot substitutes. Under More. |
+| core.join_check_wait | Content check wait without progress (seconds) | 90 | Admins | Config file | How long the server waits for a joining player's content report with no progress before disconnecting them to retry (60 to 600). Config file only (`join_check_wait`). |
 
-Network is a section of the Core page. Every row is Advanced. A value saved under World is copied the first time Core opens, and World removes each old line once Core holds the same value. Send rate and compression stay personal. The ZDO priority rows and the queue headroom stay server-controlled.
+Network is a section of the Core page. Every row is Advanced. A value saved under World is copied the first time Core opens, and World removes each old line once Core holds the same value. Every network row is server-wide: a player on a server uses the server's Network tuning and, under Custom, the server's rows.
 
-| Name | Default | Who can change | What it does |
-| --- | --- | --- | --- |
-| Raise Steam send rate and queue headroom | Off | Everyone | Lets the game send more data to other players each second, for smoother play with many players or large bases. Advanced. |
-| Steam send rate min (bytes/s) | 153600 | Everyone | The lowest rate the game sends at (10240 to 16777216). Advanced. |
-| Steam send rate max (bytes/s) | 153600 | Everyone | The highest rate the game sends at (10240 to 16777216). Advanced. |
-| Steam send buffer size (bytes) | 524288 | Everyone | How much data may wait to be sent (2048 to 4194304). Advanced. |
-| ZDO queue headroom per peer (bytes) | 10240 | Admins | How much data may wait for one player before more is held back (2048 to 1048576). Advanced. |
-| Negotiated Steam compression | Off | Everyone | Compresses what is sent between players whose games both have it on. Advanced. |
-| Compression threshold (bytes) | 256 | Everyone | Only messages larger than this are compressed (64 to 65536). Advanced. |
-| Prioritize ZDO updates per player | Off | Admins | The server sends each player the changes that matter most to them first. Advanced. |
-| ZDO maximum priority wait (seconds) | 5 | Admins | After this many seconds unsent, a change moves up the queue (1 to 30). Advanced. |
-| ZDO priority distance boost (meters) | 100 | Admins | How much closer things count as when they are in a fight, just changed or matter to a player, so they are sent sooner (0 to 500). Advanced. |
+| Id | Name | Default | Who can change | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| core.network_tuning | Network tuning | Native | Admins | Core / Network (More) | One choice for the whole server, sent to every player. Native applies the game's own values. Raised applies a send rate of 307200 to 1048576 bytes/s and a queue headroom of 20480 bytes on the server and on each player, with compression and the scheduler off. Custom applies the ten rows below, which it shows; saved values that match neither start as Custom and are kept. Under More. |
+| core.send_rate | Raise Steam send rate and queue headroom | Off | Admins | Core / Network (More) | Lets the game send more data to other players each second, for smoother play with many players or large bases. Shown under Custom. |
+| core.send_rate_min | Steam send rate min (bytes/s) | 153600 | Admins | Core / Network (More) | The lowest rate the game sends at (10240 to 16777216). Shown under Custom. |
+| core.send_rate_max | Steam send rate max (bytes/s) | 153600 | Admins | Core / Network (More) | The highest rate the game sends at (10240 to 16777216). Shown under Custom. |
+| core.send_buffer_size | Steam send buffer size (bytes) | 524288 | Admins | Core / Network (More) | How much data may wait to be sent (2048 to 4194304). Shown under Custom. |
+| core.zdo_queue_threshold | ZDO queue headroom per peer (bytes) | 10240 | Admins | Core / Network (More) | How much data may wait for one player before more is held back (2048 to 1048576). Shown under Custom. |
+| core.compression | Negotiated Steam compression | Off | Admins | Core / Network (More) | Compresses what is sent between players whose games both have it on. Shown under Custom. |
+| core.compression_threshold | Compression threshold (bytes) | 256 | Admins | Core / Network (More) | Only messages larger than this are compressed (64 to 65536). Shown under Custom. |
+| core.peer_scheduler | Prioritize ZDO updates per player | Off | Admins | Core / Network (More) | The server sends each player the changes that matter most to them first. Shown under Custom. |
+| core.peer_scheduler_wait | ZDO maximum priority wait (seconds) | 5 | Admins | Core / Network (More) | After this many seconds unsent, a change moves up the queue (1 to 30). Shown under Custom. |
+| core.peer_scheduler_boost | ZDO priority distance boost (meters) | 100 | Admins | Core / Network (More) | How much closer things count as when they are in a fight, just changed or matter to a player, so they are sent sooner (0 to 500). Shown under Custom. |
 
 ### Loading folder
 
@@ -166,7 +167,7 @@ Use the same suite version and matching MeadWorks modules on a MeadWorks server.
 
 Supported interface mods can take over individual panels. The compass hides while another mod's inventory is open.
 
-With EquipmentAndQuickSlots, Extra Slots or AzuExtendedPlayerInventory installed, Core saves items in the slot mod's own cells. Items from old MeadWorks backpack rows return to the bag when there is room. Picked-up gear that lands in a slot claimed by a worn item moves to the bag when space is available. See the limits below before changing your mod list.
+With EquipmentAndQuickSlots, Extra Slots or AzuExtendedPlayerInventory installed, Core saves items in the slot mod's own cells. Items that were saved in pack rows are placed in free bag cells when there is room. Picked-up gear that lands in a slot claimed by a worn item moves to the bag when space is available. See the limits below before changing your mod list.
 
 ## Known limits
 
@@ -178,9 +179,9 @@ With EquipmentAndQuickSlots, Extra Slots or AzuExtendedPlayerInventory installed
 - A MeadWorks server needs exactly the same MeadWorks version from every player, for Core and for every installed module.
 - The server compares MeadWorks content after you log in. A player whose content differs, for example in creature data that only arrives from the server, can be in the world for a few seconds before the server disconnects them. In that time their game acts like any connected player's.
 - A slow join stays connected while it makes progress. One that makes none for the server's Content check wait without progress setting (90 seconds by default) is disconnected as still starting. Try again.
-- Items in dedicated slots, backpack rows, the coin purse and bag stacks above the game's normal sizes are saved in the character's own item list, below the game's bag rows and split to the game's normal stack size. With MeadWorks they go back to their slots, rows and purse when the character loads. Without MeadWorks they drop at your feet the first time the character loads, and you decide what to keep. An item only MeadWorks adds, such as a backpack, cannot exist in a game without it: it stays in the character file and returns when MeadWorks is installed again. A quest item the game will not drop is saved in a free bag cell instead; with a full bag it stays in the character file until MeadWorks is installed again.
+- Items in dedicated slots, the coin purse and bag stacks above the game's normal sizes are saved in the character's own item list, below the game's bag rows and split to the game's normal stack size. With MeadWorks they go back to their slots and purse when the character loads. Without MeadWorks they drop at your feet the first time the character loads, and you decide what to keep. An item only MeadWorks adds stays in the character file and returns when MeadWorks is installed again. Items that were saved in pack rows are placed in free bag cells; a full bag holds them until a cell is free. A quest item the game will not drop is saved in a free bag cell instead; with a full bag it stays in the character file until MeadWorks is installed again.
 - Chests and graves are saved in the game's own format: stacks are split to the game's normal size and wide chests use extra rows, so a game without MeadWorks loads them with nothing cut. Items that format cannot hold, such as items only MeadWorks adds, are kept with the world and come back into the chest, or into a wooden chest at its spot, when MeadWorks is installed again. Save the world with MeadWorks before removing it, and let shared-chest moves finish first.
-- Release builds ship no console commands.
+- Cheats adds the admin-only `mead.` commands. Anyone who is not a solo player, the host or a server admin is refused. Release builds ship no other console commands.
 
 ## Install
 

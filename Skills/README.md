@@ -47,7 +47,7 @@ The first time Skills loads a character, a Forsaken power it already holds from 
 Grant all, for a solo player, the host or an admin, gives your own character every boss power and leaves mastery you already earned in place. Reset progression clears that character's mastery counts, attunement choices and kill receipts, and it asks first. Both are disabled for non-admin clients and leave the game's own powers and the world's boss progress alone. There is no per-boss give or reset.
 
 ### Skill gains
-With Show skill gains on, a skill that reaches a new level adds one row to the pickup feed: the skill, the progress that filled the level, and the percent left to the next level. The row keeps adding while that skill levels again before it fades. Experience that stays inside the same level is quiet. The game's own level-up message still appears. The row reads the skill after the game has applied the gain, so a skill raised on the way to something else is included. The rows show while Pickups and skill gains is on.
+While Pickups and skill gains is on (HUD page), a skill that reaches a new level adds one row to the pickup feed: the skill, the progress that filled the level, and the percent left to the next level. The row keeps adding while that skill levels again before it fades. Experience that stays inside the same level is quiet. The game's own level-up message still appears. The row reads the skill after the game has applied the gain, so a skill raised on the way to something else is included. A player who had the earlier Show skill gains row off gets Pickups and skill gains switched off once, on the first start after the update.
 
 ### Skill perks
 
@@ -73,7 +73,7 @@ Catch up starts on. When a skill falls below its highest recorded whole level, i
 - **Catch log.** The inventory tab shows how many fish of each kind you have landed and the highest quality caught, saved per character. A fish counts when it enters your bag. If your bag was full when you reeled it in, you have 30 seconds to free space and pick that fish up.
 
 ### Progressive powers
-Forsaken powers grow with your progress. For each boss defeated beyond the one that grants the power (any boss that grants a guardian power counts, Hildir's minibosses do not), the power lasts longer, its effects get stronger and its cooldown gets shorter. The percentages per boss are Advanced settings, and the Forsaken powers list on the Trophies tab shows the Effect, Duration and Cooldown bonus you have now. The powers that grant a resistance (Bonemass, Yagluth) or sailing control (Moder) grow only in duration and cooldown, because their effect has fixed steps.
+Forsaken powers grow with your progress. For each boss defeated beyond the one that grants the power (any boss that grants a guardian power counts, Hildir's minibosses do not), the power lasts longer, its effects get stronger and its cooldown gets shorter. The percentages per boss sit under More, and the Forsaken powers list on the Trophies tab shows the Effect, Duration and Cooldown bonus you have now. The powers that grant a resistance (Bonemass, Yagluth) or sailing control (Moder) grow only in duration and cooldown, because their effect has fixed steps.
 
 Casting an attuned power gives the timed effect with its progression bonuses. Mastery applies while the power is attuned. Switching off attunement during a cast leaves the timed effect running for its remaining duration.
 
@@ -92,43 +92,43 @@ The Vitals section of the Skills page changes how fast stamina and eitr come bac
 
 ## Settings
 
-Press F8 and open the Skills page. Every setting row has a hover tip describing its effect. A setting marked Advanced is under the Advanced row of the page. The Vitals rows sit together in the Vitals section. The last column is the permission a setting starts with; the host or an admin can change it in game (see MeadWorks Core). Admins settings take the server's value for every player. Solo players, hosts and admins can edit every setting.
+Press F8 and open the Skills page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold. The Vitals rows sit together in the Vitals section. The last column is the permission a setting starts with; the host or an admin can change it in game (see MeadWorks Core). Admins settings take the server's value for every player. Solo players, hosts and admins can edit every setting.
 
-| Name | Default | Who can change | What it does |
-| --- | --- | --- | --- |
-| Passive Forsaken powers | On | Everyone | The Forsaken powers you have attuned work all the time, with the mastery bonuses you have earned. |
-| Kill credit range | 50 | Admins | How near you must be when a boss dies to be counted in the kill, in meters (10 to 200). Advanced. |
-| Attuned power limit | 3 | Admins | How many passive powers can be active at once (0 to 9; 0 is no limit). Advanced. |
-| Grant all | Grant | Solo, host or admin | Gives your character every boss power. Mastery you earned stays. Solo players, hosts and admins can use it. |
-| Reset progression | Reset | Solo, host or admin | Clears this character's boss mastery, attunement and kill receipts after you confirm. Solo players, hosts and admins can use it. |
-| Passive powers HUD | On | Everyone | Lists your passive powers among your effects on the HUD. |
-| Show skill gains | On | Everyone | Shows a row when a skill reaches a new level. The game's level-up message stays. |
-| Catch up | On | Admins | A skill below its highest level trains twice as fast until it is back there. Death still takes the game's own share. |
-| Progressive powers | On | Admins | A Forsaken power grows with every boss defeated beyond the one that grants it. |
-| Effect per boss, % | 10 | Admins | How much stronger a power's effect gets for each further boss, in percent (0 to 50). Advanced. |
-| Duration per boss, % | 10 | Admins | How much longer a power lasts for each further boss, in percent (0 to 50). Advanced. |
-| Cooldown cut per boss, % | 5 | Admins | How much shorter a power's cooldown gets for each further boss, in percent (0 to 20). Advanced. |
-| Inventory skills key | None | Everyone | Opens Achievements in the inventory or, when a supported interface controls crafting, in a separate window. |
-| Skills tabs in the inventory | On | Everyone | Adds the Achievements, Trophies and Texts tabs to the inventory. |
-| Stamina regen | 1 | Admins | How fast stamina comes back, times the game's rate (0 to 3). Advanced. |
-| Regen delay | 1 | Admins | How long stamina and eitr wait before they start coming back, times the game's wait (0 to 3). Advanced. |
-| Eitr regen | 1 | Admins | How fast eitr comes back, times the game's rate (0 to 3). Advanced. |
-| Run stamina | 1 | Admins | How much stamina running spends, times the game's cost (0 to 3). Advanced. |
-| Jump stamina | 1 | Admins | How much stamina jumping spends, times the game's cost (0 to 3). Advanced. |
-| Dodge stamina | 1 | Admins | How much stamina dodging spends, times the game's cost (0 to 3). Advanced. |
-| Swim stamina | 1 | Admins | How much stamina swimming spends, times the game's cost (0 to 3). Advanced. |
-| Sneak stamina | 1 | Admins | How much stamina sneaking spends, times the game's cost (0 to 3). Advanced. |
-| Block stamina | 1 | Admins | How much stamina blocking spends, times the game's cost (0 to 3). Advanced. |
-| Base health | 25 | Admins | Health before food, in health points (1 to 200). The slider rests on the game's own base. Advanced. |
-| Base stamina | Native player base (50 in the current game) | Admins | Stamina before food, in stamina points (1 to 300). The slider rests on the game's own base. Advanced. |
-| Attack stamina | 1 | Admins | How much stamina a weapon attack spends, times the game's cost (0 to 3). Advanced. |
-| Tool stamina | 1 | Admins | Multiplies stamina spent on building and attacks marked as home items by the game, such as hammer or hoe work (0 to 3). Advanced. |
-| Food health | 1 | Admins | Food health multiplier (0.05 to 3). Advanced. |
-| Food stamina | 1 | Admins | Food stamina multiplier (0 to 3). Advanced. |
-| Food eitr | 1 | Admins | How much eitr a food gives, times the game's amount. 1 is the game's own amount (0 to 3). Advanced. |
-| Food duration | 1 | Admins | How long a food lasts, times the game's time (0.05 to 3). Advanced. |
-| Eat again | 0.5 | Admins | The share of a food's time still left at which it can be eaten again (0 to 1). 0.5 is halfway. Higher means sooner. Advanced. |
-| Food slots | 3 | Admins (fixed) | How many foods can be eaten at once (1 to 5). 3 keeps the game's own food row. Advanced. |
+| Id | Name | Default | Who can change | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| skills.passive_powers | Passive Forsaken powers | On | Everyone | Skills / Powers | The Forsaken powers you have attuned work all the time, with the mastery bonuses you have earned. |
+| skills.passive_kill_range | Kill credit range | 50 | Admins | Skills / Powers (More) | How near you must be when a boss dies to be counted in the kill, in meters (10 to 200). Under More. |
+| skills.attune_limit | Attuned power limit | 3 | Admins | Skills / Powers (More) | How many passive powers can be active at once (0 to 9; 0 is no limit). Under More. |
+| skills.grant_all_powers | Grant all | Grant | Solo, host or admin | Skills / Powers | Gives your character every boss power. Mastery you earned stays. Solo players, hosts and admins can use it. |
+| skills.reset_progression | Reset progression | Reset | Solo, host or admin | Skills / Powers | Clears this character's boss mastery, attunement and kill receipts after you confirm. Solo players, hosts and admins can use it. |
+| skills.hud_powers | Passive powers HUD | On | Everyone | HUD / HUD | Lists your passive powers among your effects on the HUD. On the HUD page. |
+| skills.catch_up | Catch up | On | Admins | Skills / Skills | A skill below its highest level trains twice as fast until it is back there. Death still takes the game's own share. |
+| skills.progressive_powers | Progressive powers | On | Admins | Skills / Powers | A Forsaken power grows with every boss defeated beyond the one that grants it. |
+| skills.progressive_effect | Effect per boss, % | 10 | Admins | Skills / Powers (More) | How much stronger a power's effect gets for each further boss, in percent (0 to 50). Under More. |
+| skills.progressive_duration | Duration per boss, % | 10 | Admins | Skills / Powers (More) | How much longer a power lasts for each further boss, in percent (0 to 50). Under More. |
+| skills.progressive_cooldown | Cooldown cut per boss, % | 5 | Admins | Skills / Powers (More) | How much shorter a power's cooldown gets for each further boss, in percent (0 to 20). Under More. |
+| skills.skills_screen_key | Inventory skills key | None | Everyone | Keys / Skills | Opens Achievements in the inventory or, when a supported interface controls crafting, in a separate window. |
+| skills.skills_screen | Skills tabs in the inventory | On | Everyone | Skills / Skills | Adds the Achievements, Trophies and Texts tabs to the inventory. |
+| skills.stamina_regen | Stamina regen | 1 | Admins | Skills / Vitals (More) | How fast stamina comes back, times the game's rate (0 to 3). Under More. |
+| skills.stamina_delay | Regen delay | 1 | Admins | Skills / Vitals (More) | How long stamina and eitr wait before they start coming back, times the game's wait (0 to 3). Under More. |
+| skills.eitr_regen | Eitr regen | 1 | Admins | Skills / Vitals (More) | How fast eitr comes back, times the game's rate (0 to 3). Under More. |
+| skills.stamina_use | Stamina use | 1 | Admins | Skills / Vitals (More) | Multiplies the stamina that running, jumping, dodging, swimming, sneaking, blocking, attacks and tools spend (0 to 3). 1 is the game's own cost. Each action's own row multiplies this one and is listed only while any of those rows is not 1. Under More. |
+| skills.run_stamina | Run stamina | 1 | Admins | Skills / Vitals (More) | How much stamina running spends, times the game's cost (0 to 3). Listed under More only while one of these rows is off its default. |
+| skills.jump_stamina | Jump stamina | 1 | Admins | Skills / Vitals (More) | How much stamina jumping spends, times the game's cost (0 to 3). Listed under More only while one of these rows is off its default. |
+| skills.dodge_stamina | Dodge stamina | 1 | Admins | Skills / Vitals (More) | How much stamina dodging spends, times the game's cost (0 to 3). Listed under More only while one of these rows is off its default. |
+| skills.swim_stamina | Swim stamina | 1 | Admins | Skills / Vitals (More) | How much stamina swimming spends, times the game's cost (0 to 3). Listed under More only while one of these rows is off its default. |
+| skills.sneak_stamina | Sneak stamina | 1 | Admins | Skills / Vitals (More) | How much stamina sneaking spends, times the game's cost (0 to 3). Listed under More only while one of these rows is off its default. |
+| skills.block_stamina | Block stamina | 1 | Admins | Skills / Vitals (More) | How much stamina blocking spends, times the game's cost (0 to 3). Listed under More only while one of these rows is off its default. |
+| skills.base_health | Base health | 25 | Admins | Skills / Vitals (More) | Health before food, in health points (1 to 200). The slider rests on the game's own base. Under More. |
+| skills.base_stamina | Base stamina | Native player base (50 in the current game) | Admins | Skills / Vitals (More) | Stamina before food, in stamina points (1 to 300). The slider rests on the game's own base. Under More. |
+| skills.attack_stamina | Attack stamina | 1 | Admins | Skills / Vitals (More) | How much stamina a weapon attack spends, times the game's cost (0 to 3). Listed under More only while one of these rows is off its default. |
+| skills.tool_stamina | Tool stamina | 1 | Admins | Skills / Vitals (More) | Multiplies stamina spent on building and attacks marked as home items by the game, such as hammer or hoe work (0 to 3). Listed under More only while one of these rows is off its default. |
+| skills.food_health | Food health | 1 | Admins | Skills / Vitals (More) | Food health multiplier (0.05 to 3). Under More. |
+| skills.food_stamina | Food stamina | 1 | Admins | Skills / Vitals (More) | Food stamina multiplier (0 to 3). Under More. |
+| skills.food_eitr | Food eitr | 1 | Admins | Skills / Vitals (More) | How much eitr a food gives, times the game's amount. 1 is the game's own amount (0 to 3). Under More. |
+| skills.food_duration | Food duration | 1 | Admins | Skills / Vitals (More) | How long a food lasts, times the game's time (0.05 to 3). Under More. |
+| skills.food_eat_again | Eat again | 0.5 | Admins | Skills / Vitals (More) | The share of a food's time still left at which it can be eaten again (0 to 1). 0.5 is halfway. Higher means sooner. Under More. |
+| skills.food_slots | Foods eaten at once | 3 | Admins (fixed) | Skills / Vitals (More) | How many foods can be eaten at once (1 to 5). 3 keeps the game's own food row. Under More. |
 
 Settings at Admins use the server's values while connected. Solo players, hosts and admins retain edit access. HUD, inventory tabs, keys and the passive-power switch start at Everyone.
 
@@ -141,13 +141,13 @@ Settings at Admins use the server's values while connected. Solo players, hosts 
 - Texts found before this version have no place recorded. They stay under Texts until you read them again, and Show on map works for runestones read since.
 - A power the game does not have in this world shows as Unavailable and takes no attunement slot.
 - A food already eaten picks up a new food multiplier on its next tick, about a second later.
-- Food slots above 3 draw a MeadWorks row of food icons. At 1 to 3 the game's own row is left as it is. Lowering the count, or removing the mod, leaves every saved food on the character.
+- Foods eaten at once above 3 draws a MeadWorks row of food icons. At 1 to 3 the game's own row is left as it is. Lowering the count, or removing the mod, leaves every saved food on the character.
 - When MeadWorks controls the food display, extra food icons use the MeadWorks row above 3 slots. Supported HUD replacements control food and power displays.
 - When a supported crafting interface controls the inventory tabs, the Skills shortcut opens a separate window for perks, the catch log, achievements, trophies and texts. Supported HUD replacements control food and power displays.
 
 ## Compatibility
 
-Needs MeadWorks Core at the same suite version. MeadWorks clients can join servers without MeadWorks and can use other mods on MeadWorks servers. Joining is refused only for a missing, wrong-version or mismatched MeadWorks install on a MeadWorks server. Release builds ship no console commands.
+Needs MeadWorks Core at the same suite version. MeadWorks clients can join servers without MeadWorks and can use other mods on MeadWorks servers. Joining is refused only for a missing, wrong-version or mismatched MeadWorks install on a MeadWorks server. This mod adds no console commands.
 
 ## Install
 

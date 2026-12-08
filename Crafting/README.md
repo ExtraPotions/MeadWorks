@@ -5,7 +5,6 @@ A crafting window, stations that work from nearby chests, and building convenien
 ![Workbench with chest counts](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Crafting/01-workbench-chest-counts.png)
 ![Hammer menu with 56 px cells](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Crafting/02-hammer-menu-56px.png)
 ![Cultivator menu](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Crafting/03-cultivator-menu.png)
-![Enchant tab at a workbench](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Crafting/04-runes.png)
 ![Automation stations](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Crafting/05-automation-stations.png)
 ![Crafting list](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Crafting/06-craft-list.png)
 ![Crafting grid](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Crafting/07-craft-grid.png)
@@ -56,6 +55,7 @@ Both tabs use the same two-column layout as the recipes: the items on one side, 
 ### Station inputs and chest feeding
 Open Automation from the Automation button on the Crafting page, or from its tab in the crafting window. It lists the stations near you with contents, progress and Actions.
 
+- Link chest, on a station's Actions, ties that station to the chest you have open. The open chest counts even when the feed list would skip it while it is open. Unlink clears the tie.
 - At a smelter, kiln, furnace, refinery, windmill or spinning wheel input, hold the game's alternate-use binding and press Use to fill that input from your bag. With Use nearby chests on, Fill can draw the shortfall from the station's feed chests. Fill works with Feed from chests off, including from Actions at smelters, cooking stations, ovens and fermenters. What the station cannot take stays in your bag. Presses at the same time stay within the station's remaining capacity. Aim at the fuel input to fill it with fuel. Plain Use adds one. If the station owner does not advertise bulk Fill support, the input uses the game's normal one-item action.
 - A cooking station or fermenter input you add by hand is kept. Chest feeding does not replace it. A chest-fed input for a cooking rack, oven, fermenter, kiln, smelter or fireplace leaves your bag only when that station accepts it. A fermenter skips a reserved input when another base is available. Leave each item in chests is the reserve, and the chest's owner applies it when a station, including one another player is running, takes supplies from a shared chest.
 - These stations' input and fuel capacity scale with Inventory's **Stack multiplier**, using the server's value in multiplayer. Without Inventory, the native limits apply. A station owned by an unrecognized or plain-game peer uses native limits. An explicit Everlit fuel capacity applies while a supported station is covered.
@@ -82,7 +82,7 @@ Station range sets how far from you stations are listed and how far each station
 ### Everlit
 Everlit keeps torches, fires, hot tubs, ovens, eitr refineries and frost foundries lit without fuel. Smelters, blast furnaces and shield generators are covered only if you switch them on. A covered piece needs no fuel and burns none. Its hover says "Needs no fuel" and hides the fuel count and add-fuel prompts. It runs with an empty store, and Everlit never fills or changes what is stored, so destroying the piece returns exactly what players put in. Turning a switch off brings the game's own fuel use back with the stored amount unchanged. A charcoal kiln and a frigid kiln are never covered, because their wood and ice are what they work on.
 
-Everlit scope picks all kinds, only torches or only fires. The Snow Lantern is a torch for that scope, for torch fuel capacity, and for Night-only torches. Everlit leaves alone lists pieces to skip. Everlit inside wards only covers only what stands inside a ward. Smoke chokes Everlit fires lets a covered fire go out when its smoke cannot escape. The fuel capacity of each kind only sets how much can be added by hand; Native keeps the game's amount.
+Everlit scope picks all kinds, only torches or only fires. The Snow Lantern is a torch for that scope, for torch fuel capacity, and for Night-only torches. Everlit leaves alone lists pieces to skip. Everlit inside wards only covers only what stands inside a ward. Smoke chokes Everlit fires lets a covered fire go out when its smoke cannot escape. Fuel capacity sets how much can be added by hand for every covered kind; Native keeps the game's amount. A kind with its own capacity is listed while any kind is set, and that amount is the one used for it.
 
 
 ### Keys
@@ -93,61 +93,61 @@ Everlit scope picks all kinds, only torches or only fires. The Snow Lantern is a
 
 ## Settings
 
-Press F8 and open the Crafting page. Every setting row has a hover tip describing its effect. A setting marked Advanced is under the Advanced row of the page. The last column is the permission a setting starts with; the host or an admin can change it in game (see MeadWorks Core). Admins settings take the server's value for every player. Both Forge quality settings are always Admins. Solo players, hosts and admins can edit every setting.
+Press F8 and open the Crafting page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold. The last column is the permission a setting starts with; the host or an admin can change it in game (see MeadWorks Core). Admins settings take the server's value for every player. Both Forge quality settings are always Admins. Solo players, hosts and admins can edit every setting.
 
-| Name | Default | Who can change | What it does |
-| --- | --- | --- | --- |
-| Crafting search, batch and tabs | On | Everyone | Adds search, batch amounts, chest counts and the Recycle and Enchant tabs to the crafting window. |
-| Confirm recycling | On | Everyone | Recycle asks for a second press before it runs. Worn and action bar items always ask. |
-| Confirm enchanting | On | Everyone | Enchant actions ask for a second press before they run. |
-| Confirm upgrades | On | Everyone | Ascend asks for a second press before it runs. |
-| Station reach | 2.5 | Admins | Multiplies how far you can stand from a crafting station and still use it. 1 is the game's own reach (1 to 10). Advanced. |
-| Recycle return share % | 50 | Admins | The share of an item's materials that recycling gives back, in percent (0 to 100). Advanced. |
-| Craft speed | 1 | Admins | Multiplies crafting and upgrade speed, with 1 keeping the current speed (0.1 to 10). Advanced. |
-| Cap Forge quality | On | Admins (fixed) | Limits upgrades at the Forge of Potential. Off restores the game's uncapped upgrades. |
-| Forge max quality | 10 | Admins (fixed) | Highest quality the Forge of Potential can reach while Cap Forge quality is on (5 to 100). Quality 100 takes 108 seconds per attempt at normal craft speed, and the off switch allows higher qualities. |
-| Rested delay | Native (0) | Admins | Seconds of rest before Rested is granted; 0 preserves the native delay (0 to 60). Advanced. |
-| Hammer sort | Vanilla | Everyone | The order of the pieces in the hammer's menu: the game's own, by name, by material or by crafting station. |
-| Build camera key | Ctrl+B | Everyone | Toggles a free-flying camera while the hammer, hoe or cultivator is out. |
-| Build camera range | 30 | Admins | How far the camera can fly from the player, in meters (5 to 50). It stops at the edge. |
-| Repair costs materials | On | Admins | Gear and building repairs use part of the recipe. Off makes station and building repairs free and restores the one-per-material cost for repair without a station. |
-| Repair nearby pieces | On | Admins | Alt-use with the hammer's Repair tool repairs affordable damaged pieces in range. |
-| Repair radius | 10 | Admins | How far that repair reaches, in meters (1 to 50). Advanced. |
-| Floors shelter | On | Admins | A floor above counts as a roof for beds, fires, stations and fermenters. Fires and smelters can stand on floors, and floors take no rain wear. |
-| Auto doors | On | Everyone | Doors open as you walk up to them and close once you have left. |
-| Auto door range | 1.5 | Everyone | How near you must be for a door to open, in meters (0.5 to 8). Advanced. |
-| Use nearby chests | On | Admins | Crafting, upgrading, enchanting, and repairs also use materials in nearby crafting chests. |
-| Chest range | 30 | Admins | How far from you a chest can be and still be used, in meters (5 to 64). Advanced. Shown only without Inventory, which has the same setting for both modules. |
-| Feed from chests | On | Admins | Feeds smelters, furnaces, kilns, cooking stations, ovens and fermenters from chests, including fuel added to torches, hearths and campfires. Also enables output storage. Manual Fill is available with automatic feeding off. |
-| Store station output in chests | On | Admins | Everything a station makes goes into a chest near it, cooked food and drink included. Otherwise finished food and drink stay on the station. Feed from chests must be on. |
-| Automation (Open button) |  | Everyone | Opens the automation window, which lists the stations near you with contents, progress and Actions. |
-| Station range | 40 | Admins | How far from you stations are listed, and how far each station reaches for chests to fill from and store output in, in meters (10 to 100). Also how far station upgrades connect; longer native ranges are preserved. Advanced. |
-| Leave each item in chests | 0 | Admins | Leaves this many of each item in each chest when feeding stations or tames (0 to 100). The owner applies the reserve when granting station supplies from a shared chest. Advanced. |
-| Kitchen rate | 1 | Admins | Multiplies cooking, fermentation and sap collection speed together with seasonal rates (0.1 to 10). Advanced. |
-| Food never burns | Off | Admins | Keeps cooked food from turning into coal while leaving already burned food unchanged. Advanced. |
-| Tames eat from chests | Off | Admins | Hungry tames eat accepted food from accessible direct chests within their eating range. Advanced. |
-| Honey rate | 1 | Admins | Multiplies honey production speed together with the season, with 1 keeping the current rate (0.1 to 10). Advanced. |
-| Everlit | Off | Admins | Covered stations stay lit without fuel and burn none of the fuel that is in them. |
-| Everlit scope | All | Admins | What Everlit keeps lit: torches, fires, hot tubs, ovens, refineries and frost foundries, or only torches, or only fires. Advanced. |
-| Everlit leaves alone | empty | Admins | Torches and fires Everlit never keeps lit. Use the game's internal piece names with commas between them. Advanced. |
-| Everlit inside wards only | Off | Admins | Everlit keeps only what stands inside a ward. Advanced. |
-| Smoke chokes Everlit fires | On | Admins | A fire kept lit by Everlit still goes out when its smoke cannot escape. Advanced. |
-| Everlit diagnostics | Off | Everyone | Writes what Everlit does with each torch and fire to the log. Advanced. |
-| Night-only torches | Off | Admins | Keeps player-placed torches, including the Snow Lantern, from burning during the day. Advanced. |
-| Everlit smelters | Off | Admins | Everlit keeps this kind running without fuel. Advanced. |
-| Everlit blast furnaces | Off | Admins | Everlit keeps this kind running without fuel. Advanced. |
-| Everlit shield generators | Off | Admins | Everlit keeps this kind running without fuel. Advanced. |
-| Torch fuel capacity | Native (0) | Admins | Fuel capacity, 0 to 1000; 0 preserves the native amount. Advanced. |
-| Fire fuel capacity | Native (0) | Admins | Fuel capacity, 0 to 1000; 0 preserves the native amount. Advanced. |
-| Hot tub fuel capacity | Native (0) | Admins | Fuel capacity, 0 to 1000; 0 preserves the native amount. Advanced. |
-| Oven fuel capacity | Native (0) | Admins | Fuel capacity, 0 to 1000; 0 preserves the native amount. Advanced. |
-| Refinery fuel capacity | Native (0) | Admins | Fuel capacity while covered, 0 to 1000. Native uses the game's capacity times Stack multiplier. Advanced. |
-| Smelter fuel capacity | Native (0) | Admins | Fuel capacity while covered, 0 to 1000. Native uses the game's capacity times Stack multiplier. Advanced. |
-| Blast furnace fuel capacity | Native (0) | Admins | Fuel capacity while covered, 0 to 1000. Native uses the game's capacity times Stack multiplier. Advanced. |
-| Shield fuel capacity | Native (0) | Admins | Fuel capacity, 0 to 1000; 0 preserves the native amount. Advanced. |
-| Frost foundry fuel capacity | Native (0) | Admins | Fuel capacity, 0 to 1000; 0 preserves the native amount. Advanced. |
+| Id | Name | Default | Who can change | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| crafting.crafting_panel | Crafting search, batch and tabs | On | Everyone | Crafting / Stations | Adds search, batch amounts, chest counts and the Recycle and Enchant tabs to the crafting window. |
+| crafting.recycle_confirm | Confirm recycling | On | Everyone | Crafting / Stations | Recycle asks for a second press before it runs. Worn and action bar items always ask. |
+| crafting.enchant_confirm | Confirm enchanting | On | Everyone | Crafting / Stations | Enchant actions ask for a second press before they run. |
+| crafting.upgrade_confirm | Confirm upgrades | On | Everyone | Crafting / Stations | Ascend asks for a second press before it runs. |
+| crafting.station_reach | Station reach | 2.5 | Admins | Crafting / Stations (More) | Multiplies how far you can stand from a crafting station and still use it. 1 is the game's own reach (1 to 10). Under More. |
+| crafting.recycle_return_share | Recycle return share % | 50 | Admins | Crafting / Stations (More) | The share of an item's materials that recycling gives back, in percent (0 to 100). Under More. |
+| crafting.craft_speed | Craft speed | 1 | Admins | Crafting / Stations (More) | Multiplies crafting and upgrade speed, with 1 keeping the current speed (0.1 to 10). Under More. |
+| crafting.forge_cap | Cap Forge quality | On | Admins (fixed) | Crafting / Stations | Limits upgrades at the Forge of Potential. Off restores the game's uncapped upgrades. |
+| crafting.forge_max_quality | Forge max quality | 10 | Admins (fixed) | Crafting / Stations | Highest quality the Forge of Potential can reach while Cap Forge quality is on (5 to 100). Quality 100 takes 108 seconds per attempt at normal craft speed, and the off switch allows higher qualities. |
+| crafting.rested_delay | Rested delay | Native (0) | Admins | Crafting / Stations (More) | Seconds of rest before Rested is granted; 0 preserves the native delay (0 to 60). Under More. |
+| crafting.hammer_sort | Hammer sort | Vanilla | Everyone | Crafting / Building | The order of the pieces in the hammer's menu: the game's own, by name, by material or by crafting station. |
+| crafting.build_camera_key | Build camera key | Ctrl+B | Everyone | Keys / Crafting | Toggles a free-flying camera while the hammer, hoe or cultivator is out. |
+| crafting.build_camera_range | Build camera range | 30 | Admins | Crafting / Building | How far the camera can fly from the player, in meters (5 to 50). It stops at the edge. |
+| crafting.repair_cost | Repair costs materials | On | Admins | Crafting / Repair | Gear and building repairs use part of the recipe. Off makes station and building repairs free and restores the one-per-material cost for repair without a station. |
+| crafting.nearby_repair | Repair nearby pieces | On | Admins | Crafting / Repair | Alt-use with the hammer's Repair tool repairs affordable damaged pieces in range. |
+| crafting.repair_radius | Repair radius | 10 | Admins | Crafting / Repair (More) | How far that repair reaches, in meters (1 to 50). Under More. |
+| crafting.auto_doors | Auto doors | On | Everyone | Crafting / Building | Doors open as you walk up to them and close once you have left. |
+| crafting.auto_doors_range | Auto door range | 1.5 | Everyone | Crafting / Building (More) | How near you must be for a door to open, in meters (0.5 to 8). Under More. |
+| crafting.automation_chests | Use nearby chests | On | Admins | Crafting / Automation | Crafting, upgrading, enchanting, and repairs also use materials in nearby crafting chests. |
+| crafting.automation_chest_range | Chest range | 30 | Admins | Crafting / Automation (More) | How far from you a chest can be and still be used, in meters (5 to 64). Advanced. Shown only without Inventory, which has the same setting for both modules. |
+| crafting.automation_master | Feed from chests | On | Admins | Crafting / Automation | Feeds smelters, furnaces, kilns, cooking stations, ovens and fermenters from chests, including fuel added to torches, hearths and campfires. Also enables output storage. Manual Fill is available with automatic feeding off. |
+| crafting.automation_output | Store station output in chests | On | Admins | Crafting / Automation | Everything a station makes goes into a chest near it, cooked food and drink included. Otherwise finished food and drink stay on the station. Feed from chests must be on. |
+| crafting.automation_panel | Automation (Open button) |  | Everyone | Crafting / Automation | Opens the automation window, which lists the stations near you with contents, progress and Actions. |
+| crafting.automation_station_range | Station range | 40 | Admins | Crafting / Automation (More) | How far from you stations are listed, and how far each station reaches for chests to fill from and store output in, in meters (10 to 100). Also how far station upgrades connect; longer native ranges are preserved. Under More. |
+| crafting.automation_leave | Leave each item in chests | 0 | Admins | Crafting / Automation (More) | Leaves this many of each item in each chest when feeding stations or tames (0 to 100). The owner applies the reserve when granting station supplies from a shared chest. Under More. |
+| crafting.kitchen_rate | Kitchen rate | 1 | Admins | Crafting / Stations (More) | Multiplies cooking, fermentation and sap collection speed together with seasonal rates (0.1 to 10). Under More. |
+| crafting.kitchen_no_burn | Food never burns | Off | Admins | Crafting / Stations (More) | Keeps cooked food from turning into coal while leaving already burned food unchanged. Under More. |
+| crafting.tames_from_chests | Tames eat from chests | Off | Admins | Crafting / Automation (More) | Hungry tames eat accepted food from accessible direct chests within their eating range. Under More. |
+| crafting.honey_rate | Honey rate | 1 | Admins | Crafting / Stations (More) | Multiplies honey production speed together with the season, with 1 keeping the current rate (0.1 to 10). Under More. |
+| crafting.everlit | Everlit | Off | Admins | Crafting / Everlit | Covered stations stay lit without fuel and burn none of the fuel that is in them. |
+| crafting.everlit_scope | Everlit scope | All | Admins | Crafting / Everlit (More) | What Everlit keeps lit: torches, fires, hot tubs, ovens, refineries and frost foundries, or only torches, or only fires. Under More. |
+| crafting.everlit_leave | Everlit leaves alone | empty | Admins | Crafting / Everlit (More) | Torches and fires Everlit never keeps lit. Use the game's internal piece names with commas between them. Under More. |
+| crafting.everlit_ward_only | Everlit inside wards only | Off | Admins | Crafting / Everlit (More) | Everlit keeps only what stands inside a ward. Under More. |
+| crafting.everlit_smoke_choke | Smoke chokes Everlit fires | On | Admins | Crafting / Everlit (More) | A fire kept lit by Everlit still goes out when its smoke cannot escape. Under More. |
+| crafting.night_torches | Night-only torches | Off | Admins | Crafting / Building (More) | Keeps player-placed torches, including the Snow Lantern, from burning during the day. Under More. |
+| crafting.everlit_stations | Lit stations |  | Admins | Crafting / Everlit | Opens the list of the three switches below. Under More. |
+| crafting.everlit_smelters | Everlit smelters | Off | Admins | Crafting / Everlit (More) | Everlit keeps this kind running without fuel. In the Lit stations list. |
+| crafting.everlit_blast_furnaces | Everlit blast furnaces | Off | Admins | Crafting / Everlit (More) | Everlit keeps this kind running without fuel. In the Lit stations list. |
+| crafting.everlit_shields | Everlit shield generators | Off | Admins | Crafting / Everlit (More) | Everlit keeps this kind running without fuel. In the Lit stations list. |
+| crafting.everlit_capacity | Fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | How much fuel a covered station holds, 0 to 1000; 0 keeps the native amount (the game's capacity times Stack multiplier for refineries, smelters and blast furnaces). A kind with its own capacity set uses that. Under More. |
+| crafting.everlit_torches_capacity | Torch fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity, 0 to 1000; 0 preserves the native amount. Listed under More only while one of these rows is off its default. |
+| crafting.everlit_fires_capacity | Fire fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity, 0 to 1000; 0 preserves the native amount. Listed under More only while one of these rows is off its default. |
+| crafting.everlit_hot_tubs_capacity | Hot tub fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity, 0 to 1000; 0 preserves the native amount. Listed under More only while one of these rows is off its default. |
+| crafting.everlit_ovens_capacity | Oven fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity, 0 to 1000; 0 preserves the native amount. Listed under More only while one of these rows is off its default. |
+| crafting.everlit_refineries_capacity | Refinery fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity while covered, 0 to 1000. Native uses the game's capacity times Stack multiplier. Listed under More only while one of these rows is off its default. |
+| crafting.everlit_smelters_capacity | Smelter fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity while covered, 0 to 1000. Native uses the game's capacity times Stack multiplier. Listed under More only while one of these rows is off its default. |
+| crafting.everlit_blast_furnaces_capacity | Blast furnace fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity while covered, 0 to 1000. Native uses the game's capacity times Stack multiplier. Listed under More only while one of these rows is off its default. |
+| crafting.everlit_shields_capacity | Shield fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity, 0 to 1000; 0 preserves the native amount. Listed under More only while one of these rows is off its default. |
+| crafting.everlit_frost_foundries_capacity | Frost foundry fuel capacity | Native (0) | Admins | Crafting / Everlit (More) | Fuel capacity, 0 to 1000; 0 preserves the native amount. Listed under More only while one of these rows is off its default. |
 
-Crafting search, batch and tabs, Hammer sort, Auto doors, Auto door range, Build camera key and Everlit diagnostics start at Everyone. On a server, the rest start at Admins and take the server's value.
+Crafting search, batch and tabs, Hammer sort, Auto doors, Auto door range, and Build camera key start at Everyone. On a server, the rest start at Admins and take the server's value.
 
 ## Known limits
 

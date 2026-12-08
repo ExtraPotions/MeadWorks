@@ -93,39 +93,31 @@ Travel binds no keys of its own.
 
 ## Settings
 
-Press F8 and open the Travel page. Every setting row has a hover tip describing its effect. A setting marked Advanced is under the Advanced row of the page.
+Press F8 and open the Travel page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold.
 
-| Name | Default | Default permission | What it does |
-| --- | --- | --- | --- |
-| Portal travel | Pick on map | Admins | Pick on map: stepping into a portal opens the map and you choose where to go among the portals open to you. Tag pairing: base-game portals, linked two by two through matching tags. |
-| Portal management | | Host or admins | Opens Manage to search portals and change access or ownership. |
-| Quick portals | On | Everyone | Scales portal waits with distance and keeps the game's loading checks. Skipping the black screen needs a fully loaded destination and five seconds in its reference zone. |
-| Shortest portal wait | 0.5 | Everyone | Minimum wait, or minimum hold after placement on loading trips (0.1 to 8 seconds, capped at the native hold). Loading can take longer. |
-| Far portal range | 10,000 | Everyone | The distance in meters at which the game's full wait applies (100 to 20,000). |
-| Portal effects | 50% | Everyone | Scales portal fire, light, hum and swirl from 0% (off) to 100% (the game's normal effects), in steps of 5%. |
-| Ship gates | Off | Admins | Allows a stopped ship and its hold to cross between paired gates. |
-| Ship gate crossing | | Host and joined MeadWorks players | Opens the crossing confirmation at a paired gate. On a remote server, stand ashore near the stopped ship. |
-| Ship propulsion | 1 | Admins | Multiplies each ship's sail and paddle force, from 0.5 to 2 (1 keeps its original force). |
-| Ship steering | 1 | Admins | Multiplies each ship's rudder response and steering force, from 0.5 to 2 (1 keeps its original steering). |
-| Paved-road bonus (%) | 10 | Admins | Increases jog and run speed and reduces running stamina use on paved terrain by this percent (0 to 20; 0 disables it). |
-| Restyle full map | On | Everyone | Draws the full map with the MeadWorks side panel: search, filters and the list of pins. Off gives the game's own map back. |
-| Show Home pins | On | Everyone | Shows Home pins on the map. Advanced. |
-| Show Portal pins | On | Everyone | Shows Portal pins on the map. Advanced. |
-| Show Boss pins | On | Everyone | Shows Boss pins on the map. Advanced. |
-| Show Camp pins | On | Everyone | Shows Camp pins on the map. Advanced. |
-| Show Ore pins | On | Everyone | Shows Ore pins on the map. Advanced. |
-| Show Death pins | On | Everyone | Shows Death pins on the map. Advanced. |
-| Show Custom pins | On | Everyone | Shows Custom pins on the map. Advanced. |
-| Show Players pins | On | Everyone | Shows other players on the map. Advanced. |
-| Map pin names | On | Everyone | Writes the names of pins on the map. |
-| Map pin size | 48 | Everyone | How large pins are drawn on the map, in pixels (32 to 64). |
-| Map pin travel | Off | Admins | Adds Go here to visible pin cards on the restyled map. Go here uses the same cargo check, including Inventory's Portals take all items override. |
-| Hide pins beyond zoom | 0.15 | Everyone | Hides your ordinary pins once the map is zoomed out past this point. Lower hides them sooner; 1 never hides them. Pins you have crossed off always stay. |
-| Cluster map pins | On | Everyone | Pins that overlap on screen are drawn as one badge with a count. |
-| 24-hour clock | On | Everyone | Shows the time as 14:30 rather than 2:30 PM. |
-| Transport markers | On | Everyone | Shows a discovered portal's tag, and the last place you left a boat or cart you built or used. |
+| Id | Name | Default | Default permission | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| travel.portal_travel | Portal travel | Pick on map | Admins | Travel / Portals | Pick on map: stepping into a portal opens the map and you choose where to go among the portals open to you. Tag pairing: base-game portals, linked two by two through matching tags. |
+| travel.portal_management | Portal management |  | Host or admins | Travel / Portals | Opens Manage to search portals and change access or ownership. |
+| travel.quick_portals | Quick portals | On | Everyone | Travel / Portals | Scales portal waits with distance and keeps the game's loading checks. Skipping the black screen needs a fully loaded destination and five seconds in its reference zone. |
+| travel.portal_shortest_wait | Shortest portal wait | 0.5 | Everyone | Travel / Portals | Minimum wait, or minimum hold after placement on loading trips (0.1 to 8 seconds, capped at the native hold). Loading can take longer. |
+| travel.portal_far_range | Far portal range | 10,000 | Everyone | Travel / Portals | The distance in meters at which the game's full wait applies (100 to 20,000). |
+| travel.portal_effects | Portal effects | 50% | Everyone | HUD / World | Scales portal fire, light, hum and swirl from 0% (off) to 100% (the game's normal effects), in steps of 5%. On the HUD page. |
+| travel.ship_gates | Ship gates | Off | Admins | Travel / Ships and roads | Allows a stopped ship and its hold to cross between paired gates. |
+| travel.ship_gate_crossing | Ship gate crossing |  | Host and joined MeadWorks players | Travel / Ships and roads | Opens the crossing confirmation at a paired gate. On a remote server, stand ashore near the stopped ship. |
+| travel.ship_propulsion | Ship propulsion | 1 | Admins | Travel / Ships and roads | Multiplies each ship's sail and paddle force, from 0.5 to 2 (1 keeps its original force). |
+| travel.ship_steering | Ship steering | 1 | Admins | Travel / Ships and roads | Multiplies each ship's rudder response and steering force, from 0.5 to 2 (1 keeps its original steering). |
+| travel.paved_road_bonus | Paved-road bonus (%) | 10 | Admins | Travel / Ships and roads | Increases jog and run speed and reduces running stamina use on paved terrain by this percent (0 to 20; 0 disables it). |
+| travel.map_restyle | Restyle full map | On | Everyone | HUD / Map | Draws the full map with the MeadWorks side panel: search, filters and the list of pins. Off gives the game's own map back. On the HUD page. |
+| travel.map_pin_names | Map pin names | On | Everyone | HUD / Map | Writes the names of pins on the map. On the HUD page. |
+| travel.map_pin_size | Map pin size | 48 | Everyone | HUD / Map | How large pins are drawn on the map, in pixels (32 to 64). On the HUD page. |
+| travel.map_pin_travel | Map pin travel | Off | Admins | Travel / Map | Adds Go here to visible pin cards on the restyled map. Go here uses the same cargo check, including Inventory's Portals take all items override. |
+| travel.map_pin_hide_zoom | Hide pins beyond zoom | 0.15 | Everyone | HUD / Map | Hides your ordinary pins once the map is zoomed out past this point. Lower hides them sooner; 1 never hides them. Pins you have crossed off always stay. On the HUD page. |
+| travel.pin_clusters | Cluster map pins | On | Everyone | HUD / Map | Pins that overlap on screen are drawn as one badge with a count. On the HUD page. |
+| travel.clock_24h | 24-hour clock | On | Everyone | HUD / HUD | Shows the time as 14:30 rather than 2:30 PM. On the HUD page. |
+| travel.transport_markers | Transport markers | On | Everyone | HUD / World | Shows a discovered portal's tag, and the last place you left a boat or cart you built or used. On the HUD page. |
 
-The chips in the side panel set the same switches as Show Home pins and the rest. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Portal travel, Map pin travel, Ship propulsion, Ship steering, Ship gates and Paved-road bonus (%) use a world-wide value under either permission. Other rows use each player’s own value under Everyone and the server value under Admins. Solo players can edit every row.
+The chips in the full map's side panel choose which pins show (Home, Portal, Boss, Camp, Ore, Death, Custom and Players) and keep that choice; they have no rows on the settings page. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Portal travel, Map pin travel, Ship propulsion, Ship steering, Ship gates and Paved-road bonus (%) use a world-wide value under either permission. Other rows use each player’s own value under Everyone and the server value under Admins. Solo players can edit every row.
 
 ## Known limits
 
@@ -142,7 +134,7 @@ The chips in the side panel set the same switches as Show Home pins and the rest
 
 Supported map and minimap mods keep the panels they control. When another mod controls the full map, choose your portal destination in a separate window. Dismissing it keeps it closed.
 
-Needs MeadWorks Core at the same suite version. MeadWorks clients can join servers without MeadWorks and can use other mods on MeadWorks servers. Joining is refused only for a missing, wrong-version or mismatched MeadWorks install on a MeadWorks server. Release builds ship no console commands.
+Needs MeadWorks Core at the same suite version. MeadWorks clients can join servers without MeadWorks and can use other mods on MeadWorks servers. Joining is refused only for a missing, wrong-version or mismatched MeadWorks install on a MeadWorks server. This mod adds no console commands.
 
 ## Install
 

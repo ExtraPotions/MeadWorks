@@ -48,27 +48,26 @@ On a server, the server's values apply to every player. A game that owns a chest
 
 ## Settings
 
-Press F8 and open the Dungeons page. Every setting row has a hover tip describing its effect. A setting marked Advanced is under the Advanced row of the page.
+Press F8 and open the Dungeons page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold.
 
-| Name | Default | Default permission | What it does |
-| --- | --- | --- | --- |
-| Reset dungeon layouts | On | Admins | Eligible generated dungeons are built larger and get a new large layout after the wait once the interior is clear. |
-| Reset all dungeons | — | Admins only | Marks eligible generated dungeons due and rebuilds them in turn after confirmation. |
-| Dungeon reset days | 10 | Admins | How many in-game days an eligible dungeon waits after enrollment or its last layout reset (1 to 30). |
-| Refill loot chests | On | Admins only | World loot chests refill after the wait; dungeon chests also wait until nobody is inside that same dungeon. |
-| Refill after days | 10 | Admins only | How many in-game day boundaries an emptied chest waits before it fills again (1 to 30). |
-| Respawn camps | On | Admins only | Camp and village creatures come back after the camp is next seen empty, only with no player-built piece nearby, no player within 20 m, and the game's own spawn conditions. |
-| Camp respawn days | 10 | Admins only | How many in-game day boundaries a camp waits after it is next seen empty (1 to 30). Existing configs keep their saved value. |
-| Respawn dungeons | On | Admins only | Dungeon creatures return after the wait, only with nobody inside that dungeon, no player-built piece nearby, no player within 20 m, and the game's own spawn conditions. |
-| Dungeon respawn days | 10 | Admins only | How many in-game day boundaries a dungeon waits after it is next seen empty (1 to 30). |
-| Keep clear of bases (m) | 40 | Admins only | Advanced. Creatures do not come back this near a player-built piece or a player base, in meters (10 to 100). |
+| Id | Name | Default | Default permission | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| dungeons.reset_layouts | Reset dungeon layouts | On | Admins | Dungeons / Layouts | Eligible generated dungeons are built larger and get a new large layout after the wait once the interior is clear. |
+| dungeons.reset_all | Reset all dungeons | — | Admins only | Dungeons / Layouts | Marks eligible generated dungeons due and rebuilds them in turn after confirmation. |
+| dungeons.reset_days | Dungeon reset days | 10 | Admins | Dungeons / Layouts | How many in-game days an eligible dungeon waits after enrollment or its last layout reset (1 to 30). |
+| dungeons.chest_refill | Refill loot chests | On | Admins only | Dungeons / Loot chests | World loot chests refill after the wait; dungeon chests also wait until nobody is inside that same dungeon. |
+| dungeons.chest_days | Refill after days | 10 | Admins only | Dungeons / Loot chests | How many in-game day boundaries an emptied chest waits before it fills again (1 to 30). |
+| dungeons.respawn_camps | Respawn camps | On | Admins only | Dungeons / Respawn | Camp and village creatures come back after the camp is next seen empty, only with no player-built piece nearby, no player within 20 m, and the game's own spawn conditions. |
+| dungeons.respawn_camp_days | Camp respawn days | 10 | Admins only | Dungeons / Respawn | How many in-game day boundaries a camp waits after it is next seen empty (1 to 30). Existing configs keep their saved value. |
+| dungeons.respawn_dungeons | Respawn dungeons | On | Admins only | Dungeons / Respawn | Dungeon creatures return after the wait, only with nobody inside that dungeon, no player-built piece nearby, no player within 20 m, and the game's own spawn conditions. |
+| dungeons.respawn_dungeon_days | Dungeon respawn days | 10 | Admins only | Dungeons / Respawn | How many in-game day boundaries a dungeon waits after it is next seen empty (1 to 30). |
+| dungeons.respawn_guard | Keep clear of bases (m) | 40 | Admins only | Dungeons / Respawn (More) | Advanced. Creatures do not come back this near a player-built piece or a player base, in meters (10 to 100). |
 
 MeadWorks syncs these settings from the server. The host or an authorized admin can set the layout reset switch and interval to Admins or Everyone in game. Reset all dungeons is reserved for the host and authorized admins. Refill and respawn rows are reserved for the host and authorized admins. Solo players can change every row.
 
 ## Known limits
 
 - Carry chests that 1.0.3 left on an entrance roof can break when the dungeon resets. Their contents drop on the ground.
-- A reset waits while a loot chest still holds extras on an old overflow page; they come back when a player loads that chest.
 - Each reset picks a new random layout larger than the game's own. The number of rooms can vary from reset to reset.
 - A reset tries up to four layouts. If none is valid and larger than the game's own, the dungeon keeps its layout and tries again at the next day check.
 - Size depends on where the entrance sits in its map zone: a dungeon near the zone edge has less room and can come out smaller than its goal.

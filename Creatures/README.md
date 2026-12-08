@@ -301,99 +301,99 @@ Kill credit goes to every connected player who dealt damage, including damage ov
 
 ## Settings
 
-Press F8 and open the Creatures page. Every setting row has a hover tip describing its effect. A setting marked Advanced is under the Advanced row of the page. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Rows that control the world use a shared value under either permission. Display rows use each player’s own value under Everyone and the server value under Admins. The compendium key belongs to each player. Solo players can edit every row.
+Press F8 and open the Creatures page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Rows that control the world use a shared value under either permission. Display rows use each player’s own value under Everyone and the server value under Admins. The compendium key belongs to each player. Solo players can edit every row.
 
-| Name | Default | Default permission | What it does |
-| --- | --- | --- | --- |
-| Elite creatures | On | Admins | Some creatures spawn stronger, with elite levels and mutations. |
-| Elite chance % | 15 | Admins | The chance that a creature spawns as an elite, in percent. Only the Custom difficulty uses and shows it. Advanced. |
-| Elite difficulty | Normal | Admins | How often elites appear and how high their levels go. Custom uses the weights and mutation count under Advanced. |
-| Max elite level | 3 | Admins | The highest level an elite can spawn at on Custom difficulty (1 to 8). Only shown for Custom. Advanced. |
-| Elite levels follow boss kills | On | Admins | The highest elite level starts low and rises as the world defeats its bosses. |
-| Harder raids | On | Admins | Raids field stronger kin, allow more elites as bosses fall, and press harder in their last third. Only after the biome's boss is defeated. Off: Skeleton surprise keeps its roster and a raid fields one elite. |
-| Defer to another level mod | On | Admins | Stops elite levels from adding health, damage, drops and stars when another level mod is loaded, while mutations still roll. Advanced. |
-| Custom level weights | `70,25,5,3,2,1,1,1` | Admins | For the Custom difficulty: how likely each elite level from 1 to 8 is, as up to eight whole numbers with commas between them. Advanced. |
-| Custom mutation count % | 100 | Admins | For the Custom difficulty: how many mutations elites carry, in percent of the usual number. Advanced. |
-| Health per level | 1 | Admins | How much health each elite level adds, as a part of the creature's own health. Level 1 has twice the health, level 2 three times, level 3 four times. Advanced. |
-| Defense per level | 15 | Admins | How much less damage an elite takes per elite level, in percent, up to a total reduction of 90%. At 15%, an elite takes 85%, 70% and 55% at levels 1, 2 and 3, and 10% at levels 6–8, before mutations. Advanced. |
-| Damage per level | 0.25 | Admins | How much damage each elite level adds, as a part of the creature's own damage. Advanced. |
-| Drops per level | 1 | Admins | How much each elite level adds to what the creature drops, within the combined ×5 loot cap. Advanced. |
-| Offspring inherit elite | On | Admins | The young of a tamed elite are elite too. Advanced. |
-| Difficulty grows with days | Off | Admins | Raises creature and boss health and damage, elite chance and eligible loot as the world ages. |
-| Growth per 10 days % | 5 | Admins | How many percentage points the world day bonus gains every 10 days (0 to 100). |
-| Maximum day bonus % | 100 | Admins | The highest percentage the world day bonus can reach (0 to 1000). |
-| Boss order | On | Admins | Bosses must be beaten in order the first time on a world. Previously defeated bosses can always be summoned again. |
-| Boss aspects | On | Admins | Bosses fight with aspects: extra abilities that change the fight. Open this row to choose which aspects can roll. Each aspect is on by default and has its own server permission. |
-| Aspects per boss | 1 | Admins | In the Boss aspects subpage. Base aspect count (0 to 2). Each repeat star adds one, up to six total. |
-| Rotating altar aspects | On | Admins | Shows the next boss aspects and a countdown on the altar. The roll shifts every 15 seconds; summoning locks in the current roll. |
-| Repeat boss stars | On | Admins | A boss gains one star per prior defeat, up to ten. Each adds 20% health, 10% damage and one aspect, up to six aspects total. |
-| Boss damage board | Off | Admins | Tracks each player's boss damage and shows the results after the boss dies. |
-| Boss hints | On | Everyone | Traders and the forge give a hint about the next boss the world has not defeated. |
-| Boss loot for every player | On | Admins | When a boss dies, every player near enough gets a full set of its drops. |
-| Horde spawns | Off | Admins | Hostile creatures spawn in larger groups, and each one is weaker to match. |
-| Horde size | 2 | Admins | How many times larger a horde is than a normal spawn (1 to 4). Advanced. |
-| Ossuary Knifer | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Ossuary Blademan | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Ossuary Hewer | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Ossuary Crusher | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Ossuary Lancer | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Ossuary Reaper | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Ossuary Archer | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Ossuary Bolter | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Crypt Headsman | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Greydwarf Stonecaster | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Rimehide Jotun | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Coffer Lurker | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Abyssal Tendriler | On | Admins | Allows this creature to spawn. In Custom creatures. |
-| Attack warnings | On | Admins | The Headsman, Jotun and Tendriler show a warning before their special attacks. Off hides only the warnings; the special attacks still happen. Advanced. |
-| Headsman moves | On | Admins | The Crypt Headsman uses his own moves, such as the axe throw. Advanced. |
-| Headsman rise pair | Off | Admins | When the Crypt Headsman's axe lands, it can raise short-lived fighters near the spot. Headsman moves must be on. Advanced. |
-| Frost shell | On | Admins | The Rimehide Jotun grows frost plates that cut physical damage. Fire and lightning break them. Advanced. |
-| Jotun slam | On | Admins | The Rimehide Jotun uses its ground slam. Advanced. |
-| Lurker moves | On | Admins | The Coffer Lurker bites with its lid and hops after its prey. Advanced. |
-| Creature compendium key | F7 | Local binding | Opens and closes the creature compendium. |
-| Damage numbers | On | Everyone | Shows floating numbers for the damage you deal and the healing you get. |
-| Show mutations on nameplates | On | Everyone | Shows group-colored mutation names above an elite's name. Mutation effects are listed in the Compendium. |
-| Effect density | Normal | Everyone | How many of the mutations' particle effects are drawn on your screen. Advanced. |
-| Loot rules data (synced) | empty | Admins | The loot rules the server sends to its players. The server fills in this internal value. |
+| Id | Name | Default | Default permission | Page | What it does |
+| --- | --- | --- | --- | --- | --- |
+| creatures.elites | Elite creatures | On | Admins | Creatures / Elites | Some creatures spawn stronger, with elite levels and mutations. |
+| creatures.elite_chance | Elite chance % | 15 | Admins | Creatures / Elites (More) | The chance that a creature spawns as an elite, in percent. Only the Custom difficulty uses and shows it. Under More. |
+| creatures.elite_preset | Elite difficulty | Normal | Admins | Creatures / Elites | How often elites appear and how high their levels go. Custom uses the weights and mutation count under Under More. |
+| creatures.elite_max_level | Max elite level | 3 | Admins | Creatures / Elites (More) | The highest level an elite can spawn at on Custom difficulty (1 to 8). Only shown for Custom. Under More. |
+| creatures.elite_world_tiers | Elite levels follow boss kills | On | Admins | Creatures / Elites | The highest elite level starts low and rises as the world defeats its bosses. |
+| creatures.harder_raids | Harder raids | On | Admins | Creatures / Raids and hordes | Raids field stronger kin, allow more elites as bosses fall, and press harder in their last third. Only after the biome's boss is defeated. Off: Skeleton surprise keeps its roster and a raid fields one elite. |
+| creatures.elite_star_standdown | Defer to another level mod | On | Admins | Creatures / Elites (More) | Stops elite levels from adding health, damage, drops and stars when another level mod is loaded, while mutations still roll. Under More. |
+| creatures.elite_custom_weights | Custom level weights | `70,25,5,3,2,1,1,1` | Admins | Creatures / Elites (More) | For the Custom difficulty: how likely each elite level from 1 to 8 is, as up to eight whole numbers with commas between them. Under More. |
+| creatures.elite_custom_mutations | Custom mutation count % | 100 | Admins | Creatures / Elites (More) | For the Custom difficulty: how many mutations elites carry, in percent of the usual number. Under More. |
+| creatures.elite_health_step | Health per level | 1 | Admins | Creatures / Elites (More) | How much health each elite level adds, as a part of the creature's own health. Level 1 has twice the health, level 2 three times, level 3 four times. Under More. |
+| creatures.elite_defense_step | Defense per level | 15 | Admins | Creatures / Elites (More) | How much less damage an elite takes per elite level, in percent, up to a total reduction of 90%. At 15%, an elite takes 85%, 70% and 55% at levels 1, 2 and 3, and 10% at levels 6–8, before mutations. Under More. |
+| creatures.elite_damage_step | Damage per level | 0.25 | Admins | Creatures / Elites (More) | How much damage each elite level adds, as a part of the creature's own damage. Under More. |
+| creatures.elite_drop_step | Drops per level | 1 | Admins | Creatures / Elites (More) | How much each elite level adds to what the creature drops, within the combined ×5 loot cap. Under More. |
+| creatures.elite_tame_inherit | Offspring inherit elite | On | Admins | Creatures / Elites (More) | The young of a tamed elite are elite too. Under More. |
+| creatures.day_difficulty | Difficulty grows with days | Off | Admins | Creatures / Elites | Raises creature and boss health and damage, elite chance and eligible loot as the world ages. |
+| creatures.day_difficulty_growth | Growth per 10 days % | 5 | Admins | Creatures / Elites | How many percentage points the world day bonus gains every 10 days (0 to 100). |
+| creatures.day_difficulty_cap | Maximum day bonus % | 100 | Admins | Creatures / Elites | The highest percentage the world day bonus can reach (0 to 1000). |
+| creatures.boss_order | Boss order | On | Admins | Creatures / Bosses | Bosses must be beaten in order the first time on a world. Previously defeated bosses can always be summoned again. |
+| creatures.boss_aspects | Boss aspects | On | Admins | Creatures / Bosses | Bosses fight with aspects: extra abilities that change the fight. Open this row to choose which aspects can roll. Each aspect is on by default and has its own server permission. |
+| creatures.boss_aspect_slots | Aspects per boss | 1 | Admins | Creatures / Boss aspects | In the Boss aspects subpage. Base aspect count (0 to 2). Each repeat star adds one, up to six total. |
+| creatures.boss_altar_choice | Rotating altar aspects | On | Admins | Creatures / Bosses | Shows the next boss aspects and a countdown on the altar. The roll shifts every 15 seconds; summoning locks in the current roll. |
+| creatures.boss_repeat_stars | Repeat boss stars | On | Admins | Creatures / Bosses | A boss gains one star per prior defeat, up to ten. Each adds 20% health, 10% damage and one aspect, up to six aspects total. |
+| creatures.boss_damage_board | Boss damage board | Off | Admins | Creatures / Bosses | Tracks each player's boss damage and shows the results after the boss dies. |
+| creatures.boss_hints | Boss hints | On | Everyone | HUD / World | Traders and the forge give a hint about the next boss the world has not defeated. On the HUD page. |
+| creatures.boss_loot_every_player | Boss loot for every player | On | Admins | Creatures / Bosses | When a boss dies, every player near enough gets a full set of its drops. |
+| creatures.horde_spawns | Horde spawns | Off | Admins | Creatures / Raids and hordes | Hostile creatures spawn in larger groups, and each one is weaker to match. |
+| creatures.horde_multiplier | Horde size | 2 | Admins | Creatures / Raids and hordes (More) | How many times larger a horde is than a normal spawn (1 to 4). Under More. |
+| creatures.ossuary_knifer | Ossuary Knifer | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.ossuary_blademan | Ossuary Blademan | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.ossuary_hewer | Ossuary Hewer | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.ossuary_crusher | Ossuary Crusher | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.ossuary_lancer | Ossuary Lancer | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.ossuary_reaper | Ossuary Reaper | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.ossuary_archer | Ossuary Archer | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.ossuary_bolter | Ossuary Bolter | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.crypt_headsman | Crypt Headsman | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.greydwarf_stonecaster | Greydwarf Stonecaster | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.rimehide_jotun | Rimehide Jotun | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.coffer_lurker | Coffer Lurker | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.abyssal_tendriler | Abyssal Tendriler | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.attack_warnings | Attack warnings | On | Admins | Creatures / New creatures (More) | The Headsman, Jotun and Tendriler show a warning before their special attacks. Off hides only the warnings; the special attacks still happen. Under More. |
+| creatures.headsman_moves | Headsman moves | On | Admins | Creatures / New creatures (More) | The Crypt Headsman uses his own moves, such as the axe throw. Under More. |
+| creatures.headsman_rise | Headsman rise pair | Off | Admins | Creatures / New creatures (More) | When the Crypt Headsman's axe lands, it can raise short-lived fighters near the spot. Headsman moves must be on. Under More. |
+| creatures.frost_shell | Frost shell | On | Admins | Creatures / New creatures (More) | The Rimehide Jotun grows frost plates that cut physical damage. Fire and lightning break them. Under More. |
+| creatures.jotun_slam | Jotun slam | On | Admins | Creatures / New creatures (More) | The Rimehide Jotun uses its ground slam. Under More. |
+| creatures.lurker_moves | Lurker moves | On | Admins | Creatures / New creatures (More) | The Coffer Lurker bites with its lid and hops after its prey. Under More. |
+| creatures.compendium_key | Creature compendium key | F7 | Local binding | Keys / Creatures | Opens and closes the creature compendium. |
+| creatures.damage_numbers | Damage numbers | On | Everyone | HUD / World | Shows floating numbers for the damage you deal and the healing you get. On the HUD page. |
+| creatures.nameplate_mutations | Show mutations on nameplates | On | Everyone | HUD / World | Shows group-colored mutation names above an elite's name. Mutation effects are listed in the Compendium. On the HUD page. |
+| creatures.effect_density | Effect density | Normal | Everyone | HUD / World (More) | How many of the mutations' particle effects are drawn on your screen. On the HUD page. |
+| creatures.loot_rules_data | Loot rules data (synced) | empty | Admins | Creatures / Creatures (More), edited in its window | The loot rules the server sends to its players. The server fills in this internal value. |
 
 ### Boss aspect settings
 
 Open the Boss aspects row to find these switches and the Aspects per boss slider. Effects and loot multipliers are listed under Bosses.
 
-| Name | Default | Default permission |
-| --- | --- | --- |
-| Colossal | On | Admins |
-| Brutal | On | Admins |
-| Enraged | On | Admins |
-| Nightfall | On | Admins |
-| Elementalist | On | Admins |
-| Reflective | On | Admins |
-| Shielded | On | Admins |
-| Adaptive | On | Admins |
-| Fixated | On | Admins |
-| Bountiful | On | Admins |
-| Portalbound | On | Admins |
-| Phantom | On | Admins |
-| Mending | On | Admins |
-| Tethered | On | Admins |
-| Summoner | On | Admins |
-| Twin | On | Admins |
-| Stormbound | On | Admins |
-| Gravitic | On | Admins |
-| Echoing | On | Admins |
-| Earthshaker | On | Admins |
-| Sundering | On | Admins |
-| Draining | On | Admins |
-| Death Throes | On | Admins |
-| Bone-plated | On | Admins |
-| Steadfast | On | Admins |
-| Unshakable | On | Admins |
-| Devourer | On | Admins |
-| Wintry | On | Admins |
-| Hexing | On | Admins |
-| Warcaller | On | Admins |
-| Ember Trail | On | Admins |
+| Id | Name | Default | Default permission | Page |
+| --- | --- | --- | --- | --- |
+| creatures.boss_aspect_colossal | Colossal | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_brutal | Brutal | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_enraged | Enraged | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_nightfall | Nightfall | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_elementalist | Elementalist | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_reflective | Reflective | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_shielded | Shielded | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_adaptive | Adaptive | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_fixated | Fixated | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_bountiful | Bountiful | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_portalbound | Portalbound | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_phantom | Phantom | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_mending | Mending | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_tethered | Tethered | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_summoner | Summoner | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_twin | Twin | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_stormbound | Stormbound | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_gravitic | Gravitic | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_echoing | Echoing | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_earthshaker | Earthshaker | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_sundering | Sundering | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_draining | Draining | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_deaththroes | Death Throes | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_boneplated | Bone-plated | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_steadfast | Steadfast | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_unshakable | Unshakable | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_devourer | Devourer | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_wintry | Wintry | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_hexing | Hexing | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_warcaller | Warcaller | On | Admins | Creatures / Boss aspects |
+| creatures.boss_aspect_embertrail | Ember Trail | On | Admins | Creatures / Boss aspects |
 
 ## Known limits
 
