@@ -128,7 +128,7 @@ Press F8 and open the Skills page. Every setting row has a hover tip describing 
 | skills.food_eitr | Food eitr | 1 | Admins | Skills / Vitals (More) | How much eitr a food gives, times the game's amount. 1 is the game's own amount (0 to 3). Under More. |
 | skills.food_duration | Food duration | 1 | Admins | Skills / Vitals (More) | How long a food lasts, times the game's time (0.05 to 3). Under More. |
 | skills.food_eat_again | Eat again | 0.5 | Admins | Skills / Vitals (More) | The share of a food's time still left at which it can be eaten again (0 to 1). 0.5 is halfway. Higher means sooner. Under More. |
-| skills.food_slots | Foods eaten at once | 3 | Admins (fixed) | Skills / Vitals (More) | How many foods can be eaten at once (1 to 5). 3 keeps the game's own food row. Under More. |
+| skills.food_slots | Foods eaten at once | 3 | Admins (fixed) | Skills / Vitals (More) | How many foods can be eaten at once (1 to 5). 3 is the game's own count. Each eaten food shows on the HUD effects panel. Under More. |
 
 Settings at Admins use the server's values while connected. Solo players, hosts and admins retain edit access. HUD, inventory tabs, keys and the passive-power switch start at Everyone.
 
@@ -141,8 +141,8 @@ Settings at Admins use the server's values while connected. Solo players, hosts 
 - Texts found before this version have no place recorded. They stay under Texts until you read them again, and Show on map works for runestones read since.
 - A power the game does not have in this world shows as Unavailable and takes no attunement slot.
 - A food already eaten picks up a new food multiplier on its next tick, about a second later.
-- Foods eaten at once above 3 draws a MeadWorks row of food icons. At 1 to 3 the game's own row is left as it is. Lowering the count, or removing the mod, leaves every saved food on the character.
-- When MeadWorks controls the food display, extra food icons use the MeadWorks row above 3 slots. Supported HUD replacements control food and power displays.
+- Eaten foods show on the MeadWorks HUD effects panel under the minimap: one tile each, in the order eaten, at every Foods eaten at once value. Lowering the count, or removing the mod, leaves every saved food on the character.
+- No separate food row is drawn. With the HUD's Effects switch off, eaten foods have no tiles: the Stats tab still lists every one, and a Food cell that holds that food, or is empty, still shows its time. With the MeadWorks HUD off, the game's own HUD draws its three food icons. Supported HUD replacements control food and power displays.
 - When a supported crafting interface controls the inventory tabs, the Skills shortcut opens a separate window for perks, the catch log, achievements, trophies and texts. Supported HUD replacements control food and power displays.
 
 ## Compatibility
