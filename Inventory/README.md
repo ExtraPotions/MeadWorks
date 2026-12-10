@@ -145,8 +145,9 @@ EquipmentAndQuickSlots, Extra Slots and AzuExtendedPlayerInventory control bag s
 - Chests and graves are saved in the game's own format: stacks are split to the game's normal size and wide chests use extra rows, so a game without MeadWorks loads them with nothing cut. Items that format cannot hold, such as items only MeadWorks adds, are kept with the world and come back into the chest, or into a wooden chest at its spot, when MeadWorks is installed again. Save the world with MeadWorks before removing it, and let shared-chest moves finish first.
 - A put to a chest that broke stays held if no result was recorded. It is not refunded without proof.
 - Saving a world without MeadWorks Inventory can leave transfers involving missing chests unresolved after reinstalling.
-- After a server crash, shared-chest moves made since the last completed world save are undone when you rejoin, within about a second: what you put comes back and what you took is removed. Taken items you already used, dropped or stored elsewhere are not taken back.
+- After a server crash, shared-chest moves made since the last completed world save are undone when you rejoin. Something you put in and took back out again counts as neither: you keep what you hold and nothing is returned for it. For a stackable item, recovery removes at most what you took and stops at the matching count you had before the take. Older stackable takes without a recorded count stay in your bag. Single items can be removed only while you still hold the item that was delivered.
 - The transfer record can survive another server restart before you return.
+- When MeadWorks detects a world backup restore, you keep what you already hold, and any earlier shared-chest put missing from the backup stays lost.
 - Used for crafting changes how Crafting uses a chest. Crafting is a separate mod.
 
 ## Compatibility
