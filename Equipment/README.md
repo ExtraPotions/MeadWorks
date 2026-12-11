@@ -57,6 +57,7 @@ Moves hit enemies you can see, never through terrain or walls, and only hit anot
 | Ascendant | End-game boss drops only | 0 | x1.7 | x3 | 3 |
 
 - **Rarity frames, loot glow, and pillars.** Bag, hotbar, equipment and dedicated item slots show a border in the tier color (nothing is tinted over the icon), including after an item is equipped or moved. Dropped gear glows on the ground, at most 64 drops at once. At most four drops cast light, within 20 meters. Rare and better stand under a pillar of light.
+- **Stacked element effects.** When two or more of Burning, Frost, Lightning, Spirit and Poison show on the same target, their visuals get smaller and dimmer. A lone effect looks as usual.
 - **Quality upgrades.** Native quality upgrades preserve rarity, bonuses, sockets and crafter data.
 - **Bonuses.** Gear rolls bonuses automatically when it gains rarity from crafting, creature drops, chest loot or Ascend. The catalog is listed under Inscriptions below. Each class of gear rolls from its own pool: armor, shields, bows and general tools have pools of their own. Existing bonus rolls stay unchanged.
 - **Gems and sockets.** Gear with rarity has sockets for twelve kinds of gem. Taking a gem out returns it with its rarity and needs a free bag cell. Beads above the durability bar show each socket. Mythic and Ascendant gems use their rarity colors, and empty sockets appear as dark holes with light rims. Three matching gems fuse into one of the next tier, up to Mythic.

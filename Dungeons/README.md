@@ -18,15 +18,17 @@ Each layout stays inside the game's own dungeon box for its map zone and uses th
 
 When the countdown ends, the interior waits while a player is inside, has reserved an entry, or disconnected inside and has yet to be seen outside. If the server could not identify the disconnected character, that hold lasts one full reset interval from the disconnect. Player-built pieces, graves, tamed creatures and loose items the game cannot yet despawn also hold a reset. The fish a cave's own rooms and pools spawn do not hold one: they leave with the old layout and the new layout brings its own. A fish a player carried and dropped is a loose item and holds the reset, also when the game has stacked it into one of the cave's fish. A player who returns to a stale spawn with no dungeon room nearby is teleported to the entrance or their spawn point.
 
-Items left in a dungeon's own chests are lost when the dungeon resets.
+Items left in a dungeon's own loot chests are lost when its layout is replaced.
 
 Older carry chests stay in place, but a chest left on an entrance roof can break during reset and drop its contents.
 
-Reset layouts renew their loot and creatures together. The separate refill and respawn timers still apply at eligible camps, villages, and hand-built interiors: troll caves, bear caves, the Ashlands' Putrid Holes and the Tomb of Lord Reto have one fixed interior each and no room generator. The Sealed Tower stands in the overworld and already holds every room that fits. Boss lairs and Mörkhalla keep their native layouts. Turning layout resets off restores the ordinary timers in eligible generated dungeons.
+Layout resets renew loot and creatures in Burial Chambers, Sunken Crypts, Frost Caves, Infested Mines, Winding Tunnels, the Smoldering Tomb, and the Howling Cavern. Troll Caves, Bear Caves, Putrid Holes, the Tomb of Lord Reto, the Darkest Hole, Mörkhalla, and the Queen and Frozen King arenas use the same countdown for their renewable contents. Charred Fortresses also renew their contents. Look for the countdown on approach and leave the grounds for the reset to run.
+
+Contents resets keep the site layout and progression. Empty world chests get fresh loot. Chests with items, player property, and one-time enemies and quest objects are protected. The Sealed Tower and surface ruins use the separate refill and respawn settings. Turning dungeon resets off restores those separate timers where applicable.
 
 ### Reset all dungeons
 
-With layout resets turned on, a solo player, host, or authorized server admin can choose **Reset all dungeons** and confirm the performance warning. The server marks every eligible generated dungeon in the current world due and rebuilds them one at a time. The usual safety holds still apply. Progress and the final reset and waiting counts are shown to the person who started it. Cancel lets the current reset finish and leaves the rest due for their ordinary checks. If the person who started the reset loses admin access, the progress dialog still finishes.
+With layout resets turned on, a solo player, host, or authorized server admin can choose **Reset all dungeons** and confirm the performance warning. The server marks every eligible dungeon and Charred Fortress in the current world due and resets them one at a time. The usual safety holds still apply. Progress and the final reset and waiting counts are shown to the person who started it. Cancel lets the current reset finish and leaves the rest due for their ordinary checks. If the person who started the reset loses admin access, the progress dialog still finishes.
 
 ### Chests refill
 Wooden weapons can appear in a chest's original loot. Timed refills and new chests in replacement dungeon layouts draw from the usual table with those weapons removed.
@@ -52,9 +54,9 @@ Press F8 and open the Dungeons page. Every setting row has a hover tip describin
 
 | Id | Name | Default | Default permission | Page | What it does |
 | --- | --- | --- | --- | --- | --- |
-| dungeons.reset_layouts | Reset dungeon layouts | On | Admins | Dungeons / Layouts | Eligible generated dungeons are built larger and get a new large layout after the wait once the interior is clear. |
-| dungeons.reset_all | Reset all dungeons | — | Admins only | Dungeons / Layouts | Marks eligible generated dungeons due and rebuilds them in turn after confirmation. |
-| dungeons.reset_days | Dungeon reset days | 10 | Admins | Dungeons / Layouts | How many in-game days an eligible dungeon waits after enrollment or its last layout reset (1 to 30). |
+| dungeons.reset_layouts | Reset dungeon layouts | On | Admins | Dungeons / Layouts | Renews layouts or contents at eligible sites after the wait and once the site is clear. |
+| dungeons.reset_all | Reset all dungeons | — | Admins only | Dungeons / Layouts | Marks eligible dungeons and Charred Fortresses due and resets them in turn after confirmation. |
+| dungeons.reset_days | Dungeon reset days | 10 | Admins | Dungeons / Layouts | How many in-game days an eligible dungeon waits after enrollment or its last reset (1 to 30). |
 | dungeons.chest_refill | Refill loot chests | On | Admins only | Dungeons / Loot chests | World loot chests refill after the wait; dungeon chests also wait until nobody is inside that same dungeon. |
 | dungeons.chest_days | Refill after days | 10 | Admins only | Dungeons / Loot chests | How many in-game day boundaries an emptied chest waits before it fills again (1 to 30). |
 | dungeons.respawn_camps | Respawn camps | On | Admins only | Dungeons / Respawn | Camp and village creatures come back after the camp is next seen empty, only with no player-built piece nearby, no player within 20 m, and the game's own spawn conditions. |
@@ -74,7 +76,7 @@ MeadWorks syncs these settings from the server. The host or an authorized admin 
 - Size depends on where the entrance sits in its map zone: a dungeon near the zone edge has less room and can come out smaller than its goal.
 - Sunken crypts gain the least. Their rooms are 12 m wide and cannot stack, so one map zone holds about 20 of them; MeadWorks gives the game's own placement four times its steps and keeps the largest of four layouts.
 - If the server cannot verify a layout switch, the entrance shows “Reset paused.” The hold applies to that dungeon.
-- Old auto-destroy drops can retire with an unloaded layout if their saved age and loose-item state allow it. A loose drop holding an unloaded layout shows “Resets when empty.”
+- Old auto-destroy drops can retire with an unloaded layout if their saved age and loose-item state allow it. A loose drop holding an unloaded layout shows “Waiting for loose items to clear.”
 - A cave's own fish leave with its layout whether they swim or lie landed on the floor. One that the game has stacked another fish into holds the reset until it is picked up.
 - Only creatures that a location placed once come back. Spawners that already respawn on their own are not changed.
 - A dungeon room counts as a dungeon, and every other location spawner counts as a camp.
