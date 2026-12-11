@@ -41,7 +41,7 @@ Moves hit enemies you can see, never through terrain or walls, and only hit anot
 
 - **Quickstep.** The dodge becomes a quick step of 2.5 meters for 70% of the stamina, and you are safe only during the step. The dodge key stays the one the game uses. Off by default.
 - **Bow, crossbow and bomb presets.** Balanced makes them cheaper, quicker and straighter. Hardcore does the opposite and lowers damage. Vanilla is the default. The tables below list every value. Per-weapon values can also be set in `BepInEx/config/MeadWorks/equipment/attacks.json`, and Attack overrides turns the presets and the file off together.
-- **Special arrows.** Adds the ember, thunder, bramble and whistling arrows, described under Special arrows below.
+- **Special arrows.** Adds sixteen special arrows with combat and utility effects.
 - **Summons.** Blood Magic summons can have a preset (Balanced or Hardcore), extra levels, a different lifetime and limit, extra damage by Blood Magic skill and a shield. All are Advanced settings. Damage and shields are fixed when a creature is summoned, so a change affects new summons only.
 
 ### Gear
@@ -67,8 +67,30 @@ Moves hit enemies you can see, never through terrain or walls, and only hit anot
 - **Compare tooltip.** Tooltips of weapons, shields, armor, ammo and trinkets become a flat card. Inscriptions fit on one line, in the rarity color. Tankards and drinking horns are left out of weapon comparisons. A socketed gem is listed once. When you wear an item in the same slot, a second card beside it shows that item and the lines that differ, green where the hovered item is better and red where it is worse. With nothing worn in that slot, the card shows the best item of the same kind in your bag (axe with axe, bow with bow, arrows with arrows, a helmet with a helmet; highest tier, then highest quality). Its heading says whether the item is worn or in your bag. It works wherever an item is hovered: bag, chests, carts, ships and the hotbar, and in the crafting window's recipe detail when Crafting is installed. On by default. Interactive item cards show mouse or controller action hints; food shows Eat, and unsupported actions are omitted.
 - **Set line.** An item tooltip says how many pieces of its set you wear out of how many are needed, and whether the set effect is active.
 - **New equipment.** 23 weapons, the Rainbark Mantle cape, the Husk Gate tower shield, seven ward shields, four offhand foci, four Augur robe sets, five wands, a spellbook with eight scrolls, six eitr foods, three packs, eight trinkets, twelve gems, special arrows, the Abyssal Aegis, and seven trophies from new creatures, all listed below. MeadWorks recipes, on the Core page, controls whether they can be crafted. A saved Equipment recipe switch is kept there. Packs are ordinary items and do not add bag rows. Existing equipment now uses the shared item catalog.
-- **Armor and item stands.** Solo players and hosts can hang MeadWorks items with a vanilla fallback when stand saving is available. The fallback may be the item's model donor or another compatible item. Save the world with Equipment before removing it. A plain game can show and drop the fallback, and Equipment restores the original with its saved details if the matching fallback is still on the same stand. A completed world save after taking or replacing the fallback gives up the original. Guests, dedicated-server clients and items without a fallback are still refused for new placements.
+- **Armor and item stands.** Solo players and hosts can hang MeadWorks items with a vanilla fallback when stand saving is available. The fallback may be the item's model donor or another compatible item. Save the world with Equipment before removing it. A plain game can show and drop the fallback, and Equipment restores the original with its saved details if the matching fallback is still on the same stand. A completed world save after taking or replacing the fallback gives up the original. Guests and dedicated-server clients can place eligible MeadWorks items, including Wisplights, once a MeadWorks server confirms the world save (see Wisplights below). Items without a fallback are still refused for new placements.
 - **Loose items and cooking racks.** A saved drop becomes a nonstackable vanilla carrier that takes its own bag cell in a plain game. Reinstall in the same world to restore the item from the ground or from the solo player's or host's bag. Existing Tendril foods from older saves save as native meat supported by the rack, and return when that same food is still there.
+- **Wisplights.** The game's Wisplight clears 15 m of mist while worn. With **Wisplight kinds** on, ten more kinds are crafted at the Galdr Table (level 1). Each recipe takes one Wisplight, 5 Wisps, 5 Refined Eitr and the themed material in the table below. Every kind clears the same 15 m worn mist, shares the features below, and adds one fixed role. With two utility slots from Inventory, only one Wisplight can be worn at a time: putting on another swaps the previous one into the bag cell you used. Wisplights never roll new rarity, sockets or inscriptions from crafting, chests or drops; tier, inscriptions and the Wispheart utility gem on an older Wisplight keep working. Socket gems return to your bag when you wear the Wisplight, when you have room; until then the item card lists them as waiting. A Wisplight that still holds gems is not used as kind-crafting material. The game's Wisplight no longer drops from creature gear rolls; kinds can appear in Mistlands chest variety without a tier.
+
+| Kind | Material | While worn |
+| --- | --- | --- |
+| Vex Wisplight | 2 Seeker mandibles | Zaps an enemy fighting you for 15 damage every 2 s within 10 m (half spirit, half ordinary). |
+| Bastion Wisplight | 2 Carapace | Takes 15 damage off one hit after armor, then recharges for 20 s; the ball dims while recharging. |
+| Thunderhead Wisplight | 1 Thunderstone | Every 5 s, 18 lightning damage to one fighting enemy within 10 m, then 12 and 8 to up to two more enemies within 6 m of the last hit. |
+| Shiver Wisplight | 2 Freeze glands | Melee enemies that hit you are slowed 30% for 3 s (15% on bosses), at most once per enemy every 6 s. |
+| Decoy Wisplight | 3 Blood clots | When you are hit, draws that attacker toward the wisp for 3 s; bosses ignore it. 30 s cooldown after it works. |
+| Salve Wisplight | 5 Royal jelly | Out of combat, heals you and nearby players and tames for 1.5 health every 3 s within 10 m; several Salve wisps do not stack. |
+| Wellspring Wisplight | 5 Sap | +25% eitr regeneration while you are in combat (counts toward the suite eitr regen cap). |
+| Kindle Wisplight | 2 Surtling cores | Holds off Cold from weather and night; Freezing still reaches you. |
+| Gleaning Wisplight | 10 Dandelions | Up to 12 ready pickables within 15 m sparkle (berries, mushrooms, flint and the like); only you see them. |
+| Shade Wisplight | 3 Black cores | While you crouch, its light goes out and enemies must come 25% closer to see you (counts toward the sight range cap). |
+
+**Shared while any Wisplight is worn.** **Way-finder:** in mist, leaves a mote every 4 m you travel; each lasts 60 s (about 160 m of trail per wisp). In the Mistlands, map reveal radius is +20% (100 m becomes 120 m before other bonuses). **Sentinel:** when a Seeker, Seeker soldier, Seeker brood, Gjall or Tick enters the mist radius, the ball flares for 0.5 s and leans toward it; on your game the creature rims in the wisp's color for 2 s (4 s and 22 m reach on the plain Wisplight). The same creature cannot trigger it again for 20 s; only you see the rim glow. **Light:** in caves, crypts and other interiors, and outdoors at night, the ball's own light rises to 60% of a held torch's range and brightness; crouching turns the boost off. **Personality:** after 3 s standing still out of combat the ball rests on your right shoulder; sitting or sleeping keep it on the shoulder at 40% light; in combat it circles faster; a hit jerks it away briefly. **Loot glint:** for 20 s after combat ends it hovers over nearby fight drops you did not make (5 drops for 6 s each on kinds, 8 for 10 s on the plain Wisplight), never picking anything up and staying within 12 m of you (8 m in mist). Attack kinds never strike players, tames or passive creatures; they only hit enemies already fighting you.
+
+**On item stands and in lanterns.** On the flat or wall item stand, press the Wisplight's hotbar key while looking at the stand to place it in a small cradle; hold Use to take it back. The same hotbar gesture seats a Wisplight inside any of the five lantern pieces (Dvergr wall and pole lanterns, hooded lantern, lava lantern, Snow Lantern); hold Use to take it back. On the Snow Lantern a tap of Use still adds fuel. The lantern light takes the wisp's color. A seated or stand-mounted wisp clears 30 m of mist on every MeadWorks game while that object is loaded; each game keeps the 8 nearest seated wisps active. Aboard any ship your worn ring widens from 15 m to 30 m until you step off, easing over 3 s; Wispheart radius bonuses and every field cap at 40 m. Breaking the stand or lantern drops the wisp.
+
+**Guests and dedicated servers.** When your game does not write the world file, placing a wisp on a stand or in a lantern needs a MeadWorks server. The item leaves your bag but stays reserved in your character save until the server confirms it after a world save; only you can take it back until then. Other players see the mist right away. A plain server without MeadWorks still refuses these placements. Until MeadWorks is installed again, a plain game shows an empty stand but still holds the Wisplight; hold Use to take it. A kind on a stand is saved as a plain Wisplight carrier and restores when MeadWorks loads. A wisp seated in a lantern is kept in the world file and returns when MeadWorks loads; it cannot be taken out in a plain game.
+
+**Plain server with MeadWorks on your client.** A worn kind still clears mist, keeps its light and cues on you, and Vex and Thunderhead use the game's damage calls. Shiver's slow and Decoy's pull need MeadWorks on the game that simulates the creature. Salve heals only on games that run MeadWorks. With **Wisplight kinds** off the ten recipes hide and a worn kind acts as a plain Wisplight; nothing is deleted.
 
 ### Cast spells
 Wands pair with a focus or shield. Reading a scroll teaches its spell and confirms learning without food effects. The Spellbook, or the Compendium Spellbook tab, lists every spell and selects the one a wand casts. Selecting the active spell again puts it away and the wand casts its own attack. The Next spell key, unbound by default, steps through the known spells. A spell cooling down shows its seconds on the hotbar. Spells, wands, foods and robes are listed below.
@@ -110,7 +132,7 @@ Press F8 and open the Equipment page. Every setting row has a hover tip describi
 | equipment.crossbow_preset | Crossbow preset | Vanilla | Admins | Equipment / Combat (More) | Balanced makes crossbows cheaper and quicker to reload, with faster and straighter bolts. Hardcore does the opposite and lowers damage. Under More. |
 | equipment.bomb_preset | Bomb preset | Vanilla | Admins | Equipment / Combat (More) | Balanced makes bombs cheaper to throw, with a faster, straighter throw and a wider blast. Hardcore does the opposite. Under More. |
 | equipment.attack_overrides_data | Attack overrides data (synced) | empty | Admins | Equipment / Combat (More), edited in its window | The attack changes the server sends to its players. The server fills it in; leave it as it is. Under More. |
-| equipment.special_arrows | Special arrows | On | Admins | Equipment / Combat | Adds the ember, thunder, bramble and whistling arrows. |
+| equipment.special_arrows | Special arrows | On | Admins | Equipment / Combat | Adds sixteen special arrows with combat and utility effects. |
 | equipment.summon_preset | Summon preset | Vanilla | Admins | Equipment / Magic (More) | Balanced gives summons more levels, time, numbers, damage and a shield. Hardcore gives fewer levels, less time and fewer summons. Under More. |
 | equipment.summon_quality | Summon quality | 0 | Admins | Equipment / Magic (More) | Extra levels for summoned creatures, on top of the preset. Summons never go above level 6 (0 to 3). Listed under More only while one of these rows is off its default. |
 | equipment.summon_lifetime | Summon lifetime % | 100 | Admins | Equipment / Magic (More) | How long summons last and how far they may stray from you, in percent of the preset (25 to 400). Hardcore caps lifetime at five minutes. Listed under More only while one of these rows is off its default. |
@@ -150,6 +172,7 @@ Press F8 and open the Equipment page. Every setting row has a hover tip describi
 | equipment.next_spell_key | Next spell | None | Everyone | Keys / Equipment (More) | Switches to the next spell you have learned. Under More. |
 | equipment.warm_torch | Torches keep you warm | On | Admins | Equipment / Gear | A lit torch in your hand keeps you warm in cold weather. |
 | equipment.warm_torch_freezing | In freezing weather | Cold | Admins | Equipment / Gear | What a torch does in freezing weather: Cold leaves you only cold, Off leaves you freezing. |
+| equipment.wisplight_kinds | Wisplight kinds | On | Admins | Equipment / Gear | Adds ten Wisplight kinds, made at the Galdr Table, each with one role of its own. Off hides their recipes and a worn kind acts as a plain Wisplight; none is removed. |
 
 On a server, every setting above that starts at Admins takes the server's value for all players. An admin can switch any row to Admins or Everyone.
 
@@ -163,6 +186,11 @@ On a server, every setting above that starts at Admins takes the server's value 
 - The attack file must be strict JSON of at most 256 KB and 128 items. Otherwise one warning is logged and everyone gets the normal attacks. On a server the server's file applies to everyone and a client's own file is ignored. Edits apply on the next world start.
 - Summon birth shields and damage are stored on the creature. Settings changed later affect new summons only.
 - Existing Tendril foods from older saves need Equipment on the cooking station's owner. A client without it can clear an unknown cooking slot and lose the food.
+- Seated wisps in lantern pieces are kept in the world file without MeadWorks and cannot be taken out until MeadWorks loads again.
+- A kind on an item stand looks empty in a plain game; the carrier Wisplight is still there and restores when MeadWorks loads.
+- Decoy and Shiver need MeadWorks on the game that simulates the affected creature. Salve healing runs only on MeadWorks games.
+- Each game activates at most eight seated wisps for mist clearing; farther ones stay off until you move closer.
+- No mist field, worn or seated, grows past 40 m after bonuses.
 
 ## Presets
 
@@ -310,12 +338,24 @@ Arrows are crafted 20 at a time. The base stack size is 100. Inventory's default
 
 Overlapping patches deal one pulse per second of each kind to a creature inside. Ember and Bramble can both affect the same creature.
 
-| Arrow | Forge | Effect | Recipe |
+| Arrow | Station | Effect | Recipe |
 | --- | --- | --- | --- |
-| Ember | 1 | Bronze Arrow pierce with fire. Leaves a 3 m burning patch for 5 s. It deals 25% of the shot's fire damage per second to creatures in the patch. On a creature hit, fire also spreads to one nearby enemy within 3 m. | Fire Arrow 20, Wood 8, Feathers 2, Resin 4, Surtling Core 1 |
-| Bramble | 2 | Iron Arrow pierce. Roots the target for 3 s and leaves a 4 m thorn patch for 5 s. Enemies inside move at half speed and bleed 3 pierce damage per second. | Poison Arrow 20, Ancient Bark 4, Feathers 2, Thistle 2, Guck 1 |
-| Thunder | 3 | Obsidian Arrow damage as lightning. Jumps to up to 3 more enemies within 8 m, each jump at 70% of the one before. Wet targets take 50% more total damage before armor, including the game's Wet lightning bonus. | Frost Arrow 20, Fine Wood 8, Feathers 2, Obsidian 2, Crystal 1 |
-| Whistling | 4 | Needle Arrow pierce and eight times the stagger. Draws untamed creatures within 25 m and 4 m vertically that have line of sight to the impact to investigate for 6 s; bosses are ignored. Marks the target for 8 s, increasing all damage it takes by 15%. | Flint Arrow 20, Fine Wood 8, Feathers 2, Bone Fragments 2, Linen Thread 1 |
+| Ember | Forge 1 | Bronze Arrow pierce with fire. Leaves a 3 m burning patch for 5 s. It deals 25% of the shot's fire damage per second to creatures in the patch. On a creature hit, fire also spreads to one nearby enemy within 3 m. | Fire Arrow 20, Wood 8, Feathers 2, Resin 4, Surtling Core 1 |
+| Bramble | Forge 2 | Iron Arrow pierce. Roots the target for 3 s and leaves a 4 m thorn patch for 5 s. Enemies inside move at half speed and bleed 3 pierce damage per second. | Ironhead Arrow 20, Ancient Bark 4, Feathers 2, Thistle 2, Guck 1 |
+| Thunder | Forge 3 | Obsidian Arrow damage as lightning. Jumps to up to 3 more enemies within 8 m, each jump at 70% of the one before. Wet targets take 50% more total damage before armor, including the game's Wet lightning bonus. | Obsidian Arrow 20, Fine Wood 8, Feathers 2, Obsidian 2, Crystal 1 |
+| Whistling | Forge 4 | Needle Arrow pierce and eight times the stagger. Draws untamed creatures within 25 m and 4 m vertically that have line of sight to the impact to investigate for 6 s; bosses are ignored. Marks the target for 8 s, increasing all damage it takes by 15%. | Needle Arrow 20, Fine Wood 8, Feathers 2, Bone Fragments 2, Linen Thread 1 |
+| Longline | Workbench 2 | Hauls a kill’s drops to the shooter from up to 40 m. Spent arrows can be picked up from ground and structures. | Flinthead Arrow 20, Leather Scraps 4, Resin 2 |
+| Bloodtrail | Workbench 2 | Ground marks show recent movement. The map pin lasts 60 s and appears within 60 m of the creature. | Flinthead Arrow 20, Raspberry 4, Coal 2 |
+| Flare | Workbench 2 | Sticks where it lands and lights 15 m for 90 s, up to three per shooter. | Fire Arrow 20, Resin 4, Greydwarf Eye 2 |
+| Thumper | Forge 1 | Converts the shot’s physical damage to blunt and doubles pushback. Elemental damage keeps its type. | Bronzehead Arrow 20, Stone 8, Leather Scraps 2 |
+| Poultice | Workbench 3 | Heals another player or tame for 12% of maximum health over 10 s. Each target can receive one treatment every 30 s. | Wood Arrow 20, Honey 2, Bloodbag 2 |
+| Fowler | Forge 3 | Grounds flying creatures for 6 s, except bosses. | Obsidian Arrow 20, Chain 1, Leather Scraps 4 |
+| Floe | Workbench 4 | Forms a 4 m ice platform on water for 25 s, up to two per shooter. | Frost Arrow 20, Freeze Gland 2 |
+| Threader | Workbench 4 | Passes through two more enemies for 70% and 50% of the shot’s damage. | Needle Arrow 20, Needle 4, Tar 2 |
+| Stifle | Workbench 4 | Blocks spells, ranged attacks and summons for 6 s, except on bosses. | Needle Arrow 20, Guck 2, Entrails 4 |
+| Mistbreak | Black Forge 1 | Clears mist within 12 m for 45 s, one active per shooter. | Carapace Arrow 20, Wisp 2, Sap 2 |
+| Sapper | Black Forge 2 | Deals triple damage as blunt against world-built structures and spawners. Player-built pieces take the regular shot. | Charred Arrow 20, Sulfur 2, Proustite Powder 1 |
+| Gouge | Black Forge 3 | Lowers blunt, slash and pierce resistance one step for 10 s for every attacker, except against bosses. | Bloodgold Arrow 20, Frostcore 1, Obsidian 4 |
 
 ### Trinkets
 Eight crafted trinkets, worn in a slot of their own, one quality each. With Inventory two different trinkets can be worn at once. All eight can carry Ring inscriptions.
