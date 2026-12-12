@@ -1,0 +1,68 @@
+name: Discord
+
+on:
+  release:
+    types: [published]
+  issues:
+    types: [opened, closed, reopened]
+  issue_comment:
+    types: [created]
+
+permissions: {}
+
+jobs:
+  post:
+    if: github.repository == 'ExtraPotions/MeadWorks'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Post to Discord
+        shell: python
+        env:
+          UPDATES: ${{ secrets.DISCORD_UPDATES }}
+          ISSUES: ${{ secrets.DISCORD_ISSUES }}
+        run: |
+          import json, os, re, time, urllib.error, urllib.request
+
+          kind = os.environ["GITHUB_EVENT_NAME"]
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as file:
+              event = json.load(file)
+
+          def tidy(text, limit):
+              text = re.sub(r"<!--.*?-->", "", text or "", flags=re.S)
+              text = re.sub(r"<img[^>]*>|!\[[^\]]*\]\([^)]*\)", "(picture)", text)
+              text = re.sub(r"\n{3,}", "\n\n", text.replace("\r", "")).strip()
+              return text if len(text) <= limit else text[:limit].rstrip() + "…"
+
+          if kind == "release":
+              hook, item = os.environ["UPDATES"], event["release"]
+              title, color = (item["name"] or item["tag_name"]) + " is out", 0xD9A441
+              # The notes start with the release name, which is already the title.
+              text = re.sub(r"\A\s*#*\s*" + re.escape(item["name"] or "") + r"\s*\n", "", item["body"] or "")
+              text = tidy(text, 3500)
+          else:
+              hook, issue = os.environ["ISSUES"], event["issue"]
+              item = event.get("comment", issue)
+              action = "commented" if kind == "issue_comment" else event["action"]
+              label = {"opened": "New issue", "closed": "Closed", "reopened": "Reopened", "commented": "Comment on"}[action]
+              color = {"opened": 0xC8553D, "closed": 0x5B8C5A, "reopened": 0xC8553D, "commented": 0x8A7761}[action]
+              title = f"{label} #{issue['number']}: {issue['title']}"
+              text = tidy(item["body"], 600) if action in ("opened", "commented") else ""
+
+          who = event["sender"]
+          embed = {"title": title[:250], "url": item["html_url"], "description": text, "color": color}
+          if kind != "release":
+              embed["author"] = {"name": who["login"], "url": who["html_url"], "icon_url": who["avatar_url"]}
+          # Player text never pings anyone. The webhook's own name and picture are used.
+          body = json.dumps({"embeds": [embed], "allowed_mentions": {"parse": []}}).encode()
+          request = urllib.request.Request(hook.strip() + "?wait=true", data=body,
+              headers={"Content-Type": "application/json", "User-Agent": "MeadWorks/1.0"})
+          for attempt in range(4):
+              try:
+                  with urllib.request.urlopen(request, timeout=20) as reply:
+                      message = json.load(reply)
+                  break
+              except urllib.error.HTTPError as error:
+                  if attempt == 3 or error.code not in (429, 500, 502, 503, 504):
+                      raise SystemExit(f"Discord answered {error.code}")
+                  time.sleep(5 * (attempt + 1))
