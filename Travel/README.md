@@ -15,16 +15,17 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 ### The full map
 The full map has a side panel, and the map fills the rest of the screen inside one frame.
 
-- The panel has a search box, a chip for each kind of pin (Home, Portal, Boss, Camp, Ore, Death, Custom and Players) with the number of pins of that kind, the pins listed nearest first, and three options: Visible to other players, Pin names and Pin size.
-- A chip shows or hides its kind of pin. A kind that is off still counts its pins.
-- A click on a row in the list centers the map on that pin. A crossed-off pin is struck through.
+- The panel has Pins, Places and Players tabs, a search box, ten kind cells in two rows of five (Home, Portals, Bosses, Dungeons, Camps, Resources, Graves, Vehicles, Players and My pins) with a count on each, jump buttons for Me, Home, Grave and the tracked pin, the pin list grouped by kind, and the options: Visible to other players, Shared map when a cartography table gave pins, Pin names and Pin size.
+- A cell shows or hides that kind. An off cell still counts its pins. Chartmaker dungeon entrances, camps and tar pits follow their own kinds. The All / n of m button shows all kinds, and a second press restores your previous selection.
+- Pins lists every kind. Places lists portals, dungeons, camps, vehicles and graves. Players lists who is on the map and says when nobody else is visible. The tracked pin is first in its group and gold. Each group counts every match and shows up to 20 pins with an overflow count. When the server runs MeadWorks Dungeons, a short reset countdown appears in the row for pins near supported entrances. The map shows one readable countdown per entrance and can place it on a merged count badge. Bloodtrail shows the seconds it has left.
+- A click on a row centers the map on that pin. A crossed-off pin is struck through. Jump to Me recenters on you. Home, Grave and Tracked center on that pin even if its kind is hidden. Hover over an unavailable jump to see why.
 - Double click places a pin and opens a small box for its name and icon. A click on a pin shows its name, position and distance, with Ping and Remove.
 - Edit on that card changes the name and icon of a pin you placed. Checked-off pins stay checked off, and a shared pin keeps its owner. Cancel leaves the pin as it was.
 - Undo brings back the last pin removed from the card or with right click. Only the latest removal is kept, and it lasts until you leave the world.
-- Track marks one pin. It is drawn in gold, slightly larger, on the map and the minimap, and its name stays visible. Track again, or Stop tracking, clears it. The last grave is unchanged. Core also keeps the tracked pin on the compass at any distance, ahead of ordinary nearby pins.
+- Track marks one pin. It is drawn in gold, slightly larger, on the map, the minimap and the compass. Pin names stay inside the full map and clear of cards and strips. While a tracked pin is off the minimap it sits on the rim in gold. Track again, or Stop tracking, clears it. The last grave is unchanged.
 - Map pin travel is off by default. Turn it on to give players **Go here** on visible pin cards. The trip checks the world's portal rules, including boss fights that block portals, carried items and whether you are on a ship or cart. Inventory's Portals take all items can override the world's cargo restriction. It uses the game's teleport loading and floor checks.
 - With Map pin travel off and Cheats loaded, an eligible player can use the Cheats **Go here** action and then **Return** in the Cheats window’s Player tab. The return point lasts for the current world session.
-- The biome and the position under the pointer show over the map, with zoom buttons, a scale line and a strip that names the map's clicks and keys.
+- The legend, cursor biome and position, and scale are at the lower left. Equipment's Wisplight trail appears as dots that fade over the same 60 seconds as the world motes. The map keeps its zoom buttons and input hints.
 - Pin and portal names use Valheim’s text filter in the lists and in search. The game's own clicks and keys work as before.
 
 ### Fewer pins when zoomed out
@@ -88,7 +89,7 @@ Travel binds no keys of its own.
 | Double click on the map | Places a pin and opens its name and icon box. |
 | Click a pin | Shows its name, position and distance, with Ping, Remove, Edit, Track and Undo. |
 | Click a row in the pin list | Centers the map on that pin. |
-| Click a chip | Shows or hides that kind of pin. |
+| Click a kind cell | Shows or hides that kind of pin. |
 | Step into a portal | Opens the map with a mark on each portal open to you. |
 | Click a portal mark or a portal row | Starts the trip to that portal. |
 | Click the star on a portal row | Adds that portal to your favorites, or takes it out. |
@@ -119,7 +120,7 @@ Press F8 and open the Travel page. Every setting row has a hover tip describing 
 | travel.clock_24h | 24-hour clock | On | Everyone | HUD / HUD | Shows the time as 14:30 rather than 2:30 PM. On the HUD page. |
 | travel.transport_markers | Transport markers | On | Everyone | HUD / World | Shows a discovered portal's tag, and the last place you left a boat or cart you built or used. On the HUD page. |
 
-The chips in the full map's side panel choose which pins show (Home, Portal, Boss, Camp, Ore, Death, Custom and Players) and keep that choice; they have no rows on the settings page. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Portal travel, Map pin travel, Ship propulsion, Ship steering, Ship gates and Paved-road bonus (%) use a world-wide value under either permission. Other rows use each player’s own value under Everyone and the server value under Admins. Solo players can edit every row.
+The kind cells on the full map choose which pins show (Home, Portals, Bosses, Dungeons, Camps, Resources, Graves, Vehicles, Players and My pins) and keep that choice; they have no rows on the settings page. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Portal travel, Map pin travel, Ship propulsion, Ship steering, Ship gates and Paved-road bonus (%) use a world-wide value under either permission. Other rows use each player’s own value under Everyone and the server value under Admins. Solo players can edit every row.
 
 ## Known limits
 

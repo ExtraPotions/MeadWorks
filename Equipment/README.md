@@ -43,7 +43,7 @@ Moves hit enemies you can see, never through terrain or walls, and only hit anot
 
 - **Quickstep.** The dodge becomes a quick step of 2.5 meters for 70% of the stamina, and you are safe only during the step. The dodge key stays the one the game uses. Off by default.
 - **Bow, crossbow and bomb presets.** Balanced makes them cheaper, quicker and straighter. Hardcore does the opposite and lowers damage. Vanilla is the default. The tables below list every value. Per-weapon values can also be set in `BepInEx/config/MeadWorks/equipment/attacks.json`, and Attack overrides turns the presets and the file off together.
-- **Special arrows.** Adds sixteen special arrows with combat and utility effects.
+- **Special arrows.** Adds sixteen special arrows and sixteen special bolts with combat and utility effects.
 - **Summons.** Blood Magic summons can have a preset (Balanced or Hardcore), extra levels, a different lifetime and limit, extra damage by Blood Magic skill and a shield. All are Advanced settings. Damage and shields are fixed when a creature is summoned, so a change affects new summons only.
 
 ### Gear
@@ -62,16 +62,16 @@ Moves hit enemies you can see, never through terrain or walls, and only hit anot
 - **Stacked element effects.** When two or more of Burning, Frost, Lightning, Spirit and Poison show on the same target, their visuals get smaller and dimmer. A lone effect looks as usual.
 - **Quality upgrades.** Native quality upgrades preserve rarity, bonuses, sockets and crafter data.
 - **Bonuses.** Gear rolls bonuses automatically when it gains rarity from crafting, creature drops, chest loot or Ascend. The catalog is listed under Inscriptions below. Each class of gear rolls from its own pool: armor, shields, bows and general tools have pools of their own. Existing bonus rolls stay unchanged.
-- **Gems and sockets.** Gear with rarity has sockets for twelve kinds of gem. Taking a gem out returns it with its rarity and needs a free bag cell. Beads above the durability bar show each socket. Mythic and Ascendant gems use their rarity colors, and empty sockets appear as dark holes with light rims. Three matching gems fuse into one of the next tier, up to Mythic.
+- **Gems and sockets.** Gear with rarity has sockets for eighteen kinds of gem. Taking a gem out returns it with its rarity and needs a free bag cell. Beads above the durability bar show each socket. Mythic and Ascendant gems use their rarity colors, and empty sockets appear as dark holes with light rims. Three matching gems fuse into one of the next tier, up to Mythic.
 - **Enchant.** The crafting window's Enchant tab has five actions: Socket, Cut socket, Fuse gems, Reroll and Ascend. It needs Crafting and a usable crafting station.
 - **Trinkets.** Eight crafted trinkets, worn in a slot of their own: Hearth ring, Ember ring, Seafarer band, Wolfsbane ring, Miner charm, Forager charm, Traveler knot and Wardstone pendant. With Inventory the Character tab has two trinket slots, so two different trinkets can be worn at once.
-- **Packs.** Hide, Troll-hide and Lox-hide packs are ordinary items. They do not add bag rows and are not worn for space.
+- **Packs.** Hide, Troll-hide and Lox-hide packs add 25, 50 or 75 carry weight and, with MeadWorks Inventory, 1, 2 or 3 rows to the bag. They are worn on your back, flush against your body and armor, with a cape hanging clear of them, and other players see them. Packs need Inventory and its Backpacks switch (on by default).
 - **Compare tooltip.** Tooltips of weapons, shields, armor, ammo and trinkets become a flat card. Inscriptions fit on one line, in the rarity color. Tankards and drinking horns are left out of weapon comparisons. A socketed gem is listed once. When you wear an item in the same slot, a second card beside it shows that item and the lines that differ, green where the hovered item is better and red where it is worse. With nothing worn in that slot, the card shows the best item of the same kind in your bag (axe with axe, bow with bow, arrows with arrows, a helmet with a helmet; highest tier, then highest quality). Its heading says whether the item is worn or in your bag. It works wherever an item is hovered: bag, chests, carts, ships and the hotbar, and in the crafting window's recipe detail when Crafting is installed. On by default. Interactive item cards show mouse or controller action hints; food shows Eat, and unsupported actions are omitted.
 - **Set line.** An item tooltip says how many pieces of its set you wear out of how many are needed, and whether the set effect is active.
-- **New equipment.** 23 weapons, the Rainbark Mantle cape, the Husk Gate tower shield, seven ward shields, four offhand foci, four Augur robe sets, five wands, a spellbook with eight scrolls, six eitr foods, three packs, eight trinkets, twelve gems, special arrows, the Abyssal Aegis, and seven trophies from new creatures, all listed below. MeadWorks recipes, on the Core page, controls whether they can be crafted. A saved Equipment recipe switch is kept there. Packs are ordinary items and do not add bag rows. Existing equipment now uses the shared item catalog.
-- **Armor and item stands.** Solo players and hosts can hang MeadWorks items with a vanilla fallback when stand saving is available. The fallback may be the item's model donor or another compatible item. Save the world with Equipment before removing it. A plain game can show and drop the fallback, and Equipment restores the original with its saved details if the matching fallback is still on the same stand. A completed world save after taking or replacing the fallback gives up the original. Guests and dedicated-server clients can place eligible MeadWorks items, including Wisplights, once a MeadWorks server confirms the world save (see Wisplights below). Items without a fallback are still refused for new placements.
+- **New equipment.** 23 weapons, the Rainbark Mantle cape, the Husk Gate tower shield, seven ward shields, four offhand foci, four Augur robe sets, five wands, a spellbook with eight scrolls, six eitr foods, three packs, eight trinkets, eighteen gems, special arrows and bolts, the Abyssal Aegis, and seven trophies from new creatures, all listed below. MeadWorks recipes, on the Core page, controls whether they can be crafted. A saved Equipment recipe switch is kept there. Existing equipment now uses the shared item catalog.
+- **Armor and item stands.** Solo players and hosts can hang MeadWorks items with a vanilla fallback when stand saving is available. The fallback may be the item's model donor or another compatible item. Save the world with Equipment before removing it. A plain game can show and drop the fallback, and Equipment restores the original with its saved details if the matching fallback is still on the same stand. A completed world save after taking or replacing the fallback gives up the original. Guests and dedicated-server clients can place eligible MeadWorks items, including Wisplights, once a MeadWorks server confirms the world save (see Wisplights below). Items without a fallback are still refused for new placements. Until the server has saved the world, only the player who put an item there can take it back.
 - **Loose items and cooking racks.** A saved drop becomes a nonstackable vanilla carrier that takes its own bag cell in a plain game. Reinstall in the same world to restore the item from the ground or from the solo player's or host's bag. Existing Tendril foods from older saves save as native meat supported by the rack, and return when that same food is still there.
-- **Wisplights.** The game's Wisplight clears 15 m of mist while worn. With **Wisplight kinds** on, ten more kinds are crafted at the Galdr Table (level 1). Each recipe takes one Wisplight, 5 Wisps, 5 Refined Eitr and the themed material in the table below. Every kind clears the same 15 m worn mist, shares the features below, and adds one fixed role. With two utility slots from Inventory, only one Wisplight can be worn at a time: putting on another swaps the previous one into the bag cell you used. Wisplights never roll new rarity, sockets or inscriptions from crafting, chests or drops; tier, inscriptions and the Wispheart utility gem on an older Wisplight keep working. Socket gems return to your bag when you wear the Wisplight, when you have room; until then the item card lists them as waiting. A Wisplight that still holds gems is not used as kind-crafting material. The game's Wisplight no longer drops from creature gear rolls; kinds can appear in Mistlands chest variety without a tier.
+- **Wisplights.** The game's Wisplight clears 15 m of mist while worn. With **Wisplight kinds** on, ten more kinds are crafted at the Galdr Table (level 1). Each recipe takes one Wisplight, 5 Wisps, 5 Refined Eitr and the themed material in the table below. Every kind clears the same 15 m worn mist, shares the features below, and adds one fixed role. With two utility slots from Inventory you can wear two Wisplights at once. Two different kinds give both roles, each with its own status and cooldown; the features every Wisplight shares run once. Each ball clears the mist around itself at the same radius, so two balls a little apart clear a slightly wider patch than one. Two of the same kind, or two of the game's own, give the role once; their gems and inscriptions count like those of any two utility items. Each flies its own ball, one at each shoulder, and the two keep a ball's width apart. The cooldown indicator shows the role that is ready last. With one utility slot, putting on another swaps the first into the bag cell you used. Every Wisplight takes rarity, sockets, gems and inscriptions like other utility gear: a crafted one can roll a tier, the Enchant tab ascends it, cuts sockets and sets gems, and what it holds counts while worn. A kind recipe never uses a Wisplight you are wearing; take it off first. It uses a plain Wisplight from your bag or nearby chests first. When the only one left is an upgraded Wisplight in your bag, the new kind keeps its rarity, sockets, gems, inscriptions and crafter, and the recipe card in the MeadWorks crafting window says so before you craft. An upgraded Wisplight in a chest is never used. No Wisplight comes out of a creature or chest gear roll; kinds can appear in Mistlands chest variety without a tier and get one at a station.
 
 | Kind | Material | While worn |
 | --- | --- | --- |
@@ -134,7 +134,7 @@ Press F8 and open the Equipment page. Every setting row has a hover tip describi
 | equipment.crossbow_preset | Crossbow preset | Vanilla | Admins | Equipment / Combat (More) | Balanced makes crossbows cheaper and quicker to reload, with faster and straighter bolts. Hardcore does the opposite and lowers damage. Under More. |
 | equipment.bomb_preset | Bomb preset | Vanilla | Admins | Equipment / Combat (More) | Balanced makes bombs cheaper to throw, with a faster, straighter throw and a wider blast. Hardcore does the opposite. Under More. |
 | equipment.attack_overrides_data | Attack overrides data (synced) | empty | Admins | Equipment / Combat (More), edited in its window | The attack changes the server sends to its players. The server fills it in; leave it as it is. Under More. |
-| equipment.special_arrows | Special arrows | On | Admins | Equipment / Combat | Adds sixteen special arrows with combat and utility effects. |
+| equipment.special_arrows | Special arrows | On | Admins | Equipment / Combat | Adds sixteen special arrows and sixteen special bolts with combat and utility effects. |
 | equipment.summon_preset | Summon preset | Vanilla | Admins | Equipment / Magic (More) | Balanced gives summons more levels, time, numbers, damage and a shield. Hardcore gives fewer levels, less time and fewer summons. Under More. |
 | equipment.summon_quality | Summon quality | 0 | Admins | Equipment / Magic (More) | Extra levels for summoned creatures, on top of the preset. Summons never go above level 6 (0 to 3). Listed under More only while one of these rows is off its default. |
 | equipment.summon_lifetime | Summon lifetime % | 100 | Admins | Equipment / Magic (More) | How long summons last and how far they may stray from you, in percent of the preset (25 to 400). Hardcore caps lifetime at five minutes. Listed under More only while one of these rows is off its default. |
@@ -175,6 +175,7 @@ Press F8 and open the Equipment page. Every setting row has a hover tip describi
 | equipment.warm_torch | Torches keep you warm | On | Admins | Equipment / Gear | A lit torch in your hand keeps you warm in cold weather. |
 | equipment.warm_torch_freezing | In freezing weather | Cold | Admins | Equipment / Gear | What a torch does in freezing weather: Cold leaves you only cold, Off leaves you freezing. |
 | equipment.wisplight_kinds | Wisplight kinds | On | Admins | Equipment / Gear | Adds ten Wisplight kinds, made at the Galdr Table, each with one role of its own. Off hides their recipes and a worn kind acts as a plain Wisplight; none is removed. |
+| equipment.wisplight_brightness | Wisplight brightness | 100 | Everyone | Equipment / Gear | How bright Wisplight balls look to you, your own and other players': only your view changes. While you or the wearer crouch it counts as 100%, so sneaking is not affected. |
 
 On a server, every setting above that starts at Admins takes the server's value for all players. An admin can switch any row to Admins or Everyone.
 
@@ -184,7 +185,7 @@ On a server, every setting above that starts at Admins takes the server's value 
 - Quickstep and the Advanced presets are off or at Vanilla by default. Compare tooltip starts on.
 - A modified client can ignore attack, move and summon numbers, because the attacker's own game applies them.
 - The Enchant tab needs Crafting.
-- Items in dedicated slots, the coin purse and bag stacks above the game's normal sizes stay in the character file without MeadWorks and return when MeadWorks is installed again. Packs are ordinary items and do not add bag rows. Chests and graves are saved in the game's own format; items that format cannot hold stay with the world and return when MeadWorks is installed again. Save the world with MeadWorks before removing it.
+- A pack is an item only MeadWorks adds: without MeadWorks it stays in the character file and returns when MeadWorks is installed again. Items in dedicated slots, a worn pack's rows, the coin purse and bag stacks above the game's normal sizes are in the character's own item list and drop at your feet in a game without MeadWorks. Chests and graves are saved in the game's own format; items that format cannot hold stay with the world and return when MeadWorks is installed again. Save the world with MeadWorks before removing it.
 - The attack file must be strict JSON of at most 256 KB and 128 items. Otherwise one warning is logged and everyone gets the normal attacks. On a server the server's file applies to everyone and a client's own file is ignored. Edits apply on the next world start.
 - Summon birth shields and damage are stored on the creature. Settings changed later affect new summons only.
 - Existing Tendril foods from older saves need Equipment on the cooking station's owner. A client without it can clear an unknown cooking slot and lose the food.
@@ -322,15 +323,15 @@ All four belts are worn in utility slots and can roll rarity, take Ring inscript
 Without MeadWorks Crafting, or with Repair costs materials off, the repair is free like any repair.
 
 ### Packs
-Three packs are ordinary items. They do not add bag rows and are not worn for space. Each is made where the cape of its hide is made.
+Three packs are worn in MeadWorks Inventory's PACK cell, independent of Dedicated slots and beside up to two utility items. Each is made where the cape of its hide is made: at the Workbench, with MeadWorks recipes (Core page) and Backpacks (Inventory page) on.
 
-| Pack | Carry weight | Recipe |
+| Pack | Rows | Carry weight | Recipe |
 | --- | --- | --- |
-| Hide pack | 25 | Deer Hide 6, Leather Scraps 8, Resin 4 |
-| Troll-hide pack | 50 | Troll Hide 8, Leather Scraps 10, Bronze 2 |
-| Lox-hide pack | 75 | Lox Pelt 4, Linen Thread 10, Silver 2 |
+| Hide pack | 1 | 25 | Deer Hide 6, Leather Scraps 8, Resin 4 |
+| Troll-hide pack | 2 | 50 | Troll Hide 8, Leather Scraps 10, Bronze 2 |
+| Lox-hide pack | 3 | 75 | Lox Pelt 4, Linen Thread 10, Silver 2 |
 
-A pack has one quality, no durability and no sale value. It stays in the bag or in a chest like any other item.
+Wearing a pack and its rows need Inventory. Without Inventory, or while Backpacks is off, a pack is an unworn item in the bag or a chest, gives no carry weight, and is neither crafted nor found in chests. A pack has one quality, no durability and no sale value. Only one pack is worn at a time. A pack from an earlier version works again: put it on.
 
 ### Eitr foods
 Five cauldron foods give half of their total as eitr and a quarter each as health and stamina. Their totals, duration and regeneration follow Queens Jam for Honeyed Capcake, Carrot Soup for Glowcap Stew, Turnip Stew for Marsh Eitr Pudding, Eyescream for Rimeberry Wrap and Blood Pudding for Duskbread Platter. Misted Magecap Roll gives 28 health, 14 stamina and 85 eitr, with Mushroom Omelette's duration and regeneration.
@@ -359,6 +360,11 @@ Overlapping patches deal one pulse per second of each kind to a creature inside.
 | Sapper | Black Forge 2 | Deals triple damage as blunt against world-built structures and spawners. Player-built pieces take the regular shot. | Charred Arrow 20, Sulfur 2, Proustite Powder 1 |
 | Gouge | Black Forge 3 | Lowers blunt, slash and pierce resistance one step for 10 s for every attacker, except against bosses. | Bloodgold Arrow 20, Frostcore 1, Obsidian 4 |
 
+### Special bolts
+Flare, Thumper, Longline, Poultice, Fowler, Bloodtrail, Floe, Threader, Stifle, Mistbreak, Sapper, Gouge, Ember, Bramble, Thunder and Whistling each have a crossbow bolt with the same effect as the arrow above.
+
+At Black Forge 1, use 20 native bolts and the other ingredients from the matching arrow recipe to craft 20 special bolts. Mistbreak uses Carapace Bolts, Sapper uses Charred Bolts, Gouge uses Bloodgold Bolts, and the other thirteen use Bone Bolts. Thumper converts physical damage to blunt, Thunder uses lightning, and Ember converts part of its pierce to fire. Poultice heals eligible targets and deals no damage.
+
 ### Trinkets
 Eight crafted trinkets, worn in a slot of their own, one quality each. With Inventory two different trinkets can be worn at once. All eight can carry Ring inscriptions.
 
@@ -376,7 +382,7 @@ Eight crafted trinkets, worn in a slot of their own, one quality each. With Inve
 ### Gems
 Sockets sit in weapons, bows, shields, armor, capes, packs, trinkets, utility gear and tools (scythes and shovels included), including MeadWorks gear. Common starts with no sockets, Uncommon with one, Rare with two, Legendary with three, Mythic with four, and Ascendant with five. Gear gains any missing tier sockets on load and keeps its gems. Gems are socketed and returned intact on the Enchant tab. Taking a gem out needs a free bag cell.
 
-Eligible normal creatures have a 1% gem chance, doubled or tripled by stars. Elites use their own 8% chance and bosses use 20%. World chests roll independently for one of the twelve gem kinds on first open after each fill. Normal creatures, elites and chests roll 50% Uncommon, 35% Rare and 15% Legendary. Bosses roll 35% Rare and 65% Legendary before Fader has been defeated in the world. Once Fader is defeated, boss gems roll 30% Rare, 50% Legendary and 20% Mythic. Each end-game boss that drops Ascendant gear also drops one random Ascendant gem, including only the final phase of the Frozen King. Ascendant gems are drop-only and can be traded and socketed by anyone. Splintering copies, raised Headsman fighters and the earlier Frozen King phases grant no gems.
+Eligible normal creatures have a 1% gem chance, doubled or tripled by stars. Elites use their own 8% chance and bosses use 20%. World chests roll independently for one of the eighteen gem kinds on first open after each fill. Fresh gem rolls give each kind a 1-in-18 share. Chest refills avoid gem kinds already awarded there until all available kinds have appeared. Normal creatures, elites and chests roll 50% Uncommon, 35% Rare and 15% Legendary. Bosses roll 35% Rare and 65% Legendary before Fader has been defeated in the world. Once Fader is defeated, boss gems roll 30% Rare, 50% Legendary and 20% Mythic. Each end-game boss that drops Ascendant gear also drops one random Ascendant gem, including only the final phase of the Frozen King. Ascendant gems are drop-only and can be traded and socketed by anyone. Splintering copies, raised Headsman fighters and the earlier Frozen King phases grant no gems.
 
 Uncommon, Rare, Legendary, Mythic, and Ascendant gems give 60%, 100%, 160%, 220%, and 300% of the effect amounts below. Each effect adds into one total with every other MeadWorks source and stops at the cap listed under Caps. Timed effects last 60%, 100% and 160% of the times shown at Uncommon, Rare and Legendary; Mythic and Ascendant keep the Legendary length. Ranges are the same at every tier. A gem's tooltip shows its effects by item type, the Compendium lists all five tiers, and Enchant shows the chosen gem's effect on the selected gear.
 
@@ -394,6 +400,12 @@ Uncommon, Rare, Legendary, Mythic, and Ascendant gems give 60%, 100%, 160%, 220%
 | Moonstone | +6 lightning damage | +15% lightning resistance | A parry sparks 8 damage to enemies within 4 m |
 | Rose Quartz | 2% of damage dealt returned as health | Food healing +10% | Heals allies within 4 m, 1 a second |
 | Opal | +2 damage of each element | +5% all resistances | +5% block power and +5% armor |
+| Hematite | +10% stagger dealt | Hits stagger you 8% less | Blocks push attackers back 20% farther |
+| Lapis | +2 eitr on hit | +4% eitr regeneration | A parry restores 5 eitr |
+| Spinel | -6% attack stamina | Stamina regeneration starts 8% sooner | A parry gives +6% attack speed for 4 s |
+| Moss Agate | -10% weapon durability use | +10 carry weight | -15% shield durability use |
+| Labradorite | +6 spirit damage | Enemies must come 4% closer to see you | Blocked attackers deal 6% less damage for 3 s |
+| Smoky Quartz | +12% damage below half health | +6% healing from meads | +15% adrenaline from blocks and parries |
 
 Tools (Hammer, Hoe, Cultivator, Fishing rod, Scythe, Shovel and pickaxes), trinkets and capes have their own effects. Axes count as weapons; packs and other armor use the armor column. The trinket column is for the game's own trinkets, whose gems fire with the trinket's adrenaline effect. The eight MeadWorks trinkets have no such effect, so gems in them use the utility effects below.
 
@@ -411,6 +423,12 @@ Tools (Hammer, Hoe, Cultivator, Fishing rod, Scythe, Shovel and pickaxes), trink
 | Moonstone | Hits on rock and ore splash 15% to rock within 2 m | The trigger sparks 10 lightning damage within 4 m | +5% move speed in rain and storms |
 | Rose Quartz | +20 carry weight while held | The trigger heals allies within 4 m for 10 | Rested lasts 10% longer |
 | Opal | +4% resource damage, -5% stamina per use, -8% wear | +5% adrenaline gained, effect lasts 5% longer | -5% run, swim and jump stamina |
+| Hematite | -15% knockback while held | The trigger deals 30 stagger to enemies within 4 m | Staggers on you end 10% sooner |
+| Lapis | +8% tool reach | +8% eitr regeneration for 5 s on trigger | +8 max eitr |
+| Spinel | Tools swing 8% faster | +6% attack speed for 5 s on trigger | +4% run speed |
+| Moss Agate | Food drains 6% slower while held | Keeps 8% of adrenaline after the trigger | +8 max stamina |
+| Labradorite | Tool work is 12% quieter | +15% adrenaline from sneak attacks | +8% sneak speed |
+| Smoky Quartz | -12% fall damage while held | 5% less damage taken for 5 s on trigger | +3 armor |
 
 Gems in the four utility belts, Megingjord, Wishbone, Wisplight, other worn utility items and the MeadWorks trinkets use the effects below. Both utility slots count. Packs use the armor effects. Gems already in a utility item keep their rarity and switch to its utility effect.
 
@@ -428,6 +446,12 @@ Gems in the four utility belts, Megingjord, Wishbone, Wisplight, other worn util
 | Moonstone | 15% less sneak stamina | 75% |
 | Rose Quartz | +20% pickup range | 100% |
 | Opal | 2% longer food, 4% sooner meads, +6% pickup range | Same caps as Peridot, Citrine and Rose Quartz |
+| Hematite | +15 carry weight | 120 from gems, 270 in all |
+| Lapis | +4% skill gain | 90% from gems, 120% in all |
+| Spinel | A kill restores 6 stamina | 36 stamina on kill |
+| Moss Agate | 4% chance of one extra berry, mushroom or other pickable | 30% extra drop |
+| Labradorite | +4% move speed at night and in dungeons | 30% from gems, 55% in all |
+| Smoky Quartz | Cold and Freezing are 10% weaker | 90% less |
 
 Where two numbers are given, inscriptions add to the same total above what gems can reach.
 
@@ -442,11 +466,14 @@ Every MeadWorks source of one effect adds into one total: gems in every item typ
 | Tool wear, fall damage, knockback, skill loss on death | 75% less |
 | Fire, frost, lightning and poison damage taken | 90% less |
 | Cold, Wet, sneak noise, gear movement penalty | 90% less |
-| Stagger duration, slow on attackers | 60% |
+| Stagger duration, stagger buildup, slow on attackers | 60% |
+| Enemy sight range, eitr regeneration, mead healing | 50% |
 | Attack speed | +30% |
 | Movement speed from passive powers, gems and inscriptions | +55%, or +60% while a movement gem trigger runs |
 
 Gem bonuses for one player stop at what six Rare gems of that kind give, whatever the rarity and number of sockets: +180 max health, +120 max stamina, +120 max eitr, +24 armor, +3 health and +6 stamina regeneration a second, and +30% move speed (+60% while a trinket trigger runs). Stamina regeneration from gems waits while the game's own regeneration delay runs. Inscriptions keep their own caps, and the two add.
+
+The six-Rare ceilings for Spinel’s stamina recovery delay, Labradorite’s tool noise and Smoky Quartz’s trigger protection are 48%, 72% and 30% respectively.
 
 Fimbulplate, Wispheart, Wyrmtooth Band and Bloodoath Ring count once: several worn items with the same one give what a single slot gives. Timed effects sit inside the same caps: Longmarch, a rally, Skirmish Cadence and Cleavestride return gear movement penalty up to the 90% total, and Sprayweave and Ashward Grip cut knockback by 75%.
 

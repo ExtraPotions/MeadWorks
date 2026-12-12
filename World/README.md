@@ -150,7 +150,7 @@ The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, 
 - **Sleep while wet, Sleep near enemies.** Admins can let a bed accept a Wet player, or a player with enemies nearby. Both are off by default, keeping the game's refusal.
 - **Players in bed to skip night (%).** The server chooses 1 to 100%, default 100% (native behavior). The count rounds up: 50% of three connected players needs two in bed. A center line shows `2 of 3 in bed`. Below 100%, players outside beds stay awake; if players leave bed or join and the threshold is no longer met during a skip, the skip stops at its current time. A canceled skip does not settle Season changes on sleep.
 - **Claim beds without a roof.** Alternate use can claim a bed or set your spawn point without a roof. Sleeping still requires shelter.
-- **Nearby bed respawn.** If you die within 128 m of your saved bed spawn, the initial wait to respawn there is capped at two seconds. The game still checks and loads the spawn point.
+- **Nearby bed respawn.** With Faster nearby bed respawn on, if you die within 128 m of your saved bed spawn, the initial wait to respawn there is capped at two seconds. The game still checks and loads the spawn point.
 - **Status effects across logout.** Rested, Wet, and poison keep their remaining duration in character data, including across worlds. Poison also keeps its remaining damage and tick timer. Offline time does not run these timers. Existing effects are not stacked or refreshed. Death clears the saved effects.
 - **Altar offerings from inventory.** A boss altar takes its offering straight from your inventory when you use it.
 - **Raid banner.** A raid shows its name and the time left under the compass.
@@ -213,6 +213,8 @@ Troll raid creatures, including troll variants, require Bonemass to be defeated 
 
 Press F8 and open the World page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold. MeadWorks syncs settings. The host or an authorized admin can set most rows to Admins or Everyone in game. Rows that control the world use a shared value under either permission. Display and local performance rows use each player’s own value under Everyone and the server value under Admins. Rows marked Admins only are reserved for the host and authorized admins. Solo players can edit every row.
 
+Rows marked Everyone (personal) keep your own value on servers.
+
 | Id | Name | Default | Default permission | Page | What it does |
 | --- | --- | --- | --- | --- | --- |
 | world.seasons | Seasons | On | Admins | World / Seasons | The world moves through spring, summer, fall and winter. |
@@ -246,6 +248,7 @@ Press F8 and open the World page. Every setting row has a hover tip describing i
 | world.weather_frequency | Weather frequency | 0.5 | Admins | World / Weather (More) | Multiplies how often that weather comes (0.25 to 3). Under More. |
 | world.raid_banner | Raid banner | On | Everyone | HUD / HUD | Shows a raid's name and the time left under the compass. On the HUD page. |
 | world.unowned_beds | Sleep without setting spawn | On | Admins only | World / Sleep and beds | Sleep in any bed without changing spawn; alternate use claims or sets spawn. |
+| world.sleep_quick_respawn | Faster nearby bed respawn | On | Everyone (personal) | World / Sleep and beds (More) | Shortens the initial wait when you die within 128 meters of your saved bed. The game's spawn checks still apply. |
 | world.sleep_percent | Players in bed to skip night (%) | 100 | Admins only | World / Sleep and beds | Percent of connected players needed, rounded up (1 to 100). |
 | world.sleep_while_wet | Sleep while wet | Off | Admins | World / Sleep and beds | A bed accepts a Wet player. Off keeps the game's refusal. |
 | world.sleep_near_enemies | Sleep near enemies | Off | Admins | World / Sleep and beds | A bed accepts a player with enemies nearby. Off keeps the game's refusal. |

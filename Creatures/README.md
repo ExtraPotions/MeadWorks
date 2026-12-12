@@ -214,7 +214,7 @@ Leeching and Sanguine heal from a direct hit. Poison and burning ticks carry no 
 - **Boss order.** On by default. A boss's first summon requires the previous boss to have been defeated on that world: Eikthyr, The Elder, Bonemass, Moder, Yagluth, The Queen, Fader, then Kall Fimbulbringer. A boss already defeated on the world can always be summoned again. Kall Fimbulbringer counts once his final phase is defeated.
 - **Aspects.** Hovering an aspect shows its title and description in the settings tooltip style. A boss can fight with any of 31 aspects: extra abilities that change the fight. Open the Boss aspects row to set the base count (1 by default, 0 to 2) and choose which aspects can roll. With Rotating altar aspects on, hover over an altar to see the aspects its boss will have and the time until they shift. Every 15 seconds, the altar rolls from all enabled aspects. Everyone sees the same roll at the same altar. Summoning locks in the aspects shown when you press, including the element for Elementalist and the extra aspects from repeat stars. Repeat stars do not rotate. Draining and Sundering, Unshakable and Brutal, Warcaller and Summoner, and Steadfast and Shielded never roll together. With rotation off, aspects roll at random when the boss appears.
 - **Repeat boss stars.** A boss shows one star for every time it has been defeated before, up to ten. Each star adds 20% health and 10% damage, and with Equipment 5 percentage points to the boss gear and gem drop chances. Each also adds one aspect to the base count, up to six total, subject to the enabled aspects and their exclusions. With the default base, bosses have two aspects at one star, three at two stars and six from five stars on.
-- **Boss damage board.** Tracks each player's boss damage and shows the results after the boss dies, with Player, Damage dealt and Damage taken columns. It stays for 30 seconds and closes with Escape or its Close button.
+- **Boss damage board.** Tracks each player's boss damage and shows the results after the boss dies, with Player, Damage dealt and Damage taken columns. It stays for 30 seconds and closes with Escape or its Close button. Turn off Show boss damage popup to hide it on your screen while the world still collects totals.
 - **Boss hints.** Traders and the forge give a hint about the next boss the world has not defeated.
 - **Boss loot for every player.** When a boss dies, every player within 50 m gets a full set of its drops.
 - **Boss health line.** A wide health bar with the numbers, the stars and a chip for each aspect.
@@ -305,6 +305,8 @@ Kill credit goes to every connected player who dealt damage, including damage ov
 
 Press F8 and open the Creatures page. Every setting row has a hover tip describing its effect. Each page is feature cards in two columns. A row marked More sits under that card's More fold. MeadWorks syncs settings. The host or an authorized admin can set each settings row to Admins or Everyone in game. Rows that control the world use a shared value under either permission. Display rows use each player’s own value under Everyone and the server value under Admins. The compendium key belongs to each player. Solo players can edit every row.
 
+Rows marked Everyone (personal) keep your own value on servers.
+
 | Id | Name | Default | Default permission | Page | What it does |
 | --- | --- | --- | --- | --- | --- |
 | creatures.elites | Elite creatures | On | Admins | Creatures / Elites | Some creatures spawn stronger, with elite levels and mutations. |
@@ -330,6 +332,7 @@ Press F8 and open the Creatures page. Every setting row has a hover tip describi
 | creatures.boss_altar_choice | Rotating altar aspects | On | Admins | Creatures / Bosses | Shows the next boss aspects and a countdown on the altar. The roll shifts every 15 seconds; summoning locks in the current roll. |
 | creatures.boss_repeat_stars | Repeat boss stars | On | Admins | Creatures / Bosses | A boss gains one star per prior defeat, up to ten. Each adds 20% health, 10% damage and one aspect, up to six aspects total. |
 | creatures.boss_damage_board | Boss damage board | Off | Admins | Creatures / Bosses | Tracks each player's boss damage and shows the results after the boss dies. |
+| creatures.boss_damage_popup | Show boss damage popup | On | Everyone (personal) | Creatures / Bosses (More) | Shows your boss damage window when the world runs the boss damage board. |
 | creatures.boss_hints | Boss hints | On | Everyone | HUD / World | Traders and the forge give a hint about the next boss the world has not defeated. On the HUD page. |
 | creatures.boss_loot_every_player | Boss loot for every player | On | Admins | Creatures / Bosses | When a boss dies, every player near enough gets a full set of its drops. |
 | creatures.horde_spawns | Horde spawns | Off | Admins | Creatures / Raids and hordes | Hostile creatures spawn in larger groups, and each one is weaker to match. |
