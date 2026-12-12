@@ -2,6 +2,8 @@
 
 Cheats for solo play and for players with permission in multiplayer. The World tab controls time, weather and raids for the world. Switch them on and off on the Cheats page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
+Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
+
 ![Player modes](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Cheats/01-player-modes.png)
 ![Safe stamina](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Cheats/02-safe-stamina.png)
 ![Cleanup options](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Cheats/03-cleanup-options.png)

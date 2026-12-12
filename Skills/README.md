@@ -2,6 +2,8 @@
 
 Forsaken powers can run passively and grow with every defeat of their boss. The inventory gains tabs for perks, catch records, achievements, trophies and texts. Settings are on the Skills page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
+Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
+
 ![Passive powers hud](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Skills/01-passive-powers-hud.png)
 ![Achievements](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Skills/02-achievements.png)
 ![Trophies](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Skills/03-trophies.png)

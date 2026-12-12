@@ -4,6 +4,8 @@ A suite of Valheim mods built on one shared Core. Every module has its own page 
 
 Version 1.3.0. Back up your worlds and characters before adding any mods, and report problems in Issues.
 
+Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
+
 ![HUD](assets/Core/01-hud-56px.png)
 
 ## Modules

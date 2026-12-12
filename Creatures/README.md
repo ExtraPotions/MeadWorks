@@ -2,6 +2,8 @@
 
 Elite creatures with mutations, boss aspects, new creatures for dungeons and biomes, hordes, and a creature compendium. Configure the module on the Creatures page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
+Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
+
 ![Boss altar](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Creatures/02-boss-altar.png)
 ![Compendium](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Creatures/03-compendium.png)
 ![Boss compendium](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Creatures/04-boss-compendium.png)

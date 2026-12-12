@@ -2,6 +2,8 @@
 
 Planting, harvesting and plant tuning for the cultivator. Configure the module on the Farming page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
+Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
+
 ![Wild plant menu](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Farming/01-wild-plant-menu.png)
 ![Planted regrowth timer](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Farming/02-planted-regrowth-timer.png)
 ![Farming settings](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Farming/03-farming-settings.png)

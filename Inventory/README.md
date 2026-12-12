@@ -2,6 +2,8 @@
 
 A larger inventory, a new inventory screen, chests that several players can use, and automatic pickup. Switch each part on or off on the Inventory page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
+Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
+
 ![The inventory screen with an open chest](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Inventory/01-layout3-open-chest.png)
 ![Container preview](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Inventory/02-container-preview.png)
 ![Character stats detail](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Inventory/03-character-stats.png)

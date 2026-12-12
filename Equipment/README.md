@@ -2,6 +2,8 @@
 
 New weapons, shields, trinkets, robes, wands and packs, item rarity with gems and rolled bonuses, a secondary move for every weapon, spells and summons. Switch each part on or off on the Equipment page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
+Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
+
 ![Compare tooltip](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Equipment/01-compare-tooltip.png)
 ![Legendary loot glow](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Equipment/02-legendary-loot-glow.png)
 ![Spellbook](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Equipment/03-spellbook.png)

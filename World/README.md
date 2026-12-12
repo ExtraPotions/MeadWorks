@@ -2,6 +2,8 @@
 
 Four seasons with changing landscapes and growth, biome weather and forecasts, flexible bed use, raid timing and server settings. Configure the module on the World page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
+Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
+
 ![Gentle rain](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/World/02-gentle-rain.png)
 ![Thunderstorm](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/World/03-thunderstorm.png)
 ![Spring](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/World/04-spring.png)
