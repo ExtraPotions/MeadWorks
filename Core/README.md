@@ -51,6 +51,7 @@ Press F8 to open the settings window. It has a General page, a HUD page, a Keys 
 - **Control names.** An icon-only control shows its name above it after half a second of hovering, or of gamepad focus on it. The name leaves the screen edges clear and never takes the click.
 - **Death card.** While you wait to respawn, a card shows what the death cost, where your grave is, what you kept and where you wake. **Recent hits** lists up to eight hits from that life, oldest first, including the killing blow when recorded. Each row shows the attacker or cause and, where available, the main damage type and the health lost. The list clears when you respawn. On a server without MeadWorks, your empty gravestone and its map pin go away once you have taken everything back.
 - **Dungeon arrivals.** Teleporting to a spot above, below or beside a dungeon's rooms takes you to that dungeon's entrance instead of its roof or the void.
+- **Dead objects.** When any mod destroys an object without telling the game, the game's cleanup fails on it every frame and far away objects stop unloading. Core takes such an object out of the game's list and names it once in the log.
 - **MeadWorks cursor.** A pointer in the MeadWorks style, drawn at the size you set.
 - **Loading screen.** Artwork from the installed game, with the world's or server's name, its day, the loading step and tips from Valheim and MeadWorks. No loading pictures are included in the mod. If the artwork is unavailable, the game's own loading screen stays visible.
 
