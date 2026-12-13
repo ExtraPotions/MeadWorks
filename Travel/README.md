@@ -18,15 +18,15 @@ The full map has a side panel, and the map fills the rest of the screen inside o
 - The panel has Pins, Places and Players tabs, a search box, ten kind cells in two rows of five (Home, Portals, Bosses, Dungeons, Camps, Resources, Graves, Vehicles, Players and My pins) with a count on each, jump buttons for Me, Home, Grave and the tracked pin, the pin list grouped by kind, and the options: Visible to other players, Shared map when a cartography table gave pins, Pin names and Pin size.
 - A cell shows or hides that kind. An off cell still counts its pins. Chartmaker dungeon entrances, camps and tar pits follow their own kinds. The All / n of m button shows all kinds, and a second press restores your previous selection.
 - Pins lists every kind. Places lists portals, dungeons, camps, vehicles and graves. Players lists who is on the map and says when nobody else is visible. The tracked pin is first in its group and gold. Each group counts every match and shows up to 20 pins with an overflow count. When the server runs MeadWorks Dungeons, a short reset countdown appears in the row for pins near supported entrances. The map shows one readable countdown per entrance and can place it on a merged count badge. Bloodtrail shows the seconds it has left.
-- A click on a row centers the map on that pin. A crossed-off pin is struck through. Jump to Me recenters on you. Home, Grave and Tracked center on that pin even if its kind is hidden. Hover over an unavailable jump to see why.
-- Double click places a pin and opens a small box for its name and icon. A click on a pin shows its name, position and distance, with Ping and Remove.
+- A click on a row centers the map on that pin. A crossed-off pin is struck through. Jump to Me recenters on you. Home goes to the bed you respawn at, or the nearest bed or home pin when none is set. Home, Grave and Tracked center on that pin even if its kind is hidden. Hover over an unavailable jump to see why.
+- Double click places a pin and opens a small box for its name and icon. A click on a pin shows its name, position and distance, with Ping and Remove. Ctrl+click crosses a pin off, or takes over a pin another player shared.
 - Edit on that card changes the name and icon of a pin you placed. Checked-off pins stay checked off, and a shared pin keeps its owner. Cancel leaves the pin as it was.
 - Undo brings back the last pin removed from the card or with right click. Only the latest removal is kept, and it lasts until you leave the world.
 - Track marks one pin. It is drawn in gold, slightly larger, on the map, the minimap and the compass. Pin names stay inside the full map and clear of cards and strips. While a tracked pin is off the minimap it sits on the rim in gold. Track again, or Stop tracking, clears it. The last grave is unchanged.
 - Map pin travel is off by default. Turn it on to give players **Go here** on visible pin cards. The trip checks the world's portal rules, including boss fights that block portals, carried items and whether you are on a ship or cart. Inventory's Portals take all items can override the world's cargo restriction. It uses the game's teleport loading and floor checks.
 - With Map pin travel off and Cheats loaded, an eligible player can use the Cheats **Go here** action and then **Return** in the Cheats window’s Player tab. The return point lasts for the current world session.
 - The legend, cursor biome and position, and scale are at the lower left. Equipment's Wisplight trail appears as dots that fade over the same 60 seconds as the world motes. The map keeps its zoom buttons and input hints.
-- Pin and portal names use Valheim’s text filter in the lists and in search. The game's own clicks and keys work as before.
+- Pin and portal names use Valheim’s text filter in the lists and in search. The game's other clicks and keys work as before.
 
 ### Fewer pins when zoomed out
 Your ordinary pins hide once the map is zoomed out past a point you set, so a map full of pins stays readable. Pins you have crossed off always stay. The pin you are placing, naming or picking from the list stays in sight.
@@ -88,6 +88,7 @@ Travel binds no keys of its own.
 | --- | --- |
 | Double click on the map | Places a pin and opens its name and icon box. |
 | Click a pin | Shows its name, position and distance, with Ping, Remove, Edit, Track and Undo. |
+| Ctrl+click a pin | Crosses the pin off, or brings it back. |
 | Click a row in the pin list | Centers the map on that pin. |
 | Click a kind cell | Shows or hides that kind of pin. |
 | Step into a portal | Opens the map with a mark on each portal open to you. |
