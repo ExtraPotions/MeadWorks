@@ -162,7 +162,7 @@ The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, 
 - **Raid banner.** A raid shows its name and the time left under the compass.
 
 ### Smoother play on servers
-Distant player cloth is always reduced: MeadWorks reduces cloth simulation and offscreen animation for distant, idle players. Player limit starts at 10 and can be raised to 64 on Steam after restarting the world. Crossplay keeps its native limit of 10.
+Distant player cloth is always reduced: MeadWorks reduces cloth simulation and offscreen animation for distant, idle players. MeadWorks leaves the player limit to the game (10); a mod that raises it keeps its own number.
 
 These Advanced settings are off unless noted.
 
@@ -260,7 +260,6 @@ Rows marked Everyone (personal) keep your own value on servers.
 | world.sleep_while_wet | Sleep while wet | Off | Admins | World / Sleep and beds | A bed accepts a Wet player. Off keeps the game's refusal. |
 | world.sleep_near_enemies | Sleep near enemies | Off | Admins | World / Sleep and beds | A bed accepts a player with enemies nearby. Off keeps the game's refusal. |
 | world.claim_beds_without_roof | Claim beds without a roof | On | Admins | World / Sleep and beds (More) | Claiming a bed sets your spawn point without shelter, while sleeping still needs shelter. Under More. |
-| world.player_cap | Player limit | 10 | Admins only | World / Performance | Maximum players after the next world start, from 1 to 64 (crossplay keeps its native limit of 10). Left at 10, a limit set by another mod, such as ValheimPlus, applies. |
 | world.disconnected_ownership | Release objects of disconnected players | On | Admins only | World / Performance (More) | When a player leaves, the creatures, boats, carts and open chests their game was running are freed at once. Under More. |
 | world.zone_residency | Keep recent terrain loaded | Off | Everyone | World / Performance (More) | Keeps terrain from up to four long visits or recent deaths loaded briefly while pieces and creatures still unload at their usual range. Under More. |
 | world.arrival_scene_budget | Arrival object budget (ms) | Native (0) | Everyone | World / Performance (More) | Targets this many milliseconds of object creation per scene update during loading screens and teleports (0 to 8; 0 keeps the native schedule). Under More. |
