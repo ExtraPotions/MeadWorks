@@ -175,6 +175,8 @@ Crafting search, batch and tabs, Hammer sort, Auto doors, Auto door range, and B
 - Stations that are not loaded cannot be switched from the Automation list.
 - A craft or build that would take materials from chests is refused, with nothing taken, while your character cannot keep a refund.
 - A station puts its output into a chest only when one chest has room for the whole batch.
+- On a dedicated server or as a guest, mods that take materials straight from chests change only your game's copy of a shared chest: the craft or the fuel is real and the server's chest keeps the materials. Leave these off there: ValheimPlus `enabled` under `[CraftFromChest]` and `autoFuel` in its station sections (Smelter, Furnace, Kiln and the others), and AzuCraftyBoxes `Mod Enabled`. Use nearby chests and Feed from chests do the same through the server.
+- With ValheimPlus `autoDeposit` on, a station's output is dropped beside the station when the chest is a shared one and your game runs the station. Store station output in chests puts it into shared chests.
 - Shared chests and chest preferences are set in Inventory. Without Inventory installed, saved exclusions still apply.
 
 ## Compatibility
