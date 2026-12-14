@@ -86,6 +86,8 @@ PACK, COINS and KEY RING sit on the Character tab of the equipment window. Ammo 
 | --- | --- |
 | Shift+V | Turns auto pickup on and off. |
 | Ctrl+Q | Puts what you carry into nearby chests that already hold the same item. |
+| Unbound | Take all and Put all use the open chest's buttons. Restock uses the bag's button, and Sort opens the bag's sort menu. |
+| Unbound | Previous chest and Next chest use the chest header arrows. They wrap through accessible storage chests within Chest range. |
 | Ctrl and click | With Safe item move on, drops the item you click out of the inventory. |
 | Alt+Z, Alt+X, Alt+C | Uses Mead 1, 2 and 3. |
 | Alt+1, Alt+2, Alt+3 | Uses Ammo 1, 2 and 3. |
@@ -128,6 +130,12 @@ Rows marked Everyone (personal) keep your own value on servers.
 | inventory.trash_confirm | Confirm trash | On | Everyone | Inventory / Pickup and moving | Asks before the trash destroys an item. Off destroys a dropped item at once. |
 | inventory.trash_key | Trash key | Delete | Everyone | Keys / Inventory (More) | Trashes the dragged item or the stack under the pointer in the bag or chest. Unlock a bag cell before trashing its item. Under More. |
 | inventory.store_key | Store nearby | Ctrl+Q | Everyone | Keys / Inventory | Puts what you carry into nearby chests that already hold the same item. Worn and hotbar items stay with you. |
+| inventory.take_all_key | Take all | None | Everyone | Keys / Inventory (More) | Uses Take all in the open chest. |
+| inventory.put_all_key | Put all | None | Everyone | Keys / Inventory (More) | Uses Put all in the open chest. |
+| inventory.restock_key | Restock | None | Everyone | Keys / Inventory (More) | Uses Restock in the bag. |
+| inventory.sort_key | Sort | None | Everyone | Keys / Inventory (More) | Opens the bag's Sort menu. |
+| inventory.previous_chest_key | Previous chest | None | Everyone | Keys / Inventory (More) | Opens the previous accessible storage chest within Chest range. |
+| inventory.next_chest_key | Next chest | None | Everyone | Keys / Inventory (More) | Opens the next accessible storage chest within Chest range. |
 | inventory.pickup | Auto pickup | On | Everyone | Inventory / Pickup and moving | Loose items near you glide to you and are picked up when they fit in your inventory. |
 | inventory.pickup_radius | Pickup radius | 4 | Admins | Inventory / Pickup and moving (More) | How near a loose item must be to be picked up, in meters (1 to 10). |
 | inventory.pickup_budget | Pickups per frame | 8 | Admins | Inventory / Pickup and moving (More) | The most items taken in one frame (1 to 20). Under More. |

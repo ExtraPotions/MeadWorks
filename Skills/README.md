@@ -72,6 +72,7 @@ Catch up starts on. When a skill falls below its highest recorded whole level, i
 ### Fishing
 
 - **Bite and tension.** A valid bite with the right bait shows **Bite**. Once a fish is hooked, the pickup feed shows tension in 20-point steps. Reeling raises tension faster while the fish fights or the line snags on terrain. Higher-quality fish build tension faster under strain, and Fishing skill slows it. Release reel to lower tension, or reposition if you see **Snag**. At 100% tension the fish escapes. Bite, Snag and tension prompts use Core's **Pickups and skill gains** setting.
+- **Sooner bites.** A fish in reach of a float that carries bait it takes waits half as long before it looks at the floats again, so it notices yours in about half the usual time. The chance that it picks the float, the hook, the fight, stamina and the catch are the game's own. The moment a pull would hook the fish, the player holding the rod hears a short click, wherever the float is. The click is the same every time. With World's Fishing Wind the two multiply: a quarter of the usual wait. With Equipment, a float that Tidecaller's Cast has attuned counts over its wider reach and with any bait the fish knows, exactly where the fish may pick it. The speed-up runs on the game that moves the fish, so a fish another player's game moves follows that player's setting.
 - **Catch log.** The inventory tab shows how many fish of each kind you have landed and the highest quality caught, saved per character. A fish counts when it enters your bag. If your bag was full when you reeled it in, you have 30 seconds to free space and pick that fish up.
 
 ### Progressive powers
@@ -105,6 +106,7 @@ Press F8 and open the Skills page. Every setting row has a hover tip describing 
 | skills.reset_progression | Reset progression | Reset | Solo, host or admin | Skills / Powers | Clears this character's boss mastery, attunement and kill receipts after you confirm. Solo players, hosts and admins can use it. |
 | skills.hud_powers | Passive powers HUD | On | Everyone | HUD / HUD | Lists your passive powers among your effects on the HUD. On the HUD page. |
 | skills.catch_up | Catch up | On | Admins | Skills / Skills | A skill below its highest level trains twice as fast until it is back there. Death still takes the game's own share. |
+| skills.fish_bite | Fish bite sooner | On | Admins | Skills / Skills | A fish near a float with bait it takes notices it in about half the time, and a short sound plays when one bites. The hook chance, the fight and the catch stay the game's own. |
 | skills.progressive_powers | Progressive powers | On | Admins | Skills / Powers | A Forsaken power grows with every boss defeated beyond the one that grants it. |
 | skills.progressive_effect | Effect per boss, % | 10 | Admins | Skills / Powers (More) | How much stronger a power's effect gets for each further boss, in percent (0 to 50). Under More. |
 | skills.progressive_duration | Duration per boss, % | 10 | Admins | Skills / Powers (More) | How much longer a power lasts for each further boss, in percent (0 to 50). Under More. |

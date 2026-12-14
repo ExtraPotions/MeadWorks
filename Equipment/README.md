@@ -18,25 +18,26 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Hand choices.** Bag right-click, use and hotbar equip keep the native hand rules. A shield replaces the left-hand item and keeps a one-handed main weapon or torch. Bows and two-handed weapons clear both old hands; hammers and pickaxes keep their native hand restrictions. The fist-weapon shield setting keeps its existing exception.
 - **Saved hands.** Dual-wield pairs retain their hand across reloads, sheathing and automatic grave recovery. Ordinary equip actions ignore old hand marks. Death still follows the world's and Inventory's item-retention rules. Manually unequipping an item clears its hand choice. Native controls are unchanged.
 - **Shields with fist weapons.** A shield can be held together with a fist weapon.
-- **Secondary attacks.** A weapon that has no secondary attack borrows one from a similar weapon, for example clubs from maces. With Secondary moves on, Cleaving Arc and Flurry replace their native secondaries. Secondary attack stamina scales most secondary costs. Flurry spends the stamina of one primary swing per strike. Secondary cooldown scales the wait between secondary attacks.
+- **Adrenaline holds in a fight.** For 10 seconds after you hit an enemy, or after one hits you, adrenaline does not fade with time. Blocked hits and perfect dodges count, and so does a fight with another player while PvP is on. A hit the game refuses does not count. Missed swings and hits you do not block still cost adrenaline, and every gain is unchanged. Tamed animals, friends, trees and rocks do not count as a fight.
+- **Secondary attacks.** A weapon that has no secondary attack borrows one from a similar weapon, for example clubs from maces. With Secondary moves on, the opening hit keeps its native reach or extends it. Secondary attack stamina scales most secondary costs. Flurry spends the stamina of one primary swing per strike. Secondary cooldown scales the wait between secondary attacks.
 - **Secondary moves.** Every weapon family has its own move on the secondary attack, with a cooldown. While the move cools down, its key chip beside the weapon name dims and shows the seconds left. No key changes: the move is on the secondary attack.
 
 | Weapon | Move | Cooldown | What it does |
 | --- | --- | --- | --- |
-| Knife | Shadow Lunge | 3 s | A 6 m dash to the crosshair. The first enemy takes double damage. |
-| Sword | Skyward Thrust | 5 s | A rising thrust that throws the first enemy within 3 m into the air for about a second. It cannot act, and your next hit on it deals 1.5 times damage. Heavy enemies and bosses are staggered instead. |
-| Axe | Cleaving Arc | 5 s | One wide horizontal swing hits every enemy once in a 240° arc within 4 m, for 85% primary damage and 2× stagger. |
-| Mace | Launch Slam | 6 s | The first enemy within 2 m takes 1.5 times blunt damage, is staggered and pushed back. |
+| Knife | Shadow Lunge | 3 s | Dash up to 6 m toward the crosshair. The first enemy hit takes full secondary damage (3×). |
+| Sword | Skyward Thrust | 5 s | A full-strength thrust (3×) reaches at least 3 m and launches the first enemy hit for about a second. It cannot act, and your next hit on it deals 1.5 times damage. Heavy enemies and bosses are staggered instead. |
+| Axe | Cleaving Arc | 5 s | Hit once per enemy in a 240° arc within 4 m. The first foe takes full secondary damage (1.5×), and the others take 85% primary damage. The arc doubles primary stagger. |
+| Mace and club | Launch Slam | 6 s | Full secondary damage (2.5×) and stagger (2×) at a reach of at least 2.5 m. The first enemy hit is staggered and pushed back. |
 | Spear | Skewer Throw | 5 s | A thrown spear that pierces up to 3 enemies. |
-| Atgeir | Whirling Sweep | 6 s | Three sweeps around you, each at 0.6 damage. |
-| Greatsword | Sundering Cleave | 7 s | A 4 m half-circle at 1.5 times damage. A hit enemy takes 20% more damage for 5 s. |
-| Battleaxe | Savage Rend | 7 s | The first enemy within 2 m takes normal damage, then bleeds for five seconds. |
-| Sledge | Earth Tremor | 8 s | Three rings of shock out to 7 m. Hit enemies are staggered. |
+| Atgeir | Whirling Sweep | 6 s | The normal sweep followed by two more within 3.5 m at 40% damage each. The last sweep knocks enemies back. |
+| Greatsword | Sundering Cleave | 7 s | The normal secondary damage in a 180° sweep within 4 m. The enemy straight ahead takes all of it, and others share the way the game's wide swings do. Enemies hit take 20% more damage for 5 s. |
+| Battleaxe | Savage Rend | 7 s | A 60° swing at triple secondary damage. Enemies hit bleed for 40% of the damage dealt over 5 s. |
+| Sledge | Earth Tremor | 8 s | A slam at 120% normal damage, followed by two shock rings out to 7 m. Each enemy can be hit once and staggers if the hit deals damage. |
 | Bow | Volley | 6 s | Fires up to three equipped arrows at full draw in a tight horizontal fan. Uses one draw's stamina and one arrow per shot. |
 | Crossbow | Bolt Breach | 6 s | The next bolt from a loaded crossbow pierces 2 enemies and staggers them. |
 | Staff | Arcane Surge | 6 s | For 3 s attacks cost no eitr. It covers Dundr. Wands are excluded. |
 | Unarmed (bare hands) | Iron Kick | 4 s | A kick with twice the push, staggering the enemy. |
-| Claws and fist weapons | Flurry | 4 s | Three quick strikes at one enemy in front within 2 m, each for 60% weapon damage. The third staggers. Each costs one primary swing's stamina, and the flurry stops if you run out. |
+| Claws and fist weapons | Flurry | 4 s | Three quick strikes at one enemy in front within 2 m, the first at full damage and the next two at 40%. The first builds full secondary stagger. The third staggers. Each costs one primary swing's stamina, and the flurry stops if you run out or the enemy is out of reach. |
 | Pickaxe | Fault Strike | 6 s, shorter with Pickaxes skill | The pickaxe swing at twice the stamina and durability, then a 5 m crack in the ground that damages enemies, rocks, ore and trees along it for 1.5 s. It never hits players, tamed animals or anything you or anyone built. |
 
 Moves hit enemies you can see, never through terrain or walls, and only hit another player when both are in PvP. Both players need Equipment for the moves to act. With Secondary moves off, secondaries keep the game's own behavior with the name Secondary Strike.
@@ -48,6 +49,8 @@ Moves hit enemies you can see, never through terrain or walls, and only hit anot
 
 ### Gear
 
+- **Great drop alerts.** Hear one quiet chime through the game's effects volume when fresh Legendary, Mythic or Ascendant loot drops within 24 meters. The switch is on by default under HUD → World and also turns Travel's temporary loot stars on or off. Only loose loot triggers the alert. Gear inside a chest must fall to the ground, for example when the chest breaks.
+- **Gear titles.** On item and comparison cards, the first socketed gem with a matching effect can give Legendary gear a title such as Coalwake Iron Sword. Mythic and Ascendant weapons, shields, armor and capes have names from their gear family. The line below shows the tier and the item's own name. Use that name to find it in search, recipes and the Compendium.
 - **Gear as a crafting material.** Weapon conversions, Wisplight kinds and other recipes that use gear follow the same rule. They use plain pieces from your bag, then eligible nearby chests. Quality-only pieces pay next, from your bag before chests. Gear with enchantments pays last and comes from your bag. The result keeps the best donor’s compatible rarity, sockets, gems, inscriptions, quality and crafter and starts at full durability. A quality-only donor leaves the new item’s own rarity roll in place. Gems that cannot carry over go back to your bag, and the craft stops if they cannot fit. Both crafting windows warn you before the craft, and worn gear stays in place.
 - **Signatures.** Item and comparison cards show the signature for each of the 58 gear entries. Open Compendium → Signatures for the item's conditions, numbers, and shared caps. Signatures on the Augur robes require all three pieces. The Thornfell Claymore counts toward the Troll leather set, and the Longbarrow Greatsword stays with you through death.
 - **Weapon signatures.** Deepvein Pick digs twice as deep in soil with the usual pickaxe swing cost. Mirelight Focus applies Wet to wand and staff hits that carry no other status effect. Rivetspitter fires half-damage rivets when you run out of bolts. Needlefall loads up to two bolts in one reload that takes twice as long. Swapping away clears its loaded state, and unfired bolts stay in your bag. Gravewind Halberd's thrust pulls a light foe toward you instead of pushing it away: about 1 m on a Greydwarf or Draugr, more with Polearms skill, and never past you. Bosses and heavy creatures do not move, and its sweep pushes as usual.
@@ -154,6 +157,7 @@ Press F8 and open the Equipment page. Every setting row has a hover tip describi
 | equipment.bomb_preset | Bomb preset | Vanilla | Admins | Equipment / Combat (More) | Balanced makes bombs cheaper to throw, with a faster, straighter throw and a wider blast. Hardcore does the opposite. Under More. |
 | equipment.attack_overrides_data | Attack overrides data (synced) | empty | Admins | Equipment / Combat (More), edited in its window | The attack changes the server sends to its players. The server fills it in; leave it as it is. Under More. |
 | equipment.special_arrows | Special arrows | On | Admins | Equipment / Combat | Adds sixteen special arrows and sixteen special bolts with combat and utility effects. |
+| equipment.adrenaline_hold | Adrenaline holds in a fight | On | Admins | Equipment / Combat | Adrenaline does not fade for 10 seconds after you hit an enemy or one hits you, even if you block or dodge. A missed swing or an unblocked hit still costs adrenaline. |
 | equipment.summon_preset | Summon preset | Vanilla | Admins | Equipment / Magic (More) | Balanced gives summons more levels, time, numbers, damage and a shield. Hardcore gives fewer levels, less time and fewer summons. Under More. |
 | equipment.summon_quality | Summon quality | 0 | Admins | Equipment / Magic (More) | Extra levels for summoned creatures, on top of the preset. Summons never go above level 6 (0 to 3). Listed under More only while one of these rows is off its default. |
 | equipment.summon_lifetime | Summon lifetime % | 100 | Admins | Equipment / Magic (More) | How long summons last and how far they may stray from you, in percent of the preset (25 to 400). Hardcore caps lifetime at five minutes. Listed under More only while one of these rows is off its default. |
@@ -181,6 +185,7 @@ Press F8 and open the Equipment page. Every setting row has a hover tip describi
 | equipment.rarity_endgame_drop_chance | End-game boss drop chance % | 100 | Admins | Equipment / Rarity and loot (More) | The chance that an end-game boss drops an Ascendant piece, in percent. Under More. |
 | equipment.rarity_endgame_bosses | End-game bosses | Fader, FrozenKing, FrozenKing_p3 | Admins | Equipment / Rarity and loot (More) | The bosses that count as end-game, as a list of their names with commas between them. The Frozen King rolls on its final phase only. Under More. |
 | equipment.rarity_frames | Rarity frames | On | Everyone | General / Game windows | Item slots show a frame in the color of the item's rarity. On the General page. |
+| equipment.great_drop_alerts | Great drop alerts | On | Everyone | HUD / World | Plays a quiet chime when Legendary or better loot drops nearby. Travel also marks the spot with a temporary star. |
 | equipment.loot_glow | Loot glow | On | Everyone | HUD / World | Dropped gear with a rarity glows softly on the ground. Rare and better drops stand under a pillar of light. On the HUD page. |
 | equipment.bonuses | Bonuses | On | Admins | Equipment / Gems and bonuses | Gear rolls bonuses with rarity, including MeadWorks equipment. Weapons, armor, shields, bows, capes, packs, trinkets and tools qualify, and each class rolls from its own pool. |
 | equipment.sockets | Gems | On | Admins | Equipment / Gems and bonuses | Rarity gear has sockets. Gems can be returned or fused at a station. |

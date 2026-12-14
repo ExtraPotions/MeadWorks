@@ -27,6 +27,7 @@ The full map has a side panel, and the map fills the rest of the screen inside o
 - With Map pin travel off and Cheats loaded, an eligible player can use the Cheats **Go here** action and then **Return** in the Cheats window’s Player tab. The return point lasts for the current world session.
 - The legend, cursor biome and position, and scale are at the lower left. Equipment's Wisplight trail appears as dots that fade over the same 60 seconds as the world motes. The map keeps its zoom buttons and input hints.
 - Pin and portal names use Valheim’s text filter in the lists and in search. The game's other clicks and keys work as before.
+- With Equipment's Great drop alerts on, fresh Legendary or better loot leaves a star in its rarity color on your map and minimap, with either full map style. The star disappears when the loot is picked up or despawns, or after ten minutes. These stars are private, last only in the current session, and leave ordinary pin clicks available.
 
 ### Fewer pins when zoomed out
 Your ordinary pins hide once the map is zoomed out past a point you set, so a map full of pins stays readable. Pins you have crossed off always stay. The pin you are placing, naming or picking from the list stays in sight.
@@ -81,11 +82,22 @@ Skipping the fade also requires five seconds of uninterrupted residence in the d
 
 Portal effects starts at 50% and scales fire, light, hum and swirl. At 0% those effects are off. At 100% they are at the game’s usual strength.
 
+### Pets and carts through portals
+With **Bring pets and carts** on, the tamed animals that follow you and the cart you pull arrive beside you after a portal trip. You go first. Once you stand at the exit and it has loaded, the game that owns the world moves each of them once, to a spot that was checked first: your own game when you play alone or host, the server otherwise. It works with the game's own portals, the portal map and quick portals, between far portals and between portals in the same area. Dying, beds and admin teleports bring nothing.
+
+- **Servers without MeadWorks.** On a server without MeadWorks, or without its Travel module, nothing there can move them safely. Pets and the cart stay at the portal you left, exactly as in the plain game, and a loaded cart never stops your trip there.
+- **Animals.** An animal comes when it is tamed, follows you, and is within 10 meters of you in any direction as you step in. It arrives on ground that holds still at your level, with room for its whole body, still following, with its health, name, level, hunger and saddle. An animal somebody rides, one that follows nobody or another player, and summons the world does not keep stay as the game has them.
+- **Cart.** Only the cart hitched to you comes. Its load follows the rule of your bag: if the world or that portal refuses an item in it, or its chest is open, you get the game's own message that you cannot teleport and nobody goes. The game unhitches it as you step in, as always. It arrives upright with its handles at you, on level ground under its whole body, clear of anything built, and is hitched to you again when the game allows it there.
+- **When something stays.** When there is no good spot at the exit, the animal or the cart stays at the portal you left and one short message says so. The same goes for an animal somebody mounted, and a cart whose chest was opened or that was hitched by someone else, while you were on the way.
+- **Nothing moves before you arrive.** A crash, a lost connection, death, another portal, logging out or switching this off on the way leaves everything at the portal you left. Once moved, each one stands at its checked spot and the world saves it there.
+- **Other players.** An animal that another player's game is running comes too when that player has MeadWorks Travel: their game hands it over with everything it last wrote, so no feeding, name or health is lost. An animal or a cart run by a player without it stays, and so do animals another game runs while two players online share your character's name. A cart you pulled comes the same way when a player near the portal you left has taken over running it, unless they have opened its chest or hitched it.
+- Wards, boss fights and worlds without portals stop the trip as they always do. Players can switch this off for themselves, and an admin can lock it for everyone.
+
 ### Keys and clicks
-Travel binds no keys of its own.
 
 | Input | What it does |
 | --- | --- |
+| Ping crosshair (unbound) | Sends the game's ping at the first thing you aim at within 200 meters, up to once a second. With the map disabled, the game shows nearby pings in the world. |
 | Double click on the map | Places a pin and opens its name and icon box. |
 | Click a pin | Shows its name, position and distance, with Ping, Remove, Edit, Track and Undo. |
 | Ctrl+click a pin | Crosses the pin off, or brings it back. |
@@ -101,11 +113,13 @@ Press F8 and open the Travel page. Every setting row has a hover tip describing 
 
 | Id | Name | Default | Default permission | Page | What it does |
 | --- | --- | --- | --- | --- | --- |
+| travel.crosshair_ping_key | Ping crosshair | None | Everyone | Keys / Travel | Sends the game's ping at the spot under the crosshair, within 200 meters. |
 | travel.portal_travel | Portal travel | Pick on map | Admins | Travel / Portals | Pick on map: stepping into a portal opens the map and you choose where to go among the portals open to you. Tag pairing: base-game portals, linked two by two through matching tags. |
 | travel.portal_management | Portal management |  | Host or admins | Travel / Portals | Opens Manage to search portals and change access or ownership. |
 | travel.quick_portals | Quick portals | On | Everyone | Travel / Portals | Scales portal waits with distance and keeps the game's loading checks. Skipping the black screen needs a fully loaded destination and five seconds in its reference zone. |
 | travel.portal_shortest_wait | Shortest portal wait | 0.5 | Everyone | Travel / Portals | Minimum wait, or minimum hold after placement on loading trips (0.1 to 8 seconds, capped at the native hold). Loading can take longer. |
 | travel.portal_far_range | Far portal range | 10,000 | Everyone | Travel / Portals | The distance in meters at which the game's full wait applies (100 to 20,000). |
+| travel.portal_companions | Bring pets and carts | On | Everyone | Travel / Portals (More) | Tamed animals following you within 10 meters and the cart you pull arrive beside you after a portal trip. On a server without MeadWorks Travel they stay behind, as in the plain game. Under More. |
 | travel.portal_effects | Portal effects | 50% | Everyone | HUD / World | Scales portal fire, light, hum and swirl from 0% (off) to 100% (the game's normal effects), in steps of 5%. On the HUD page. |
 | travel.ship_gates | Ship gates | Off | Admins | Travel / Ships and roads | Allows a stopped ship and its hold to cross between paired gates. |
 | travel.ship_gate_crossing | Ship gate crossing |  | Host and joined MeadWorks players | Travel / Ships and roads | Opens the crossing confirmation at a paired gate. On a remote server, stand ashore near the stopped ship. |
@@ -133,6 +147,8 @@ The kind cells on the full map choose which pins show (Home, Portals, Bosses, Du
 - The portal picker is used with the mouse.
 - Ownership follows the account as the server sees it. An account that plays the same world once over Steam and once over crossplay, or hosts it and later joins it on a dedicated server through crossplay, may be seen as two owners.
 - Transport markers are remembered for the current world only. A boat or cart you have not built, sailed or pulled is not marked.
+- Pets and the cart arrive a moment after you: about a second alone, a little longer on a server. If you walk more than 6 meters from the exit before it has loaded, they stay at the portal you left.
+- Pets and the cart stay behind on a server without MeadWorks Travel, and so does an animal or a cart that the game of a player without it is running.
 
 ## Compatibility
 

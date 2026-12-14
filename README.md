@@ -2,7 +2,7 @@
 
 A suite of Valheim mods built on one shared Core. Every module has its own page in the MeadWorks menu (F8), and its settings are on that page.
 
-Version 1.4.0. Back up your worlds and characters before adding any mods, and report problems in Issues.
+Version 1.5.0. Back up your worlds and characters before adding any mods, and report problems in Issues.
 
 Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
 
@@ -16,13 +16,13 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 | **Equipment** | 23 weapons, ward shields, wands, spells, robes, trinkets, utility belts and packs; dual wield and secondary moves; 58 pieces with their own signature effect and ten pairings; rarity, 122 bonuses, gems and sockets, enchanting; loot glow and biome chest loot | Everyone |
 | **Creatures** | Tougher elites with 131 mutations, 13 new creatures, bosses with rotating aspects and shared loot, hordes, nameplates and damage numbers | Everyone |
 | **Inventory** | The inventory screen, bigger bags and stacks, worn backpacks, food, mead and ammo slots, two trinkets, COINS and KEY RING, shared chests with restock and sort, auto pickup, keep-on-death choices, grave recovery | Everyone |
-| **World** | Four seasons, 34 biome weather effects with forecasts, sleep without moving spawn, status timers kept across logout | Everyone |
+| **World** | Four seasons, 34 biome weather effects with forecasts, storms that build up and show where lightning strikes, echo in rooms and caves, sleep without moving spawn, status timers kept across logout | Everyone |
 | **Crafting** | Craft, build and repair from nearby chests, search, favorites and queues, recycling and enchanting, build camera, station automation, shelter and doors | Each player |
 | **Farming** | Grid planting up to 10 by 10, wild plants, area harvest, growth timers, giant crops, hoe brush | Each player |
 | **Skills** | Passive powers and mastery, achievements, trophies and texts, skill gain feed, food slots and vitals tuning | Each player |
 | **Cheats** | Solo, host and admin tools: spawning, heal and repair, god, ghost, fly, free building; safe stamina and loot multiplier; cheats affect only the player who turns them on | Each player |
-| **Dungeons** | Burial chambers and sunken crypts reset with larger layouts and an entrance countdown; loot chest refill; camp and dungeon respawn | Server |
-| **Travel** | Full map with a side panel, pin search, filters and groups; portal destinations and access; owned beds, parked boats and carts | Each player |
+| **Dungeons** | Dungeons reset with larger layouts and an entrance countdown, and what was left inside is cleared; loot chest refill; camp and dungeon respawn | Server |
+| **Travel** | Full map with a side panel, pin search, filters and groups; portal destinations and access; pets and carts come along through portals; owned beds, parked boats and carts | Each player |
 
 Everyone means the server and every player. Each-player mods also go on the server so the admin's settings and permissions apply. Server means the dedicated server, or the host's game.
 

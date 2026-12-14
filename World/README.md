@@ -70,8 +70,12 @@ On a server, the chosen preset's content is synced to every client and replaces 
 
 The current season display is a text line. PNG files beside a preset are not loaded. Presets customize colors and rates, without replacing terrain or foliage textures. When a supported HUD or minimap mod controls the season display area, it keeps that space. Seasonal effects continue.
 
+### Room sound
+
+Rooms, halls, and caves have a slight echo. Walls soften nearby sounds, such as a crackling fire on the other side. Room sound is on by default and affects only what you hear.
+
 ### Weather
-Weather effects adds the MeadWorks weather on top of the game's own, with a warning before severe weather. Weather frequency defaults to 0.5, leaving about 20 minutes of normal weather between events. Configs still at the old 1.0 default move to 0.5 once; edited values stay. Events use a 10-minute base length, with each weather's existing proportion preserved (8 to 16 minutes); Fimbulwinter remains permanent background weather. Each weather has its own look using the game's particles, fog, lighting, wind or aurora, blended in and out with the game's environment transitions and restricted to its biomes. Hailstorm, Monsoon, Thunderstorm, Bog Surge, Rogue Swell and Leech Rain make you Wet outdoors; the other weathers leave the biome's own wetness, and windy weathers raise the wind.
+Weather effects adds the MeadWorks weather on top of the game's own, with a warning before severe weather. Weather frequency defaults to 0.5, leaving about 20 minutes of normal weather between events. Configs still at the old 1.0 default move to 0.5 once; edited values stay. Events use a 10-minute base length, with each weather's existing proportion preserved (8 to 16 minutes); Fimbulwinter remains permanent background weather. Weather builds up and clears over about a minute at each end, with shorter stages for shorter events. The game's sky, fog, lighting, wind, and particles show each stage. The full stage is when bonuses, penalties, and storm strikes apply. Hailstorm, Monsoon, Thunderstorm, Bog Surge, Rogue Swell, and Leech Rain make you Wet outdoors during the full stage.
 
 The host or dedicated server rolls a separate schedule for each biome occupied by connected players, including players whose position is private on the map. Players in the same biome share its weather; players in different biomes can have different weather. Reconnecting keeps the biome's current weather and forecast. Empty biomes do not roll new weather. The game's own per-biome environments and regional overrides still apply.
 
@@ -91,7 +95,9 @@ While a MeadWorks weather is on where you stand, a panel left of the minimap sho
 - **Dead Calm** halves the sail force of ships under sail; rowing is unchanged.
 - **Gale** slows you by 10% and gives ships under sail 25% more sail force.
 
-Weather effects are limited to the listed biomes. Damage ticks apply outdoors without shelter; armor and resistances still apply. Severe weather gives three minutes of warning. A nearby boss fight blocks severe weather only in that biome, including an ocean squall along that coast. Fimbulwinter is the Deep North's background weather when no other local MeadWorks weather is active. Where a weather eases cold one step, the host decides that ease from the weather it scheduled, and joined clients use the host's decision. On a server without MeadWorks, cold stays the game's own. On a server that does not run MeadWorks: World, the forecast shows the game's own weather and Fimbulwinter does not affect players.
+Weather effects are limited to the listed biomes. Weather damage applies outdoors without shelter. Armor and resistances still apply. Severe weather gives three minutes of warning. A nearby boss fight blocks severe weather only in that biome, including an ocean squall along that coast. Fimbulwinter is the Deep North's background weather when no other local MeadWorks weather is active. Where a weather eases cold one step, the host decides that ease from the weather it scheduled, and joined clients use the host's decision. On a server without MeadWorks, cold stays the game's own. On a server that does not run MeadWorks: World, the forecast shows the game's own weather and Fimbulwinter does not affect players.
+
+Thunderstorm, Arcmist, and Squall mark the ground about 1.5 seconds before a bolt lands. Leave the ring to dodge it. Over water the ring lies on the surface. Players at the helm are spared. Strikes keep clear of player-built pieces, wards, bases, dungeons, and tamed animals. The bolt can only hurt players. Valheim's Reduce Flashing Lights setting keeps the warning ring and thunder and hides the bolt.
 
 The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, Dry Spell, Sea Fog, Harvest Moon, Alpenglow, Starfall and Pollen Haze.
 
@@ -113,12 +119,12 @@ The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, 
 | Hoarfrost Fog | Deep North, Mountain | Cold outdoors, dense fog: enemies cannot see you beyond 20 m. |
 | Glimmerfrost | Deep North, Mountain | Stamina regeneration +10%, movement noise +15%. |
 | Morning Dew | Meadows | Crops grow and picked wild plants regrow 10% faster, movement noise -10%. |
-| Thunderstorm | Meadows, Black Forest, Swamp | 13 lightning damage every 20 s. Wet adds only the game's own lightning weakness. |
+| Thunderstorm | Meadows, Black Forest, Swamp | 13 lightning damage per strike. Wet adds the game's own lightning weakness. |
 | Gloomfall | Black Forest | Dark forest fog: enemies cannot see you beyond 35 m. |
 | Bog Surge | Swamp | Move speed -15%. |
 | Rimesleet | Mountain | Cold outdoors and Freezing at night. |
 | Prairie Fire | Plains | 3 fire damage every 3 s. |
-| Arcmist | Mistlands | 25 lightning damage every 20 s. Wet adds only the game's own lightning weakness. |
+| Arcmist | Mistlands | 25 lightning damage per strike. Wet adds the game's own lightning weakness. |
 | Ashfall | Ashlands | Stamina regeneration -10%, dense fog: enemies cannot see you beyond 30 m; movement noise -20%. |
 | Brimstone Rain | Ashlands | 5 fire damage every 3 s. |
 | Dead Calm | Ocean | Sail force halved; rowing is unchanged. |
@@ -134,7 +140,7 @@ The eleven new weathers are Miasma, Ice Storm, Cinder Gale, Squall, Leech Rain, 
 | Miasma | Swamp | 2 poison every 2 s, enemy sight limited to 20 m. Severe. |
 | Ice Storm | Mountain, Deep North | 3 frost every 3 s, move speed -10%. Severe. |
 | Cinder Gale | Ashlands | 2 fire every 2 s, move speed -10%. Severe. |
-| Squall | Ocean and coast | 13 lightning every 15 s. Wet adds only the game's own lightning weakness. Running stamina cost +50%. Severe. Coastal land next to an Ocean map cell shares the Ocean squall. |
+| Squall | Ocean and coast | 13 lightning damage per strike. Wet adds the game's own lightning weakness. Running stamina cost +50%. Severe. Coastal land next to an Ocean map cell shares the Ocean squall. |
 | Leech Rain | Swamp | 1 poison every 3 s. Rain gives the native Wet effect when exposed. |
 | Dry Spell | Plains, day or night | 14 minutes of warm, dusty haze and muted daylight. Healthy planted crops grow 25% slower. |
 | Sea Fog | Ocean | Enemy sight is limited to 30 m, movement noise -40%. |
@@ -244,7 +250,8 @@ Rows marked Everyone (personal) keep your own value on servers.
 | world.season_preset | Season preset | Built-in | Admins | World / Seasons (More) | The name of the season preset file in use. Built-in keeps the values of the Season preset window. Under More. |
 | world.season_preset_data | Season preset data (synced) | empty | Admins | World / Seasons (More), edited in its window | The season preset the server sends to its players. The server fills it in; leave it as it is. Under More. |
 | world.visual_tint | Seasonal tint | On | Everyone | HUD / World (More) | Tints the world in the colors of the season. Spring shows fresh grass, summer a haze, and winter snow and icy water. On the HUD page. |
-| world.weather | Weather effects | On | Admins | World / Weather | Adds seasonal weather per occupied biome and a forecast in the weather panel and minimap line. |
+| world.room_sound | Room sound | On | Everyone | World | Adds a slight echo in rooms and caves and softens nearby sounds behind walls. |
+| world.weather | Weather effects | On | Admins | World / Weather | Adds seasonal weather and forecasts, with warning rings for lightning strikes. |
 | world.weather_frequency | Weather frequency | 0.5 | Admins | World / Weather (More) | Multiplies how often that weather comes (0.25 to 3). Under More. |
 | world.raid_banner | Raid banner | On | Everyone | HUD / HUD | Shows a raid's name and the time left under the compass. On the HUD page. |
 | world.unowned_beds | Sleep without setting spawn | On | Admins only | World / Sleep and beds | Sleep in any bed without changing spawn; alternate use claims or sets spawn. |
