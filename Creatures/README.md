@@ -21,7 +21,7 @@ A creature that spawns can be an elite. An elite has a level from 1 up to its di
 - **Raid rosters.** After the spawn biome's boss is defeated, a share of a raid's regular spawns arrives as stronger kin: Ossuary fighters and the Crypt Headsman with the Bonemass army's skeletons, Draugr archers and a Draugr Elite with its draugr, Greydwarf Stonecasters with greydwarfs, Ulvs and Fenrings with drakes, Fenrings and a Cultist with wolves at night, Fuling archers with fulings, a Seeker Soldier with seekers, Charred Warlocks and a Fallen Valkyrie with the charred, Charred Warlocks with the charred twitchers, and dual-wielding Krigen and a Hexen with the Jotun. Raids keep their native limits. Custom creatures follow their spawn switches.
 - **Raid elites.** No elites or mutations before the spawn biome's boss is defeated in the world. After that a raid can field one elite, plus one for every two bosses defeated (up to five), across waves and peers; saving and reloading does not refill the allowance. Deep North bases count once the Frozen King is defeated. The Ocean has no boss and stays plain.
 - **Last wave.** In a raid's last third, groups grow by one and spawns come faster, within the same limits.
-- **Never elite.** Bosses, training dummies, the freed prisoners of the Deep North, the Shadows and the Fallen Warrior.
+- **Never elite.** Bosses, training dummies, the freed prisoners of the Deep North, the Shadows, the Fallen Warrior, the Charred Gatewright and the Cairn Ulv.
 - **Tamed elites.** A tamed elite keeps its level and mutations but drops no elite loot. Only the mutations that suit a tame act, and they hit only its enemies. Tamer's Friend still grants its health aura when the carrier is tamed. The young of a tamed elite are elite too, each mutation with half the chance (Offspring inherit elite).
 - **Rewards.** Mutations that pay out when you kill (Eitr Font, Stamina Well, Swift Slayer, Reprieve) pay only the player who lands the kill, within 100 m.
 - **Gem drops.** With Equipment’s gem sockets enabled, a boss has a 20% chance to drop a gem and a wild elite has an 8% chance by default. Set Gem boss drop chance % and Gem elite drop chance % on the Equipment page.
@@ -256,7 +256,7 @@ The altar hover describes each aspect and shows the combined loot multiplier, ca
 | Ember Trail | ×1.3 | Where it walks, the ground burns for 4 s, in its biome's element: fire, frost or poison. |
 
 ### New creatures
-Thirteen creatures join the world. Each has a spawn switch under Advanced → Custom creatures, and all thirteen are on by default. In crypts they join the skeleton and draugr spawners at low weight. Most carry a look of their own: props from the game's meshes, a larger or different held weapon, and eyes in a color of their own. Drops marked Equipment, and the trophies, need Equipment installed.
+Fifteen creatures join the world. Each has a spawn switch under Advanced → Custom creatures, and all fifteen are on by default. In crypts they join the skeleton and draugr spawners at low weight. Most carry a look of their own: props from the game's meshes, a larger or different held weapon, and eyes in a color of their own. Drops marked Equipment, and the trophies, need Equipment installed.
 
 | Creature | Where | Drops |
 | --- | --- | --- |
@@ -271,15 +271,20 @@ Thirteen creatures join the world. Each has a spawn switch under Advanced → Cu
 | Crypt Headsman | Crypts only, at most one in each, Burial Chambers and Sunken Crypts | Copper Ore (Iron in Sunken Crypts after Eikthyr and The Elder), Bone Fragments, Crypt Headsman Trophy 10%, and a 5% chance of an Equipment weapon within the dungeon biome and world boss progression |
 | Greydwarf Stonecaster | Black Forest forest groups of one or two, more at night | Greydwarf Eye, Resin, Fine Wood, Stonecaster Trophy 10% |
 | Rimehide Jotun | Mountain in cold weather, rare and alone | Freeze Gland, Silver, Crystal, Rimehide Jotun Trophy (Equipment) 10% |
+| Cairn Ulv | Mountain at night, in packs of two or three; leaves at dawn | Stone |
 | Abyssal Tendriler | Deep open ocean, very rare | Serpent Meat, Serpent Scale, Abyssal Tendriler Trophy (Equipment) 10%, Abyssal Aegis (Equipment) 12%, always from three stars up |
+| Charred Gatewright | One per eligible Charred Fortress in the Ashlands | None |
 | Coffer Lurker | Burial Chambers and Sunken Crypts. It takes the place of a real loot chest: each chest has a 15% chance when the crypt generates or resets, at most one per room. On average that is just under one Lurker per Burial Chamber (4 to 6 chests) and one to two per Sunken Crypt (7 to 11 chests). Crypts generated earlier get theirs at their next reset. | The chest's own loot, plus Coins, Amber, Coffer Lurker Trophy 10% |
 
 - **The Ossuary fighters.** Knifer: a fast knife that circles its target. Blademan: a plain sword fighter. Hewer: slower axe swings with more health and damage. Crusher: a slow mace with strong stagger. Lancer: a spear with long reach. Reaper: an atgeir with a wide sweep. Archer: a skeleton bow. Bolter: iron bolts from an arbalest, slowly.
 - **Crypt Headsman.** With Headsman moves on, he throws his axe at a target 4 to 10 m away after a one second amber warning ring, and swings behind him at flankers. With Headsman rise pair on (off by default), a landed axe raises up to two Ossuary Blademen beside it that last 35 seconds and drop nothing.
 - **Greydwarf Stonecaster.** Throws stones while circling at 8 m, and fights in melee up close.
 - **Rimehide Jotun.** With Frost shell on, a wild Jotun starts with three shell stages that cut physical damage by 60%, 40% and 20%. Fire or lightning of at least 5 damage after blocking strips a stage. The shell refills after 60 quiet seconds and taming removes it. With Jotun slam on, it winds up for 1.35 seconds and then slams the ground, followed by a frost wave.
+- **Cairn Ulv.** A stone-gray Ulv that stands still while it is on any player's screen and hunts while it is on nobody's. On screen means within 30 m of that player's camera, inside the picture, and not hidden behind terrain, rock or a building. The pack tries to come at its target from three sides. It moves again a quarter of a second after the game that runs it learns that the last player looked away, so with other players in the world the wait can be a little longer. A hit on a still one lands as usual, and a push does not move it. One that swims does not stand still. It has 150 health and the Stone Golem's resistances: blunt works, a pickaxe works best, slash and pierce do half, and fire, frost, poison and spirit do nothing. It never staggers, cannot be tamed, and never joins a horde or a raid.
 - **Abyssal Tendriler.** A sea creature with a bite and a sweeping tendril attack. It moves only along water. Wild ocean spawns can reach three stars, which guarantees an Abyssal Aegis with Equipment installed.
 - **Coffer Lurker.** The crypt chest stays still until someone presses Use or hits it. Its stone lid opens to reveal fangs and a red tongue. With Lurker moves on, it lunges and bites, lashes at retreating targets with its tongue, and slams down after a windup where the floor has room. Block or parry the bite and lash, sidestep the tongue, or move out of the slam's landing ring. The lid tumbles off when it dies, and the chest's loot drops immediately. Turning Lurker moves off restores the Blob's original attack.
+- **Charred Gatewright.** Guards an exterior door if there is a clear place to fight it from the ram approach. It keeps the Charred Mage's firebolt. When the door is at 60% health or less, has taken a hit in the last 18 seconds, and a player is within 20 m, the Gatewright can channel for four seconds. A hit that damages the Gatewright stops the cast and spends its attempt. A finished cast restores up to 10% of maximum door health. A destroyed door stays open until a fortress reset. A Dungeons fortress contents reset renews the encounter.
+
 - **Attack warnings.** The Headsman, Jotun and Tendriler show a warning before their special attacks. Off hides only the warnings; the special attacks still happen.
 - **Examples.** Eleven disabled example definitions (Boar, Greydwarf, Skeleton, Draugr, Wolf, Fenring, Goblin, Lox, Seeker, Troll and Ghost) are included as file examples. Their spawn switches are available only in Debug builds.
 
@@ -348,8 +353,10 @@ Rows marked Everyone (personal) keep your own value on servers.
 | creatures.crypt_headsman | Crypt Headsman | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
 | creatures.greydwarf_stonecaster | Greydwarf Stonecaster | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
 | creatures.rimehide_jotun | Rimehide Jotun | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.cairn_ulv | Cairn Ulv | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
 | creatures.coffer_lurker | Coffer Lurker | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
 | creatures.abyssal_tendriler | Abyssal Tendriler | On | Admins | Creatures / Custom creatures | Allows this creature to spawn. In Custom creatures. |
+| creatures.charred_gatewright | Charred Gatewright | On | Admins | Creatures / New creatures (More) | Lets an eligible fortress get a Gatewright. Off stops new ones and repairs; existing Gatewrights still fight. |
 | creatures.attack_warnings | Attack warnings | On | Admins | Creatures / New creatures (More) | The Headsman, Jotun and Tendriler show a warning before their special attacks. Off hides only the warnings; the special attacks still happen. Under More. |
 | creatures.headsman_moves | Headsman moves | On | Admins | Creatures / New creatures (More) | The Crypt Headsman uses his own moves, such as the axe throw. Under More. |
 | creatures.headsman_rise | Headsman rise pair | Off | Admins | Creatures / New creatures (More) | When the Crypt Headsman's axe lands, it can raise short-lived fighters near the spot. Headsman moves must be on. Under More. |
@@ -405,7 +412,7 @@ Open the Boss aspects row to find these switches and the Aspects per boss slider
 - Glider increases airborne movement speed; it does not slow falling or grant flight.
 - Elite creatures follow Valheim's ownership handoffs. A dedicated server can hold creature data while a nearby player simulates the creature.
 - Creature definitions, custom spawns, elites, mutations, boss aspects and creature loot changes stay off while you are on a server without MeadWorks. They return when you leave it.
-- Creatures that MeadWorks adds disappear from a server's saved world when Creatures is not installed on that server.
+- Creatures that MeadWorks adds are deleted from a world when a game without Creatures loads the area they are in: a solo world, a hosted world or a server. They do not come back when Creatures is installed again. They carry no items, so nothing else is lost. To keep them, keep a copy of the world from before that game loaded it.
 - Creature drops that are MeadWorks items need Equipment on the server and the players.
 - Edits to the creature definition file apply only after you restart the server or reopen the host world.
 

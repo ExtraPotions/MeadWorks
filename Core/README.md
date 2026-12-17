@@ -175,6 +175,8 @@ Core loads a JSON object of text keys and translations from `config/MeadWorks/la
 
 Use the same suite version and matching MeadWorks modules on a MeadWorks server. Other installed mods do not prevent joining. MeadWorks clients can join servers without MeadWorks; only a missing, wrong-version or mismatched MeadWorks install on a MeadWorks server is refused.
 
+When an installed mod shares a feature with MeadWorks, a short notice appears after you spawn. If the mod uses materials from your game's copy of a shared chest while the server's chest keeps them (ValheimPlus autoFuel and chest crafting, AzuCraftyBoxes), the notice says that it copies materials. It appears again when a mod with a shared feature has yet to be included. Press F8 and open Other mods. A gold mark identifies a page with shared features you have yet to open. The Shared with MeadWorks card shows which features overlap and links to settings you can review. On dedicated servers, the server log lists shared features for its installed mods when the world starts.
+
 Supported interface mods can take over individual panels. The compass hides while another mod's inventory is open.
 
 With EquipmentAndQuickSlots, Extra Slots or AzuExtendedPlayerInventory installed, Core saves items in the slot mod's own cells. The same goes for Gearhold when MeadWorks Inventory is not installed. Items that were saved in pack rows are placed in free bag cells when there is room. Picked-up gear that lands in a slot claimed by a worn item moves to the bag when space is available. See the limits below before changing your mod list.

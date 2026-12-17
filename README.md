@@ -2,7 +2,7 @@
 
 A suite of Valheim mods built on one shared Core. Every module has its own page in the MeadWorks menu (F8), and its settings are on that page.
 
-Version 1.5.1. Back up your worlds and characters before adding any mods, and report problems in Issues.
+Version 1.5.2. Back up your worlds and characters before adding any mods, and report problems in Issues.
 
 Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
 

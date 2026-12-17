@@ -70,6 +70,16 @@ On a server, the chosen preset's content is synced to every client and replaces 
 
 The current season display is a text line. PNG files beside a preset are not loaded. Presets customize colors and rates, without replacing terrain or foliage textures. When a supported HUD or minimap mod controls the season display area, it keeps that space. Seasonal effects continue.
 
+### Worn footpaths
+
+Repeated walks over wild grass in the Meadows and Black Forest can leave a dirt footpath. Each pass wears the eligible ground underfoot and its neighbors. Wards, nearby obstacles, steep ground and shorelines block wear. The server counts the same spot from a connection at most once every two minutes. Wear saves with the world and fades slowly over in-game days, including when the spot is ready to paint. In the route simulation, roughly 20 trips spread over several evenings formed a continuous path.
+
+Players with World contribute walks, and everyone sees the resulting native terrain. Ready spots wait until the game that owns the terrain can paint them. Restoring grass with the Cultivator starts that spot's wear over. The server's Worn footpaths switch defaults to On.
+
+### Returning surface deposits
+
+Fully mined obsidian, giant armor and swords, flametal spires, and Deep North shore ice can return at their original sites, including biome edges. By default the server waits 120 in-game days. Nearby players, pieces, portals, beds, wards, and height changes of more than two meters within the deposit's footprint defer the return. Native caves, camps and quest locations are excluded. A spent standing spire is replaced with a fresh deposit. A spire that sank with ore still on it keeps that outcome. The Surface resource return switch and Days before resources return slider are on the World page. Both hosts and dedicated servers save the returned native deposits in the world.
+
 ### Room sound
 
 Rooms, halls, and caves have a slight echo. Walls soften nearby sounds, such as a crackling fire on the other side. Room sound is on by default and affects only what you hear.
