@@ -20,6 +20,9 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 ### [Plant a grid](https://github.com/ExtraPotions/MeadWorks/wiki/Farming-Planting#plant-a-grid)
 
 - **Plant a grid.** With a cultivator crop or sapling selected, plant a row or a grid up to 10 by 10 in one click.
+- **Staggered planting.** Staggered moves every second row half a step and closes the rows up, so more plants fit the same ground at the same distance. Switch with Left Shift + F4 or Planting pattern under More.
+- **Seeds from chests.** Grid planting and replanting can take eligible seeds from nearby chests with Core and Farming installed. Seeds a grid does not plant go back to their chest.
+- **Extend bed.** Aim at a planted bed and press Left Alt + F6. The grid then lies on that bed's own rows at its edge, at its spacing and pattern.
 
 ### [Hoe terrain brush](https://github.com/ExtraPotions/MeadWorks/wiki/Farming-Hoe#hoe-terrain-brush)
 
@@ -44,17 +47,20 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [Remove and get back](https://github.com/ExtraPotions/MeadWorks/wiki/Farming-Harvest#remove-and-get-back)
 
-- **Plant return.** The cultivator can remove a planted crop or sapling and give back part of what it cost.
+- **Plant return.** The cultivator can remove a planted crop or sapling and give back a chosen percent of what it cost. Setting Plant return to Off (0%) turns crop removal off.
 
 ### [Harvest an area](https://github.com/ExtraPotions/MeadWorks/wiki/Farming-Harvest#harvest-an-area)
 
 - **Harvest an area.** Alt-interact picks a ready plant, stone, branch or other pickable and up to 50 more of the same kind within the harvest radius.
 - **Giant crops.** A planted crop has a 5% chance to grow giant and then yields three times as much.
+- **Beehive flower bonus.** When a hive's bees are content, crops within 8 m grow 2% faster for each flower in bloom near that hive, up to 10%. Aim at a hive to see its reach and its bonus. Admins can turn it off with Hive pollination.
+- **Honey to the bag.** Honey you take from a hive by hand goes into your bag when Area harvest and Pick up harvested drops are both on.
+- **Kitchen.** Alt+K lists the food on cooking stations and in fermenters within 20 m as Ready, Cooking and Queued, with the time left and a warning before something burns. It only shows.
 
 ### [See what is happening](https://github.com/ExtraPotions/MeadWorks/wiki/Farming-Growth#see-what-is-happening)
 
 - **Growth timers.** A growing crop shows how long until it is ready, or why it cannot grow, and a picked plant that grows back shows the time left.
-- **Resource health.** Point at a tree, log or rock to see its health.
+- **Resource health.** Point at a tree, log, rock, ore deposit or built piece to see its health. A personal switch on the Farming page turns it off.
 
 ### [Change plants one by one](https://github.com/ExtraPotions/MeadWorks/wiki/Farming-Growth#change-plants-one-by-one)
 

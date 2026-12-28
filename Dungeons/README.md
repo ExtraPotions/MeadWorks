@@ -17,6 +17,20 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Dungeon layouts reset.** Burial chambers, sunken crypts, frost caves, infested mines, Winding Tunnels, the Howling Cavern and the Smouldering Tomb are built larger and reset to new layouts. A layout reset removes every creature inside the old interior, and the new layout brings its own. Bosses, tamed creatures and a creature that has yet to drop its quest item stay. Quest items, Hildir's reward chests and protected chests no longer hold a reset. They stay through it, and one left outside the rooms of the new layout moves to the room farthest from the entrance.
 - **Charred Fortresses.** Charred Fortresses reset on their countdown even while no player is near. They wait for gravestones with items, tamed creatures, a Hildir chest on the ground and loose items that have yet to clear. Your buildings no longer hold the reset and are left standing.
 
+- **Dungeon size.** One row for each kind of dungeon picks how many rooms new and reset layouts aim for: Compact, Standard or Deep.
+
+### [Burial Chamber expedition](https://github.com/ExtraPotions/MeadWorks/wiki/Dungeons-Sites#burial-chamber-expedition)
+
+- **Expedition.** An optional run started at the entrance of a Burial Chamber: find two rooms from their clues, then open the cache for one more roll of its loot for each player on the run. With Crafting, the clues are on the Expedition page of the Journal tab. Each new layout can be run once; one that is too small or has no chest has none.
+
+### [Reset preview](https://github.com/ExtraPotions/MeadWorks/wiki/Dungeons-Resets#reset-preview)
+
+- **Reset preview.** A solo player, host or admin sees how many found dungeons are ready, waiting or not yet due, by kind, and can reset only the kinds picked.
+
+### Stumps regrow
+
+- **Stumps regrow.** Off until an admin turns it on. A stump left by a tree the world grew shows a timer, and the same tree grows back in its place after 5 in-game days.
+
 ### [Reset all dungeons](https://github.com/ExtraPotions/MeadWorks/wiki/Dungeons-Resets#reset-all-dungeons)
 
 - **Reset all dungeons.** A solo player, host or admin can mark every eligible dungeon and Charred Fortress due and reset them one at a time.
@@ -38,6 +52,13 @@ Press F8 and open the Dungeons page.
 | dungeons.reset_layouts | Reset dungeon layouts | On |
 | dungeons.reset_all | Reset all dungeons | — |
 | dungeons.reset_days | Dungeon reset days | 10 |
+| dungeons.size_burial | Burial Chambers | Standard |
+| dungeons.size_sunken | Sunken Crypts | Standard |
+| dungeons.size_mines | Infested Mines | Standard |
+| dungeons.size_tunnels | Winding Tunnels | Standard |
+| dungeons.size_tomb | Smoldering Tomb | Standard |
+| dungeons.size_cavern | Howling Cavern | Standard |
+| dungeons.reset_preview | Reset preview | — |
 | dungeons.chest_refill | Refill loot chests | On |
 | dungeons.chest_days | Refill after days | 10 |
 | dungeons.respawn_camps | Respawn camps | On |

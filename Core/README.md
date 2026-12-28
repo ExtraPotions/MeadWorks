@@ -16,7 +16,10 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [Settings](https://github.com/ExtraPotions/MeadWorks/wiki/Core-Menu)
 
-- **Who can change a setting.** In multiplayer every setting has a permission, Everyone or Admins, and the hover tip says which one applies.
+- **Grouped pages.** The page list is grouped as Core, Modules and Tools.
+- **Changed.** The Changed switch shows only settings that differ from their defaults.
+- **Panel color.** Oak, Mead glass or Amber for panels, cards and the HUD. Mead glass is the default.
+- **Who can change a setting.** In multiplayer every setting has a permission, Everyone or Admins, and the hover tip says which one applies. Hovering a setting row shows its tip in the footer.
 - **Choosing permissions in game.** On a hosted world or a server, the host or an admin gets a small lock button at the right edge of each setting row and switches it between Admins and Everyone.
 - **Key bindings.** Binding permissions are fixed to Everyone.
 - **Admins.** While a world is open to other players, the host and admins see an Admins section at the top of the Server page, with one switch per player, online or offline.
@@ -47,7 +50,9 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Worn items.** A bronze triangle marks the top-left corner of worn item slots in the bag, equipment panel, dedicated slots and hotbar, leaving the rarity color visible. Players who hide worn gear look the same to everyone with MeadWorks.
 - **COINS card.** The COINS card shows the weight you carry and the 9,999 limit.
 - **Mod name in tooltips.** An item tooltip ends with the name of the mod that added the item.
-- **Pause screen.** The pause menu gets a MeadWorks button under Settings.
+- **Pause screen.** The pause menu gets a MeadWorks button under Settings. The pause card shows your local clock.
+- **Text size.** No MeadWorks text is smaller than 12 px at 100% GUI scale.
+- **Backpacks.** Backpacks need both Equipment and Inventory. With only one installed, a message says once which one is missing.
 - **Text prompt and traders.** The text prompt for signs, portals, pet names and chest labels shows a character counter, and trader prices say what the coins cover.
 - **Control names.** An icon-only control shows its name above it after half a second of hovering, or of gamepad focus on it.
 - **Death card.** While you wait to respawn, a card shows what the death cost, where your grave is, what you kept and where you wake.
@@ -58,14 +63,17 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [HUD](https://github.com/ExtraPotions/MeadWorks/wiki/Core-HUD#hud)
 
+- **Quiet HUD.** On by default. Full stamina and eitr fade, empty cells hide, and the weapon line hides while the bag or a chest is open. Health stays on screen.
+- **HUD layout.** HUD layout on the HUD page opens layout mode: drag a part to move it, drag its corner to size it, and right-click to put it back. Game, Bottom center and Minimal are ready-made layouts.
+- **Slim bars.** Health, stamina and eitr bars are half their old height. The health bar thickens when you are hit or below about a third of maximum health. Numbers show while a value is changing, then fade. Notches on the health bar mark each eaten food's share of maximum health.
 - **Equipped gear.** What you have equipped at the bottom left, with a wear bar for each piece, while the MeadWorks HUD is on: weapon, off hand, helmet, chest and legs while worn, and a cape or utility item when it can wear out.
 - **Carry weight.** Current/maximum weight and a fill bar at the top of the bottom-left panel.
 - **Pickups and skill gains.** Short rows at the top left in place of the game's own messages.
-- **Build card.** While placing a piece, its card sits just above the bars.
-- **Chat.** The bottom-right panel grows to fit the input and up to ten lines of chat.
+- **Build card.** While placing a piece, its card sits just above the bars. With the hammer out, it shows how many of the selected piece the bag (and, with Crafting, the chests in reach) can cover.
+- **Chat.** The bottom-right panel grows to fit the input and up to ten lines of chat. Chat time stamps puts the local clock in front of each line. Idle chat shows the latest four lines and fades.
 - **F5 console.** The console uses the MeadWorks HUD look in the main menu and in a world, with the game's controls and command suggestions.
 - **Key hints.** A bar of key hints at the bottom of the screen for what you can do right now. HUD bars stay at the bottom of the screen while the build menu is open.
-- **Sailing gauges.** The sailing gauges are smaller and sit under the weather card.
+- **Sailing dial.** Aboard a ship, a dial under the weather card shows the wind, the no-go zone, the speed step and the rudder. Off shows the game's own sailing gauge below the minimap, weather card, tracked text and effects.
 - **Feedback.** Screen edge warnings pulses the edges of the screen while your health is low, and flashes them when you have too little eitr for what you tried.
 - **Compass pins.** Nearby placed, location and player pins appear with their distances.
 
@@ -74,6 +82,8 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Discovery.** A page lists only what your character knows.
 - **Favorites.** The star button on each row and card marks an entry, and the Marked chip shows only those.
 - **New marks.** Entries you have not looked at yet carry a New mark, counted on the Compendium tab.
+- **History.** Back and Forward walk the entries you opened. Recent lists the last three.
+- **Lookup.** Alt+F7 opens the discovered item under the pointer while the Compendium or the inventory is open, bag and open chest cells included.
 - **Worn gear is never a material.** A recipe that asks for an item by name never counts or takes a piece you are wearing, in the game's own crafting and in other mods' recipes too, and neither do the game's altars, fires, smelters, cooking stations, fermenters and shield generators; the MeadWorks recipe card says to take it off.
 - **Cards.** A card shows where an item or piece comes from, including the tool and station needed to build a piece, the parts it needs with what you carry, what it makes, the output item’s stats and where it is used.
 - **Conversions.** Smelters, cooking stations, fermenters, beehive honey, and planted seeds and saplings growing into pickables.
@@ -91,7 +101,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ## [Settings](https://github.com/ExtraPotions/MeadWorks/wiki/Core-Settings)
 
-Press F8 and open the General or HUD page.
+Press F8 and open the General or HUD page. The General page has Panel color and Log folder.
 
 ## Compatibility
 

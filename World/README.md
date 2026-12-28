@@ -17,6 +17,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 - **Winter floes.** In winter, groups of the game's shelf ice on deep water are solid: you can stand on them, jump across and climb from the water. Boats push them aside without damage, and items left on them go into a floating cargo crate before they melt. Nothing can be built on them. Winter floes is an admin switch, on by default. On a server without MeadWorks World the floes are only for show. Winter water keeps its icy tint.
 - **Winter cold.** Winter adds Cold during the day and Freezing at night outside dungeon interiors and the Ashlands.
+- **Winter snow.** In winter, snow settles on roofs and on floors and beams left under the open sky, and beach sand pales toward snow. Both grow as winter deepens and go as it ends. Anything under a roof stays clear.
 - **New season notice.** The first morning of a new season shows one center message, such as "Summer begins".
 - **Crop growth.** Crops take 1.0 times as long to grow in spring, 0.8 in summer, 1.0 in fall and 2.0 in winter.
 
@@ -49,6 +50,8 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 ### [Returning surface deposits](https://github.com/ExtraPotions/MeadWorks/wiki/World)
 
 - **Returning surface deposits.** Fully mined obsidian, giant armor and swords, flametal spires, and Deep North shore ice can return at their original sites, including biome edges.
+- **Maintenance hour.** Off by default. Surface deposits return only during one hour of the server's clock, 4 in the morning unless an admin picks another.
+- **Maintenance preview.** An admin button on the World page counts the spent surface deposits within 1,500 m: which would return now, which wait and why. It changes nothing.
 
 ### [Room sound](https://github.com/ExtraPotions/MeadWorks/wiki/World-Land#room-sound)
 
@@ -61,6 +64,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Fair Sailing.** Ships under sail get 25% more sail force.
 - **Dead Calm.** Ships under sail get half the sail force. Rowing is unchanged.
 - **Gale.** You are 10% slower, and ships under sail get 25% more sail force.
+- **Weather lead-in.** In the last 90 seconds before the forecast weather arrives, the sun, the horizon fog, the clouds and the sway of trees lean toward it. A look only. Weather lead-in under More is your own switch.
 
 ### [Beds, altars and trophies](https://github.com/ExtraPotions/MeadWorks/wiki/World-Nights)
 
@@ -68,6 +72,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Sleep without setting spawn.** Use an unclaimed bed, another player's bed, or your own old bed to sleep without changing ownership or your spawn point.
 - **Sleep while wet, Sleep near enemies.** Admins can let a bed accept a Wet player, or a player with enemies nearby.
 - **Players in bed to skip night (%).** The server chooses 1 to 100%, default 100% (native behavior).
+- **Day length.** The server picks how long a day lasts: Short (20 min), Standard (30 min, the game's own), Long (45 min) or Very long (60 min). A change takes effect at once and keeps the day number and the time of day.
 - **Claim beds without a roof.** Alternate use can claim a bed or set your spawn point without a roof.
 - **Nearby bed respawn.** With Faster nearby bed respawn on, if you die within 128 m of your saved bed spawn, the initial wait to respawn there is capped at two seconds.
 - **Status effects across logout.** Rested, Wet, and poison keep their remaining duration in character data, including across worlds.
@@ -81,6 +86,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Arrival object budget (ms).** Object creation during a loading screen or teleport is spread across updates. 0 keeps the game's usual schedule.
 - **Filter dungeon layer updates.** The server sends players outside a dungeon less about what is inside it, and players inside less about what is outside.
 - **Coalesce tiny movement updates.** Very small movements are left out until they add up.
+- **Loading times.** The Loading times button on the World page shows how long this computer's last few game starts, world loads and portal arrivals took. Nothing is sent anywhere.
 
 ### [Raids](https://github.com/ExtraPotions/MeadWorks/wiki/World-Nights)
 

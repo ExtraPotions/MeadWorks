@@ -1,6 +1,6 @@
 # MeadWorks Skills
 
-Forsaken powers can run passively and grow with every defeat of their boss. The inventory gains tabs for perks, catch records, achievements, trophies and texts. Settings are on the Skills page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
+Forsaken powers can run passively and grow with every defeat of their boss. With Crafting, perks, catch records, achievements, trophies and texts open on the Journal tab of the window beside Pack & Gear; without it, in a window of their own. Settings are on the Skills page of the MeadWorks menu (F8). Needs Meadworks: Core at exactly the same version.
 
 Questions, ideas and news: join the [Discord](https://discord.extrapotions.com). If you enjoy the mods, you can support them on [Ko-fi](https://ko-fi.com/expdare).
 
@@ -13,7 +13,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [Passive Forsaken powers](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Powers#passive-forsaken-powers)
 
-- **Attuning.** Open the Trophies tab of the inventory and switch Attune on or off for each earned power.
+- **Attuning.** Open the Trophies page (on the Journal tab with Crafting) and switch Attune on or off for each earned power. Attuning at the cap warns which active power would stop.
 - **Mastery.** Each power has seven levels.
 - **Effects list.** With Passive powers HUD on, your passive powers are rows in your active effects, each with the power's icon and name, in the game's own order.
 - **Strength.** Mastery bonuses are always at full strength.
@@ -34,18 +34,25 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [Skill gains](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Perks#skill-gains)
 
-- **Skill gains.** While Pickups and skill gains is on (HUD page), a skill that reaches a new level adds one row to the pickup feed: the skill, the progress that filled the level, and the percent left to the next level.
+- **Skill gains.** While Pickups and skill gains is on (HUD page), a skill that reaches a new level adds one row to the pickup feed: the skill, the progress that filled the level, and the percent left to the next level. A milestone also adds a toast in that feed.
 
 ### [Skill perks](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Perks#skill-perks)
 
+- **Perks.** The Perks page lists your skills with a total level, sorting and a progress bar each. Hover a skill to see its effects.
 - **Sailing.** Train for every 10 seconds you steer a ship moving at least 1 m/s.
 - **Foraging.** Train by picking wild resources such as berries and mushrooms.
 - **Husbandry.** Train by petting a tamed animal that takes no commands, at most once per minute per character.
 - **Defense.** Train by successfully blocking attacks.
+- **Hauling.** Train by walking with a nearly full load or pulling a loaded cart. It adds carry weight.
+- **Building.** Train with every structure you place. It cuts the building tool's stamina and wear.
+- **Exploring.** Train by uncovering the map. It opens the map wider around you.
+- **Skill extras.** Skills do one more thing that fits their name, growing with the same milestones: a sturdier hull and wider map at the helm for Sailing, a chance of one more piece for Pickaxes, Woodcutting and Foraging, crouch speed and harder backstabs for Sneak, carry weight for Run, Swim, Pickaxes and Woodcutting, and faster steps on forest ground for Woodcutting.
+- **Soft landing and Second wind.** At level 75, Jump gains Soft landing (falls hurt 15% less) and Blocking gains Second wind (a blocked hit gives 3 stamina back).
 
 ### [Skill catch-up](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Perks#skill-perks)
 
 - **Skill catch-up.** A skill below its highest recorded level earns twice the usual training until it catches up.
+- **Gentler second death.** A death in the ten minutes after the game's No Skill Drain ends takes half the skill loss, and the death card says so. A death during No Skill Drain still loses nothing. An admin switch, on at first.
 
 ### [Chopping and mining](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Gathering#chopping-and-mining)
 
@@ -56,21 +63,23 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 - **Bite and tension.** A valid bite with the right bait shows Bite.
 - **Sooner bites.** A fish in reach of a float that carries bait it takes waits half as long before it looks at the floats again, so it notices yours in about half the usual time.
-- **Catch log.** The inventory tab shows how many fish of each kind you have landed and the highest quality caught, saved per character.
+- **Catch log.** The Catch log page shows how many fish of each kind you have landed and the highest quality caught, saved per character.
 
 ### [Progressive powers](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Powers#progressive-powers)
 
 - **Progressive powers.** Forsaken powers grow with your progress.
 
-### [Inventory tabs](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Journal#inventory-tabs)
+### [Journal pages](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Journal#inventory-tabs)
 
-- **Achievements.** Six categories (Bosses, Exploration, Creatures, Gathering, Crafting & food and Building), each with its progress.
-- **Trophies.** Every trophy you can collect, with filters for All, Bosses, Collected and Missing, and a search box. Trophy cards open creature pages when Creatures is installed.
+- **Achievements.** Six categories (Bosses, Exploration, Creatures, Gathering, Crafting & food and Building), each with its progress. A character's lifetime Valheim stats count toward MeadWorks achievements when it loads. The Achievements page lists the boss fights this character was credited for in the current world.
+- **Trophies.** Every trophy you can collect, with filters for All, Bosses, Collected and Missing, biome chips, and a search box. Trophy cards open creature pages when Creatures is installed.
 - **Texts.** The runestones, the raven's messages and the dreams you have found, in groups with a search box.
 
 ## [Vitals](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Perks#vitals)
 
 - **Vitals.** The Vitals section of the Skills page changes how fast stamina and eitr come back, what actions spend, what food gives, and the health and stamina you have before food.
+- **Gentle food fade.** An admin switch, off at first: food keeps more of its health, stamina and eitr for most of its time and lets go faster at the end, for the same total.
+- **Quick stamina refill.** An admin switch, off at first: stamina comes back faster when low and slower when nearly full, and empty to full takes as long as before.
 
 ## [Settings](https://github.com/ExtraPotions/MeadWorks/wiki/Skills-Settings)
 
@@ -85,6 +94,7 @@ Press F8 and open the Skills page.
 | skills.reset_progression | Reset progression | Reset |
 | skills.hud_powers | Passive powers HUD | On |
 | skills.catch_up | Catch up | On |
+| skills.second_death | Gentler second death | On |
 | skills.fish_bite | Fish bite sooner | On |
 | skills.progressive_powers | Progressive powers | On |
 | skills.progressive_effect | Effect per boss, % | 10 |
@@ -112,6 +122,8 @@ Press F8 and open the Skills page.
 | skills.food_duration | Food duration | 1 |
 | skills.food_eat_again | Eat again | 0.5 |
 | skills.food_slots | Foods eaten at once | 3 |
+| skills.food_fade_gentle | Gentle food fade | Off |
+| skills.stamina_quick_refill | Quick stamina refill | Off |
 
 ## Known limits
 

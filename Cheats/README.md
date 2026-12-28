@@ -16,9 +16,9 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Player.** Heal restores health, stamina and eitr to their current maximums.
 - **Loot Magnet.** In the Player tab, collect eligible loose drops within 50 meters using the game's pickup rules.
 - **Creatures.** Search registered creature prefabs by localized name, select one, choose 0 to 2 native stars (up to 8 with Creatures elites active) and a count from 1 to 10, then Spawn in front of your character; tameable creatures can spawn already tamed.
-- **World.** Hold an hour from 0 to 23, choose native weather or (with World installed) a MeadWorks weather, or start and stop a raid.
+- **World.** Hold an hour from 0 to 23, choose native weather or (with World installed) a MeadWorks weather, or start and stop a raid. Only an admin can force the wind. The World tab shows an eight-point compass for where the wind blows to, and how hard.
 - **Map & Building.** Reveal map temporarily uncovers the map while preserving exploration progress; No Map takes precedence.
-- **Admin.** Every admin command has a field for its values and a Run button, and the same commands work in the console and in chat.
+- **Admin.** Every admin command has a field for its values and a Run button, and the same commands work in the console and in chat. Pin favorite admin commands at the top of the Admin tab. The Admin tab lists online players: warn, go to, summon, heal, kick or ban one. History keeps the last 500 admin actions.
 
 ### [Player modes](https://github.com/ExtraPotions/MeadWorks/wiki/Cheats-Modes#player-modes)
 
@@ -47,7 +47,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [More loot](https://github.com/ExtraPotions/MeadWorks/wiki/Cheats-Modes#more-loot)
 
-- **More loot.** Loot multiplier multiplies what you pick up, except boss drops, boss trophies, boss progression items, quest items, keys, caught fish, gems and items in Never multiply.
+- **More loot.** Earned loot bonuses share one ×5 cap. Loot multiplier then multiplies that earned amount, but not what the Loot Magnet or Raven's Hoard pulls in. Protected items, caught fish, gems and items on Never multiply are never multiplied.
 
 ### [Wind behind the boat](https://github.com/ExtraPotions/MeadWorks/wiki/Cheats-Modes#wind-behind-the-boat)
 

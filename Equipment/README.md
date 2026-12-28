@@ -16,6 +16,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 ### [Fight](https://github.com/ExtraPotions/MeadWorks/wiki/Equipment)
 
 - **Dual wield.** Drop a one-handed sword, axe, mace, club or knife from the bag onto OFF HAND to pair it with a compatible main weapon.
+- **Melee switches.** Three admin settings under Combat's More fold, each off by default.
 - **Hand choices.** Bag right-click, use and hotbar equip keep the native hand rules.
 - **Saved hands.** Dual-wield pairs retain their hand across reloads, sheathing and automatic grave recovery.
 - **Shields with fist weapons.** A shield can be held together with a fist weapon.
@@ -24,6 +25,13 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Secondary moves.** Every weapon family has its own move on the secondary attack, with a cooldown.
 - **Quickstep.** The dodge becomes a quick step of 2.5 meters for 70% of the stamina, and you are safe only during the step.
 - **Bow, crossbow and bomb presets.** Balanced makes them cheaper, quicker and straighter.
+- **Bow draw zoom.** A personal switch, off at first: drawing a bow eases the view up to a quarter closer, and on into the Duskreed Longbow's own view.
+- **Bow landing ring.** While you draw a bow, a ring predicts the arrow's first impact. A personal switch turns it off.
+- **Next spear after a throw.** Off by default. After you throw a spear, the next spear you carry comes to hand, also when a ready Spearcall does not return the thrown one. A landed spear gets a compass mark for its thrower.
+- **Ammo name.** Switching arrows or bolts briefly names the new ammo near the crosshair.
+- **Swap hands.** Swap hands trades dual wield weapons once you bind it. A nearly broken weapon warns by hand.
+- **Shield bash.** Hold Run and press Block with a parry-capable shield to interrupt a nearby attack for 10 stamina.
+- **Lock-on.** Admins can turn on lock-on, with a Lock on key you bind.
 - **Loaded crossbows.** A loaded crossbow, Dundr, or other reload weapon stays loaded when you put it away and take it out again, as long as it stays in your bag and bolts are still your selected ammo. Another kind of bolt keeps the load. Needlefall still clears on a swap.
 - **Axe combo.** An axe combo keeps going when a swing hits a tree or log instead of starting over.
 - **Special arrows.** Adds sixteen special arrows and sixteen special bolts with combat and utility effects.
@@ -34,6 +42,8 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 - **Great drop alerts.** Hear one quiet chime through the game's effects volume when fresh Legendary, Mythic or Ascendant loot drops within 24 meters.
 - **Gear titles.** On item and comparison cards, the first socketed gem with a matching effect can give Legendary gear a title such as Coalwake Iron Sword.
+- **Named gear.** Hover a Mythic or Ascendant piece in your bag and press the Name gear key (no key until you bind one) to name it once, for good.
+- **Glint.** A Mythic or Ascendant weapon in hand gives off a few faint sparks along its model.
 - **Gear as a crafting material.** Recipes that use gear take plain pieces from your bag, then from eligible nearby chests.
 - **Signatures.** Item and comparison cards show the signature for each of the 58 gear entries.
 - **Weapon signatures.** Deepvein Pick digs twice as deep in soil with the usual pickaxe swing cost.
@@ -43,8 +53,9 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Stacked element effects.** When two or more of Burning, Frost, Lightning, Spirit and Poison show on the same target, their visuals get smaller and dimmer.
 - **Quality upgrades.** Native quality upgrades preserve rarity, bonuses, sockets and crafter data.
 - **Bonuses.** Gear rolls bonuses automatically when it gains rarity from crafting, creature drops, chest loot or Ascend.
-- **Gems and sockets.** Gear with rarity has sockets for 21 kinds of gem.
-- **Enchant.** The crafting window's Enchant tab has five actions: Socket, Cut socket, Fuse gems, Reroll and Ascend.
+- **Gems and sockets.** Gear with rarity has sockets for 21 kinds of gem. Plain creatures drop gems at 0.3% by default, doubled by one star and tripled by two.
+- **Enchant.** The Craft tab row's Enchant page has five actions: Socket, Cut socket, Fuse gems, Reroll and Ascend. Upgrade, Reroll, Socket, Unsocket and Fuse at a station play that station's finish effect.
+- **Gem handling.** The Swap gem key (no key until you bind one) works with a gem on the cursor over socketed gear in your bag or on the enchanting page at a usable crafting station. With Crafting, the Gems page on the Journal tab lists the gems you carry.
 - **Trinkets.** Eight crafted trinkets, worn in a slot of their own: Hearth ring, Ember ring, Seafarer band, Wolfsbane ring, Miner charm, Forager charm, Traveler knot and Wardstone pendant.
 - **Packs.** Hide, Troll-hide and Lox-hide packs add 25, 50 or 75 carry weight and, with MeadWorks Inventory, 1, 2 or 3 rows to the bag. A backpack hidden on the Character tab is not drawn on your back.
 - **Compare tooltip.** Gear, ammo and trinket tooltips become a flat card, with inscriptions on one line in the rarity color.
@@ -68,8 +79,11 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 ### [Move and survive](https://github.com/ExtraPotions/MeadWorks/wiki/Equipment)
 
 - **Torches keep you warm.** A lit torch in your hand keeps you warm in cold weather.
+- **Circlet brightness.** A personal slider, 50% to 300%, sets how bright worn Dverger circlets look on your screen. Other helmets keep their own light.
+- **Meads again.** Fire resistance barley wine and frost and poison resistance mead can be drunk again in their last tenth, and keep the time that was left.
 - **Equip while running.** You can equip and unequip while running without slowing down.
 - **Gear in water.** Your weapons and tools stay in your hands while you swim.
+- **Grave age.** Graves show their age on hover and on their local death pins.
 
 ### [World chest loot](https://github.com/ExtraPotions/MeadWorks/wiki/Equipment)
 
@@ -160,6 +174,7 @@ Press F8 and open the Equipment page.
 ### [Gems](https://github.com/ExtraPotions/MeadWorks/wiki/Equipment-Gems)
 
 - **Gems.** Sockets sit in weapons, bows, shields, armor, capes, packs, trinkets, utility gear and tools (scythes and shovels included), including MeadWorks gear.
+- **Gem trios.** Three or more gems of one kind in your worn gear each count 10% stronger, within the usual caps.
 
 ### [Caps](https://github.com/ExtraPotions/MeadWorks/wiki/Equipment-Gems)
 

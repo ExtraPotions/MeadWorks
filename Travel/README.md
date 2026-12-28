@@ -14,7 +14,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [The full map](https://github.com/ExtraPotions/MeadWorks/wiki/Travel-Map#the-full-map)
 
-- **The full map.** The full map has a side panel, and the map fills the rest of the screen inside one frame.
+- **The full map.** The full map has a side panel, and the map fills the rest of the screen inside one frame. The map shows your distance to the cursor. A gamepad moves among the panel, the map and pin cards.
 
 ### [Fewer pins when zoomed out](https://github.com/ExtraPotions/MeadWorks/wiki/Travel-Pins#fewer-pins-when-zoomed-out)
 
@@ -35,14 +35,24 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 ### [Ships and paved roads](https://github.com/ExtraPotions/MeadWorks/wiki/Travel-Ships#ships-and-paved-roads)
 
 - **Ships and paved roads.** On board, the HUD can show ship speed and hull health.
+- **Sailing camera range.** While you steer or ride a ship, the camera can zoom out to 32 meters, twice the game's 16 meter boat range. A personal slider sets how far; 16 leaves the game's camera as it is.
+- **Names for ships and carts.** Look at a cart or a helm and press Ctrl+N to name it. Everyone sees the name on its hover and on its map mark. Anyone within reach whom the wards let in may name it, as for opening its hold.
+- **Drop anchor.** Shift+H while you steer, or aboard at a free helm, holds the ship where it is. It still rides the waves, stays anchored through a reconnect, and setting sail raises the anchor.
+
+### Movement
+
+- **Climb out of the water.** Jump while swimming beside a low dock, rock or boat edge puts you on it.
+- **Climb ladders smoothly.** Walking into a steep ladder climbs it at a steady rate.
+- **Better swimming.** The Swimming skill adds up to a quarter to swimming speed, and floating still out of combat slowly restores stamina.
+- **Portal cargo guide.** The portal list names what in your bag cannot go through, and says whether the cart you pull comes along. Each row shows its access mode before the distance and dims rows barred by cargo.
 
 ### [Ship gates](https://github.com/ExtraPotions/MeadWorks/wiki/Travel-Ships#ship-gates)
 
-- **Ship gates.** Two signed pillar pairs can carry a ship from one berth to the other.
+- **Ship gates.** Two signed pillar pairs can carry a ship from one berth to the other. A fish swimming under or beside a ship does not stop a crossing. A jumping fish gets a short wait. A fish on the deck or berth floor still has to be picked up first.
 
 ### [Picking a portal](https://github.com/ExtraPotions/MeadWorks/wiki/Travel-Portals#picking-a-portal)
 
-- **Picking a portal.** Step into a portal and the full map opens with a mark on each portal open to you.
+- **Picking a portal.** Step into a portal and the same full map opens in portal mode, with a mark on each portal open to you.
 
 ### [Quick portals](https://github.com/ExtraPotions/MeadWorks/wiki/Travel-Portals#quick-portals)
 
@@ -69,6 +79,11 @@ Press F8 and open the Travel page.
 | Id | Name | Default |
 | --- | --- | --- |
 | travel.crosshair_ping_key | Ping crosshair | None |
+| travel.name_vehicle_key | Name ship or cart | Ctrl+N |
+| travel.anchor_key | Drop or raise anchor | Shift+H |
+| travel.climb_from_water | Climb out of water | On |
+| travel.ladder_climb | Climb ladders smoothly | On |
+| travel.swim_skill | Swimming skill benefits | On |
 | travel.portal_travel | Portal travel | Pick on map |
 | travel.portal_management | Portal management |  |
 | travel.quick_portals | Quick portals | On |
@@ -80,6 +95,7 @@ Press F8 and open the Travel page.
 | travel.ship_gate_crossing | Ship gate crossing |  |
 | travel.ship_propulsion | Ship propulsion | 1 |
 | travel.ship_steering | Ship steering | 1 |
+| travel.sailing_camera_range | Sailing camera range | 32 |
 | travel.paved_road_bonus | Paved-road bonus (%) | 10 |
 | travel.map_restyle | Restyle full map | On |
 | travel.map_pin_names | Map pin names | On |
