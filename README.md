@@ -44,6 +44,8 @@ Each setting has a permission, Admins or Everyone, chosen in game. On a server, 
 | ![Inventory](assets/Inventory/01-layout3-open-chest.png) | ![Map pins](assets/Travel/02-hover-card.png) |
 | ![Workbench](assets/Crafting/01-workbench-chest-counts.png) | ![Compendium](assets/Creatures/03-compendium.png) |
 | ![Loot glow](assets/Equipment/02-legendary-loot-glow.png) | ![Gentle Rain](assets/World/02-gentle-rain.png) |
+| ![Mini-boss](assets/Creatures/06-mini-boss.png) | ![Sailing dial](assets/Travel/06-sailing-dial.png) |
+| ![Arrange the HUD](assets/Core/11-hud-layout.png) | ![Achievements](assets/Skills/02-achievements.png) |
 
 Every module's page below has more.
 
