@@ -17,7 +17,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 ### [Crafting](https://github.com/ExtraPotions/MeadWorks/wiki/Crafting-Window)
 
 - **Workshop window.** Crafting, the Journal pages and the Compendium share one window beside Pack & Gear, with Craft, Journal and Compendium tabs. The station operations strip has an Automation tab. A check mark on a window notice confirms a completed action.
-- **Fetch.** Fetch on a recipe brings missing materials from the chests that station crafts from. Craft, the queue, enchant, fuse, repair and station fill wait until a Fetch has finished.
+- **Fetch.** Fetch on a recipe brings missing materials from the chests that station crafts from. Craft, the queue, enchant, fuse, repair, station fill, building and planting wait until a Fetch has finished.
 - **Craft amount.** The mouse wheel over the amount changes it by 1, or by 10 with Shift. Gamepad left and right do the same.
 - **New marks.** A recipe you have just learned carries a New mark until you hover or select it.
 - **Recipe sort.** The recipe list sorts by Can craft, Main stat, Tier or Name, with a reverse button. Each kind of station remembers its order.
@@ -25,6 +25,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Material recipes.** Craft flint, fine wood, resin, leather scraps, bone fragments, guck and barley flour.
 - **Bulk recipes.** Make 60 fire, obsidian or carapace arrows, 15 ooze bombs, 9 bile bombs or 15 ceramic plates per batch.
 - **Loot substitutes.** Craft red jute, Fenris hair, crystal, chitin, serpent scales, blue jute and a Dvergr extractor.
+- **Repair one item.** The list button beside Repair all shows each damaged item with its cost and a Repair button of its own. Repair all below % sets how worn gear must be before Repair all and auto repair pay for it.
 - **Fletching (1.3.1).** Bow arrows and crossbow bolts have their own tab at stations where you know an ammunition recipe.
 
 ### [Recycle and Enchant](https://github.com/ExtraPotions/MeadWorks/wiki/Crafting-Gear#recycle)

@@ -12,7 +12,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 ![Player built chest](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Inventory/06-player-built-chest.png)
 ![Equipment window with two trinkets and quality stars](https://raw.githubusercontent.com/ExtraPotions/MeadWorks/main/assets/Inventory/07-equipment-trinkets.png)
 
-The pictures were taken with the other MeadWorks mods installed. The crafting window with search and the Craft, Recycle and Enchant tabs, and crafting from nearby chests, are MeadWorks Crafting; rarity frames are MeadWorks Equipment. Inventory alone keeps the game's own crafting window.
+The pictures were taken with the other MeadWorks mods installed. The crafting window with search and the Craft, Recycle and Enchant tabs, and crafting from nearby chests, are MeadWorks Crafting; the rarity colors on item cells are MeadWorks Equipment. Inventory alone keeps the game's own crafting window.
 
 ## [What it does](https://github.com/ExtraPotions/MeadWorks/wiki/Inventory)
 
@@ -52,7 +52,7 @@ The pictures were taken with the other MeadWorks mods installed. The crafting wi
 - **Utility slots.** Wear two utility items at once by default.
 - **Visible gear.** The eye beside your character on Pack & Gear opens a switch for head, chest, legs, cape, pack, utility and trinket. A hidden piece keeps all its stats. Other players with MeadWorks see the same look, and the choice is saved with the character. A hidden headlamp still gives light.
 - **Trinkets.** Pack & Gear has two trinket slots.
-- **Quality stars.** A cell with an upgradable item shows a gold star and its quality level, ★1 to ★4, in the bag, the equipment window, the chest and on the action bar.
+- **Item levels.** A cell with an upgradable item shows its quality level (1, 2 and up, past 4 for gear from the Forge of Potential) as a white number on a dark plate at the top right, in the bag, the equipment window, the chest and on the action bar.
 - **Equipment panel.** Pack & Gear shows what you wear.
 
 ### [Chests](https://github.com/ExtraPotions/MeadWorks/wiki/Inventory-Chests#chests)
@@ -77,7 +77,7 @@ The pictures were taken with the other MeadWorks mods installed. The crafting wi
 
 ### [Pick things up](https://github.com/ExtraPotions/MeadWorks/wiki/Inventory-Graves#pick-things-up)
 
-- **Pick things up.** Auto pickup makes loose items near you glide to you and be picked up when they fit in your inventory and under your carry weight.
+- **Pick things up.** Auto pickup makes loose items near you glide to you and be picked up when they fit in your inventory and under your carry weight. On a new install it starts off, and the game's own pickup runs until you switch it on. If you already played with MeadWorks, it stays as you had it.
 - **Never pick up.** Alt+V on an item in the bag or an open chest puts it on your never pick up list. Auto pickup leaves listed items on the ground.
 - **Store pickups in chests.** A personal switch, off at first. With it on, what you pick up goes on to a chest within 10 m that already holds the same item. Whatever does not fit stays in your bag.
 

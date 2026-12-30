@@ -49,13 +49,13 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Weapon signatures.** Deepvein Pick digs twice as deep in soil with the usual pickaxe swing cost.
 - **Pairings.** Two matching pieces activate the set bonus shown on the item card.
 - **Item rarity.** Most fresh crafts have no rarity.
-- **Rarity frames, loot glow, and pillars.** Bag, hotbar, equipment and dedicated item slots show a border in the tier color (nothing is tinted over the icon), including after an item is equipped or moved.
+- **Rarity bands, gems, loot glow, and pillars.** Bag, hotbar, equipment and dedicated item slots show a see-through band in the tier color across the top of the cell, including after an item is equipped or moved. Set gems show as dots in their gem's color beside the icon.
 - **Stacked element effects.** When two or more of Burning, Frost, Lightning, Spirit and Poison show on the same target, their visuals get smaller and dimmer.
 - **Quality upgrades.** Native quality upgrades preserve rarity, bonuses, sockets and crafter data.
 - **Bonuses.** Gear rolls bonuses automatically when it gains rarity from crafting, creature drops, chest loot or Ascend.
 - **Gems and sockets.** Gear with rarity has sockets for 21 kinds of gem. Plain creatures drop gems at 0.3% by default, doubled by one star and tripled by two.
 - **Enchant.** The Craft tab row's Enchant page has five actions: Socket, Cut socket, Fuse gems, Reroll and Ascend. Upgrade, Reroll, Socket, Unsocket and Fuse at a station play that station's finish effect.
-- **Gem handling.** The Swap gem key (no key until you bind one) works with a gem on the cursor over socketed gear in your bag or on the enchanting page at a usable crafting station. With Crafting, the Gems page on the Journal tab lists the gems you carry.
+- **Gem handling.** The Swap gem key (no key until you bind one) works with a gem on the cursor over socketed gear in your bag or on the enchanting page at a usable crafting station. To see the gems you carry, open **F8 > Equipment > Gems and bonuses > Carried gems** and choose **Open**. The window works without Crafting. Crafting also shows the list under **Journal > Gems**.
 - **Trinkets.** Eight crafted trinkets, worn in a slot of their own: Hearth ring, Ember ring, Seafarer band, Wolfsbane ring, Miner charm, Forager charm, Traveler knot and Wardstone pendant.
 - **Packs.** Hide, Troll-hide and Lox-hide packs add 25, 50 or 75 carry weight and, with MeadWorks Inventory, 1, 2 or 3 rows to the bag. A backpack hidden on the Character tab is not drawn on your back.
 - **Compare tooltip.** Gear, ammo and trinket tooltips become a flat card, with inscriptions on one line in the rarity color.
@@ -178,7 +178,7 @@ Press F8 and open the Equipment page.
 
 ### [Caps](https://github.com/ExtraPotions/MeadWorks/wiki/Equipment-Gems)
 
-- **Caps.** Every MeadWorks source of one effect adds into one total: gems in every item type, inscriptions and trinkets, and passive powers from Skills.
+- **Caps.** Every MeadWorks source of one effect adds into one total: gems in every item type, inscriptions and trinkets, and passive powers from Skills. Carry weight from gear counts on top of powers and skills.
 
 ### [Enchant](https://github.com/ExtraPotions/MeadWorks/wiki/Equipment-Inscriptions)
 

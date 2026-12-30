@@ -26,7 +26,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [Hoe terrain brush](https://github.com/ExtraPotions/MeadWorks/wiki/Farming-Hoe#hoe-terrain-brush)
 
-- **Hoe terrain brush.** A square or round brush repeats the hoe's leveling, raising and path work, with Lower, Reset, Ramp and undo of the last five edits.
+- **Hoe terrain brush.** A square or round brush repeats the hoe's leveling, raising and path work. Lower, Reset and Ramp shape the ground further, and the last five of those edits can be undone.
 
 ### [Replant after harvest](https://github.com/ExtraPotions/MeadWorks/wiki/Farming-Harvest#replant-after-harvest-and-no-wasted-seeds)
 

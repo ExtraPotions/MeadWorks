@@ -30,7 +30,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [Title screen and joining](https://github.com/ExtraPotions/MeadWorks/wiki/Core-Start#title-screen-and-joining)
 
-- **Continue.** Appears above Start Game after you have entered a world or server.
+- **Continue.** Appears above Start Game after you have entered a world or server. After a session you hosted for others it opens the world page with your world and hosting switches set, so you only type the password and start.
 - **Title menu.** The title screen's menu in the MeadWorks look, with up to five of your characters wearing their saved gear around the campfire, most recently played first, each with its name above it (Title campfire character).
 - **Character list.** The MeadWorks character list on the game's own selection: a Characters panel with the number of characters, a search box, and one row per character with its name, where the save is kept as the game words it (local or cloud) and when it was last played, newest first.
 - **Worlds and servers.** Search saved worlds, create a world with a name and optional seed, inspect its seed and modifiers, and remove a world through the game's confirmation.
@@ -46,8 +46,8 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Screen size.** Windows keep the game's size on screens that are not 16:9. On those screens they are smaller than in 1.5.2.
 - **Build window.** With Restyle game windows on, the hammer, cultivator, and hoe gather the piece grid, selected piece, search, and key hints in one window.
 - **Ice floes.** Nothing can be built on an ice floe. The hammer's ghost turns red over the ice, and a piece refused there costs nothing.
-- **Quality stars.** An item cell shows a gold star with a dark edge and the item's quality level (★1, ★2 and up, past ★4 for gear from the Forge of Potential) in its top-right corner, the same on the action bar, in the bag, chests, equipment and crafting windows. Item cells no longer show socket dots.
-- **Worn items.** A bronze triangle marks the top-left corner of worn item slots in the bag, equipment panel, dedicated slots and hotbar, leaving the rarity color visible. Players who hide worn gear look the same to everyone with MeadWorks.
+- **Item levels.** An item cell shows the item's quality level as a white number on a small dark plate in its top-right corner (1, 2 and up, past 4 for gear from the Forge of Potential), the same on the action bar, in the bag, chests, equipment and crafting windows. Gear stands on its durability bar.
+- **Worn items.** A white corner marks the top left of worn item slots in the bag, equipment panel, dedicated slots and hotbar. Players who hide worn gear look the same to everyone with MeadWorks.
 - **COINS card.** The COINS card shows the weight you carry and the 9,999 limit.
 - **Mod name in tooltips.** An item tooltip ends with the name of the mod that added the item.
 - **Pause screen.** The pause menu gets a MeadWorks button under Settings. The pause card shows your local clock.
@@ -120,6 +120,10 @@ With EquipmentAndQuickSlots, Extra Slots or AzuExtendedPlayerInventory installed
 ## Install
 
 Install with a mod manager, or put `meadworks.core.dll` in `BepInEx/plugins`. On a server that runs MeadWorks, every player needs it, at exactly the same version as the server. Install on the server and every player.
+
+## Your data
+
+MeadWorks sends nothing to us: the mods talk only to the server you play on, through the game. [Your data](https://github.com/ExtraPotions/MeadWorks/wiki/Your-Data) says what stays on your PC, what a server's owner and other players can see, and how our Discord bot works. Before you post a log, take out Steam IDs, character names and folder names.
 
 ## License
 

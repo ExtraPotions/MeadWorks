@@ -21,7 +21,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 
 ### [Burial Chamber expedition](https://github.com/ExtraPotions/MeadWorks/wiki/Dungeons-Sites#burial-chamber-expedition)
 
-- **Expedition.** An optional run started at the entrance of a Burial Chamber: find two rooms from their clues, then open the cache for one more roll of its loot for each player on the run. With Crafting, the clues are on the Expedition page of the Journal tab. Each new layout can be run once; one that is too small or has no chest has none.
+- **Expedition.** An optional run started at the entrance of a Burial Chamber: find two rooms from their clues, then open the cache for one more roll of its loot for each player on the run. Open the Expedition page from F8 > Dungeons > Layouts. With Crafting, the same page is also on the Journal tab. Each new layout can be run once; one that is too small or has no chest has none.
 
 ### [Reset preview](https://github.com/ExtraPotions/MeadWorks/wiki/Dungeons-Resets#reset-preview)
 
@@ -52,6 +52,8 @@ Press F8 and open the Dungeons page.
 | dungeons.reset_layouts | Reset dungeon layouts | On |
 | dungeons.reset_all | Reset all dungeons | — |
 | dungeons.reset_days | Dungeon reset days | 10 |
+| dungeons.expedition_key | Start expedition | Alt+Y |
+| dungeons.expedition_page | Expedition | — |
 | dungeons.size_burial | Burial Chambers | Standard |
 | dungeons.size_sunken | Sunken Crypts | Standard |
 | dungeons.size_mines | Infested Mines | Standard |

@@ -48,7 +48,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Boss order.** A boss's first summon requires the previous boss to have been defeated on that world.
 - **Aspects.** Hovering an aspect shows its title and description in the settings tooltip style.
 - **Repeat boss stars.** A boss shows one star for every time it has been defeated before, up to ten.
-- **Boss damage board.** Tracks each player's boss damage and shows the results after the boss dies, with Player, Damage dealt and Damage taken columns. The Deaths column hides when nobody died. A tamed animal's damage counts for the player it was last told to follow.
+- **Boss damage board.** Tracks each player's boss damage and shows the results after the boss dies, with Player, Damage dealt and Damage taken columns. The Deaths column hides when nobody died. A tamed animal's damage counts for the player it was last told to follow. While the board is on, a boss's Compendium page keeps your last fight against it until the game closes.
 - **Altar party.** A boss altar shows how many players stand within 30 m of it.
 - **Boss signature moves.** Each boss has one signature move: a ring marks the ground under a player, then bursts about two seconds later. Stormbound and Gravitic start below 75% health. Phantom and Summoner start below 50%. Admins can turn this off with Boss moves.
 - **Unfought bosses leave.** A summoned boss that nobody has fought or come near for five minutes leaves, and its offering returns to the altar. An altar summons no second boss while its first is alive. Admins can turn both off.
@@ -84,6 +84,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Loot in stacks.** An ordinary creature's drops arrive as stacks instead of scattered single items. Admins can turn it off with Loot drops in stacks.
 - **Damage numbers.** Floating numbers for the damage you deal and the healing you get.
 - **Mutations on nameplates.** Group-colored mutation names above the creature name.
+- **Health on the aimed creature.** The creature under your crosshair shows its health as a number, and its name stays faint until it has noticed someone. Show health on the aimed creature turns it off for you alone.
 - **Effect density.** How many of the mutations' particle effects and lights are drawn on your screen: Off, Low, Normal or High.
 
 ### [Your own drops and creatures](https://github.com/ExtraPotions/MeadWorks/wiki/Creatures-Files)

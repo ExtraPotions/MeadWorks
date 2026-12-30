@@ -87,6 +87,7 @@ Questions, ideas and news: join the [Discord](https://discord.extrapotions.com).
 - **Filter dungeon layer updates.** The server sends players outside a dungeon less about what is inside it, and players inside less about what is outside.
 - **Coalesce tiny movement updates.** Very small movements are left out until they add up.
 - **Loading times.** The Loading times button on the World page shows how long this computer's last few game starts, world loads and portal arrivals took. Nothing is sent anywhere.
+- **World trouble report.** The host or an admin can list the problems their game has logged since the world loaded, such as missing prefabs, broken objects and unknown calls. It changes nothing.
 
 ### [Raids](https://github.com/ExtraPotions/MeadWorks/wiki/World-Nights)
 
